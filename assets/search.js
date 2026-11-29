@@ -280,7 +280,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Install",
 "u": "getting-started.html#install",
-"t": "Download four files from the store page: the Ink Hammer app, Anvil Pack Core (textures, walls, paths, doors) and Anvil Pack Items in two parts (props and furniture; you need both parts). Unzip all four to the same place you keep, for example Documents. Each zip has an Ink Hammer folder inside, so they end up in one Ink Hammer folder (the packs go into Ink Hammer\\Modules). Choose Replace if Windows asks. Open the folder and double-click Ink Hammer.exe. If Windows shows Windows protected your PC, click More info, then Run anyway. This appears because the Early Access build is not code-signed yet"
+"t": "Download three files from the store page: the Ink Hammer app, Anvil Pack Core (textures, walls, paths, doors) and Anvil Pack Items (props and furniture). Unzip all three to the same place you keep, for example Documents. Each zip has an Ink Hammer folder inside, so they end up in one Ink Hammer folder (the packs go into Ink Hammer\\Modules). Choose Replace if Windows asks. Open the folder and double-click Ink Hammer.exe. If Windows shows Windows protected your PC, click More info, then Run anyway. This appears because the Early Access build is not code-signed yet. If a pack is missing, Ink Hamm"
 },
 {
 "p": "Install and first launch",
@@ -766,7 +766,7 @@ window.INK_SEARCH = [
 "p": "Water, the sea and waterfalls",
 "h": "Things under the water New in 0.9.25",
 "u": "water.html#under-water",
-"t": "A kraken under the sea, a sunken statue in a lake: Under water in an object's Properties shows it through the water as if it sat that deep. Put the object on a layer under the water layer in Layers. In its Properties, set Under water > Depth (ft) to how far under the surface it is. Over the object the water is only as dark and murky as that depth, so it shows through deep water. Less depth shows it more clearly. 0 turns it off: the object sits on the bottom, as before. The section shows only on maps with water. If the object is on a layer above the water, Properties says so: drag its layer bel"
+"t": "A wreck under the sea, a sunken statue in a lake: Under water in an object's Properties shows it through the water as if it sat that deep. Put the object on a layer under the water layer in Layers. In its Properties, set Under water > Depth (ft) to how far under the surface it is. Over the object the water is only as dark and murky as that depth, so it shows through deep water. Less depth shows it more clearly. 0 turns it off: the object sits on the bottom, as before. The section shows only on maps with water. If the object is on a layer above the water, Properties says so: drag its layer belo"
 },
 {
 "p": "Water, the sea and waterfalls",
@@ -826,7 +826,7 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "Props",
 "u": "whats-new.html#props",
-"t": "New Submerge: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. Submerge A prop lying across the foot of a cliff no longer has a dark band cut across it. New Under water: show a prop through the water as if it sat that deep, like a kraken under the sea. Things under the water Props across the library share one size standard. Older maps keep the look they had. Check map warns when a prop is far bigger or smaller than things of its kind. New art: the Blackice Breakout and Clocktower packs."
+"t": "New Submerge: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. Submerge A prop lying across the foot of a cliff no longer has a dark band cut across it. New Under water: show a prop through the water as if it sat that deep, like a wreck under the sea. Things under the water Props across the library share one size standard. Older maps keep the look they had. Check map warns when a prop is far bigger or smaller than things of its kind."
 },
 {
 "p": "What's new",
