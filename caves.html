@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caves and light rays | Ink Hammer guide</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<main class="doc">
+<div class="crumb">Using Ink Hammer</div>
+<h1>Caves and light rays</h1>
+<p class="lede">Paint the floor of a cave and Ink Hammer builds the walls, the rock and the darkness for you. Open holes in the cave's ceiling to let the sun in, or paint shafts of light on any map.</p>
+
+<h2 id="cave-system">Cave systems <span class="since">New in 0.9.25</span></h2>
+<p>The cave tool is the <b>Cave systems</b> plugin. It adds <span class="ui">Tools &gt; Specialized &gt; Cave system...</span>, a panel with everything you need. If the menu does not show it, turn on <span class="ui">Cave systems</span> in <span class="ui">File &gt; Modules...</span>. It is an early version.</p>
+
+<div class="progress"><span></span></div>
+<ol class="steps" data-save="caves">
+
+<li>
+  <h3>Make a floor layer</h3>
+  <p>Open <span class="ui">Tools &gt; Specialized &gt; Cave system...</span>. Pick a ground layer under <span class="ui">Floor layer</span>, or click <span class="ui">New cave floor</span> for a new one with the texture in <span class="ui">Floor texture</span>.</p>
+</li>
+
+<li>
+  <h3>Paint the floor</h3>
+  <p>Click <span class="ui">Paint the floor</span>: the Paint brush goes on, on the floor layer. Paint the chambers and the passages. Right-drag rubs out.</p>
+  <ul>
+    <li>Rock you leave inside a chamber becomes a pillar.</li>
+    <li>A passage you paint off the edge of the map stays open there.</li>
+  </ul>
+</li>
+
+<li>
+  <h3>Pick the walls</h3>
+  <p>Under <span class="ui">Walls</span>, pick a style:</p>
+  <ul>
+    <li><span class="ui">Rough cave</span>: dark broken rock.</li>
+    <li><span class="ui">Worked stone</span>: tidy fitted blocks, for a passage someone keeps.</li>
+    <li><span class="ui">Earth wall</span>: packed earth, for a dug tunnel.</li>
+  </ul>
+  <p><span class="ui">Wall depth (sq)</span> is how far the walls climb into the rock, in squares. <span class="ui">Wall height (ft)</span> is how tall they are. The cave's ceiling sits at that height.</p>
+</li>
+
+<li>
+  <h3>Generate</h3>
+  <p>Click <span class="ui">Generate cave system</span>. The walls stand on the edge you painted and climb into the rock, and the rock fades into darkness above them. One <kbd>Ctrl</kbd>+<kbd>Z</kbd> takes it all back.</p>
+  <ul>
+    <li>The walls go on a new <b>Cave walls</b> layer. The rock is a <b>Cave rock</b> layer that covers everything outside the floor.</li>
+    <li>No sun or daylight gets in under the rock. The cave is dark until you add lamps: one every two or three squares along the routes is a good start.</li>
+  </ul>
+</li>
+
+</ol>
+
+<h3 id="cave-edit">Reshape the walls</h3>
+<p>The walls are ordinary cliffs with a few points each. Select one and drag its points. While the cave is <b>linked</b>, the floor and the darkness follow the walls you move.</p>
+<ul>
+  <li>Pick the <b>Cave walls</b> layer in Layers and Properties shows <span class="ui">All walls on this layer</span>: one set of wall controls (look, depth, rubble, textures and the rest) that changes every wall at once. Pick a single wall to change it alone.</li>
+  <li>Move a wall to another layer and it leaves the cave: it is a plain cliff after that and no longer moves the floor or the darkness.</li>
+  <li>If you painted the floor again since the last Generate, moving a wall leaves the floor as you painted it.</li>
+</ul>
+
+<h3 id="cave-repaint">Repaint the floor, Regenerate walls</h3>
+<p>The Cave walls layer and the floor layer each have a <span class="ui">Cave</span> section in Properties.</p>
+<ul>
+  <li><span class="ui">Repaint the floor</span> shows the painted floor in teal over everything, with the Paint brush ready. Paint new tunnels and rooms, right-drag rubs out.</li>
+  <li><span class="ui">Regenerate walls</span> builds the walls again from the floor as it is painted now, with the same style, depth and height. The Height of the sun holes stays as it was.</li>
+  <li><span class="ui">Back to the walls</span> (on the floor layer) picks the Cave walls layer again.</li>
+</ul>
+<div class="callout warn"><b>Regenerate rebuilds every wall</b><p>Wall points you moved by hand are rebuilt from the paint. <span class="ui">Generate cave system</span> in the panel does the same, and asks first if you moved wall points. <kbd>Ctrl</kbd>+<kbd>Z</kbd> brings the old walls back.</p></div>
+
+<h3 id="cave-unlink">Unlink</h3>
+<p><span class="ui">Unlink</span> in the panel makes the walls, the floor and the rock separate pieces. Editing one no longer changes the others: use it to build a house in the cave or to reshape the pieces by hand. Generate on an unlinked cave makes a new set of walls and leaves the old ones.</p>
+
+<h3 id="cave-vtt">For a virtual tabletop</h3>
+<p>The Cave rock layer is a void layer, so <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void</span> makes the sight walls along it. Check them with <span class="ui">Walls view</span> before you export.</p>
+
+<h2 id="sun-holes">Sun holes <span class="since">New in 0.9.25</span></h2>
+<p>Sun holes are where the cave's ceiling is open to the sky: a hole in the roof, a crack in a wall, a volcano's mouth.</p>
+<ul>
+  <li>Generate the cave first, then click <span class="ui">Paint sun holes</span> in the Cave system panel. It makes a <b>Sun holes</b> layer and turns the brush on. Paint where the ceiling is open; right-drag rubs out.</li>
+  <li>With the sun on and 3D lighting, the sun comes through the holes at its slant, with soft edges, and lights what it really hits. Move the sun and the light moves. A low sun often lands on a wall, not the floor.</li>
+  <li>A shaft of light runs down from each hole to where the sun lands and ends in a warm hot spot on the ground, with dust drifting in it. The dust moves while Animation is on.</li>
+  <li>Props standing in the light shade the beams and the hot spot. Walls do not stop the drawn beam.</li>
+  <li>A very wide opening gives an even haze instead of shafts. Lower <span class="ui">Beam strength</span> there.</li>
+</ul>
+
+<h3 id="sun-hole-settings">Sun holes settings</h3>
+<p>Pick the Sun holes layer in Layers. Its painted holes show outlined in sun colour on the map, and Properties shows its settings:</p>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td><span class="ui">Paint the holes</span> (<kbd>B</kbd>)</td><td>The usual brush, on this layer.</td></tr>
+  <tr><td><span class="ui">Height (ft)</span></td><td>How high the holes are: the cave's ceiling. The light falls this far at the sun's angle, so lower lands nearer the hole. The real sunlight and the beam's hot spot land in the same place.</td></tr>
+  <tr><td><span class="ui">Beam strength</span></td><td>How strong the shafts in the air are. 0 turns them off.</td></tr>
+  <tr><td><span class="ui">Ground glow</span></td><td>The hot spot where the light lands.</td></tr>
+  <tr><td><span class="ui">Dust</span></td><td>Specks floating in the light.</td></tr>
+  <tr><td><span class="ui">Fade</span></td><td>How much the beams and their dust fade on the way down.</td></tr>
+  <tr><td><span class="ui">Rays</span></td><td>Wider and narrower streaks along the light.</td></tr>
+  <tr><td><span class="ui">Beam colour</span></td><td>The colour of the beams, their dust and the hot spot: pale blue for moonlight, any colour for magic. <span class="ui">Sun colour</span> goes back to the sun's own colour. The sunlight on the floor and walls keeps the sun's colour.</td></tr>
+  <tr><td><span class="ui">Sun on</span>, <span class="ui">Sun direction</span>, <span class="ui">Sun height</span></td><td>The map's sun, the same settings as in the Lights tool, here so you can aim the light without leaving the layer.</td></tr>
+</table>
+<p><span class="ui">Light settings...</span> in the Cave system panel opens these same settings.</p>
+<div class="callout tip"><b>Keep the hot spot on the floor</b><p>At a 45 degree sun the light lands as many feet sideways as the Height; at 30 degrees about 1.7 times that. If the hot spot lands on the rock outside the cave, lower Height or raise the sun.</p></div>
+
+<h2 id="light-rays">Light rays <span class="since">New in 0.9.25</span></h2>
+<p>Painted shafts of light on any map, with or without a cave: light through a gap in a forest canopy, a broken roof, a high window or a crypt grate. Each shaft runs down at the sun's angle and ends in a warm spot on the ground, with dust drifting in it.</p>
+<ul>
+  <li><span class="ui">Tools &gt; Specialized &gt; Light rays</span> picks the map's light-rays layer, or makes one called <b>Light rays</b>. It selects the layer and turns the Paint brush on.</li>
+  <li>Paint where the light comes in from above; right-drag rubs out. Small soft blobs read as fingers of light. A wide area gives an even haze, so lower <span class="ui">Beam strength</span> there.</li>
+  <li>The settings are in the layer's Properties: <span class="ui">Start painting</span> (<kbd>B</kbd>), <span class="ui">Height (ft)</span> (how high the light comes in), and the same <span class="ui">Beam strength</span>, <span class="ui">Ground glow</span>, <span class="ui">Dust</span>, <span class="ui">Fade</span>, <span class="ui">Rays</span>, <span class="ui">Beam colour</span> and sun settings as <a href="#sun-hole-settings">Sun holes</a>.</li>
+  <li>The rays work with the sun off: they take the sun's direction and height from its settings either way, so a map lit only by lamps can have them. With the sun on, props in the light shade them.</li>
+  <li>They need 3D lighting.</li>
+  <li>A high sun (70 degrees and up) gives short shafts, mostly a glow under the paint. 35 to 50 degrees gives long fingers.</li>
+  <li>One map has one set of rays: if it has more than one light-rays layer, they all draw with the strongest settings.</li>
+</ul>
+<p>A cave's Sun holes layer is a light-rays layer whose Height is the cave's ceiling.</p>
+</main>
+<script src="assets/search.js"></script>
+<script src="assets/docs.js"></script>
+</body>
+</html>

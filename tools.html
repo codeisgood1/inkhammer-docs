@@ -23,8 +23,8 @@
     <li>Drag on empty map to box-select: the box picks everything it touches, by its real shape (part of a road or a wall is enough). <kbd>Ctrl</kbd>+drag drags out a copy.</li>
     <li>Right-click for the object menu: tint, flip, turn 90 degrees, front or back, move to layer, link (<kbd>Ctrl</kbd>+<kbd>G</kbd>), make a prefab, distort, hide (<kbd>H</kbd>), lock (<kbd>Ctrl</kbd>+<kbd>L</kbd>).</li>
     <li>Properties (right) shows the settings of what you picked, in the same order for every kind of thing: its own settings first, then Placement (name, layer, position, turn, size), Look (opacity, tint, blend, flip), Height and Sun. Settings that do nothing for that kind of thing are hidden.</li>
-    <li>With different kinds of things selected, Properties shows only the settings they all have. <span class="since">New in 0.9.24</span></li>
-    <li><span class="ui">Look &gt; Flip</span>: <span class="ui">Left-right</span> and <span class="ui">Top-bottom</span> mirror the whole selection as one piece. <kbd>F</kbd> flips a single thing. See <a href="walls.html#flip">Flip</a>. <span class="since">New in 0.9.24</span></li>
+    <li>With different kinds of things selected, Properties shows only the settings they all have. <span class="since">New in 0.9.25</span></li>
+    <li><span class="ui">Look &gt; Flip</span>: <span class="ui">Left-right</span> and <span class="ui">Top-bottom</span> mirror the whole selection as one piece. <kbd>F</kbd> flips a single thing. See <a href="walls.html#flip">Flip</a>. <span class="since">New in 0.9.25</span></li>
     <li>Pick two or more things (or two or more points of a line while editing it) and the bar over the map shows <span class="ui">Align in a row</span>, <span class="ui">Align in a column</span>, <span class="ui">Space evenly across</span> and <span class="ui">Space evenly down</span> (spacing needs three or more; the end ones stay put).</li>
     <li>Distort (right-click &gt; Distort...): drag the corners, edges or grid lines to bend the picture (<kbd>Shift</kbd> keeps a move straight). To cut your own lines, turn on <span class="ui">Slice</span> (<kbd>S</kbd>) and click or drag along an edge or line where you want the cut: a new line runs across the picture there, with points you can drag. <kbd>Shift</kbd> snaps the cut to eighths, <kbd>Alt</kbd>+click removes a line. <span class="ui">+ Column</span> / <span class="ui">+ Row</span> split the widest part in half. <kbd>Enter</kbd> or <kbd>Esc</kbd> when done.</li>
   </ul>
@@ -124,6 +124,10 @@
     <li>Hold <kbd>Shift</kbd> while clicking the map to place several in a row.</li>
   </ol>
   <p>The <span class="ui">Prefabs</span> tab places ready-made groups the same way. Each asset knows its size in squares and its height in feet, so it lands at the right scale and casts the right shadow.</p>
+  <h3 id="snap-to-walls">Snap to walls <span class="since">New in 0.9.25</span></h3>
+  <p>With <span class="ui">Snap to walls</span> on (in the Place options, the Build options and as <span class="ui">Wall snap</span> in the top bar), a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold <kbd>Alt</kbd> to place it freely. All three switches are the same setting, and it is kept on your computer.</p>
+  <h3 id="new-props-tint">New props tint <span class="since">New in 0.9.25</span></h3>
+  <p>New props start tinted <b>cecece</b>, a little darker than the art, so they sit in the scene instead of glaring against the ground. <span class="ui">New props tint</span> in the Place options changes it. White gives the art as painted. Props already on your maps keep their own tint.</p>
   <figure class="shot"><img src="img/editor.jpg" alt="The Assets panel along the bottom"><figcaption>The Assets panel runs along the bottom of the window.</figcaption></figure>
 </section>
 
@@ -258,7 +262,9 @@
   <li><b>Rocks &amp; outcrops</b>: outcrops, pits, ridges and boulder fields made as ordinary cliff shapes you can edit afterwards.</li>
   <li><b>Wall and path builder</b>: make your own wall and path styles from pieces.</li>
   <li><b>Generate VTT walls from void</b>: walls for a cave drawn with a void layer.</li>
-  <li>Waterfall, Fire, Rain, Fog, Scatter brush, Tree Composer, Ocean &amp; coast, Rocks &amp; outcrops and Generate VTT walls are built-in plugins, updated on their own. <span class="ui">File &gt; Modules</span> turns them off and on at any time, no restart needed. Off only hides the tool: your maps still show their waterfalls, fires and rain.</li>
+  <li><b>Cave system</b>: paint a cave's floor, pick a wall style and Generate: walls, rock and darkness are made for you. Paint sun holes to let the sun in. See <a href="caves.html">Caves and light rays</a>. <span class="since">New in 0.9.25</span></li>
+  <li><b>Light rays</b>: paint shafts of light with drifting dust where light comes in from above, on any map. They work with the sun off. See <a href="caves.html#light-rays">Light rays</a>. <span class="since">New in 0.9.25</span></li>
+  <li>Waterfall, Fire, Rain, Fog, Scatter brush, Tree Composer, Ocean &amp; coast, Rocks &amp; outcrops, Generate VTT walls, Cave system and Light rays are built-in plugins, updated on their own. <span class="ui">File &gt; Modules</span> turns them off and on at any time, no restart needed. Off only hides the tool: your maps still show their waterfalls, fires and rain.</li>
 </ul>
 </main>
 <script src="assets/shots.js"></script>

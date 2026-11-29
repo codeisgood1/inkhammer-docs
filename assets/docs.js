@@ -16,6 +16,7 @@
       ["cliffs.html", "Cliffs, dunes and hills"],
       ["walls.html", "Walls and buildings"],
       ["water.html", "Water and waterfalls"],
+      ["caves.html", "Caves and light rays"],
       ["layers.html", "Layers"],
       ["lighting.html", "Light and shadow"],
       ["export.html", "Exporting for play"]
@@ -29,7 +30,7 @@
       ["troubleshooting.html", "Troubleshooting"]
     ]]
   ];
-  var VERSION = "0.9.24 beta";
+  var VERSION = "0.9.25";
 
   document.documentElement.classList.remove("no-js");
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();
@@ -74,7 +75,7 @@
   top.querySelector("button").onclick = function () { document.body.classList.toggle("nav-open"); };
 
   // ---------------------------------------------------------- "New in" tags
-  // <span class="since">New in 0.9.24</span>: online, latest.json says what is out,
+  // <span class="since">New in 0.9.25</span>: online, latest.json says what is out,
   // so a tag for a version not released yet says so (offline the tag stays as written).
   function vnum(v) { return String(v).split("-")[0].split(".").map(function (x) { return parseInt(x, 10) || 0; }); }
   function vcmp(a, b) {

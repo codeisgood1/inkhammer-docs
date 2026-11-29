@@ -21,6 +21,7 @@
       <li><span class="ui">Daylight</span> is the light that reaches everywhere, shadows included. 100% means shadows are only as dark as the sun's extra light makes them.</li>
       <li><span class="ui">Ambient tint</span> colours that light: blue for night, warm for a sunset.</li>
       <li>Daylight can go down to 0%: everything outside your lamps is black and the lamps keep their full colour (3D lighting).</li>
+      <li><span class="ui">Evenly lit</span> and <span class="ui">Overall brightness</span> light the whole map while you build. See <a href="#evenly-lit">Evenly lit and the work light</a>. <span class="since">New in 0.9.25</span></li>
       <li><span class="ui">Overall brightness</span>, <span class="ui">Overall contrast</span>, <span class="ui">Overall saturation</span> and <span class="ui">Colour tone</span> (cool to warm) grade the whole finished map; labels stay as drawn. <span class="ui">Lamp exposure</span> brightens or dims every lamp at once.</li>
     </ul>
 
@@ -38,6 +39,15 @@
   </div>
   <figure><img class="zoom" src="img/panel-light.jpg" alt="The Lights panel"></figure>
 </div>
+
+<h2 id="evenly-lit">Evenly lit and the work light <span class="since">New in 0.9.25</span></h2>
+<p>Two sliders in the Lights tool help you see a dark map while you build.</p>
+<ul>
+  <li><span class="ui">Evenly lit</span> (just above <span class="ui">Overall brightness</span>) blends the whole map toward one flat, even light, to see its layout. Up the slider, the sun, its shadows and the contact shade fade away, caves light up and painted rock fades to a see-through tint. 100% is fully even. 0% is your lighting and mood exactly as you set them.</li>
+  <li>Evenly lit is saved with the map and exports that way too. Set it back to 0% before the final export if you want the mood.</li>
+  <li>Lamps still add their light on top, and Overall brightness still works.</li>
+  <li><span class="ui">Overall brightness</span> above 100% works like switching on a room light: more even light over the whole map, caves included, up to twice daylight at 300%. Walls keep their texture. Below 100% it darkens the whole map.</li>
+</ul>
 
 <h2>Lamps</h2>
 <ul>
@@ -63,8 +73,12 @@
   <li>Layer order does not matter to 3D lighting, only heights do. A prop partly over a step or a low ledge is lit just above the highest ground under it, and props lean only with gentle slopes, so stair edges do not show through them.</li>
   <li>A rope or beam lying on a dock: give the line a <span class="ui">Lift</span> (and a <span class="ui">Thickness</span> for its own shadow) in <span class="ui">Properties &gt; Height</span>. Walls have <span class="ui">Lift</span> too: a railing or beam that hangs off the ground.</li>
   <li>The 3D view shows props with a <span class="ui">Design 3D shape</span> in that shape. If a shadow looks wrong there, check the shape's slices reach the top of the picture.</li>
+  <li>Flat and spot lamps (<span class="ui">Flat (from an edge)</span> and <span class="ui">Spot (a cone)</span>) keep their shape in 3D lighting: <span class="ui">Width (sq)</span>, <span class="ui">Cone (deg)</span>, <span class="ui">Cone edge %</span> and the soft fade work as they do in classic lighting. <span class="since">New in 0.9.25</span></li>
   <li>Sun <span class="ui">Soft edges</span> can blur a step's light onto a prop sitting partly over it (a lighter patch). Lower it on that map if it shows.</li>
 </ul>
+<h2 id="light-rays">Light rays <span class="since">New in 0.9.25</span></h2>
+<p><span class="ui">Tools &gt; Specialized &gt; Light rays</span> paints shafts of light with drifting dust: light through a gap in the trees, a broken roof or a high window. They fall at the sun's angle and work with the sun off. They need 3D lighting. See <a href="caves.html#light-rays">Light rays</a>.</p>
+
 <h2 id="layer-order">Light and layer order</h2>
 <p>With 3D lighting, height decides what a lamp lights inside a room: a lamp on a table lights the floor, a chandelier lights the table. Layer order still keeps lamps under <b>roofs and high mist</b>: those stay unlit by lamps under them. With classic 2D lighting a lamp lights <b>its own layer and every layer under it</b>, never the layers above it.</p>
 <div class="side-by-side">

@@ -1,6 +1,84 @@
 // Search index for the guide, written by tools/build_docs_index.py. Do not edit.
 window.INK_SEARCH = [
 {
+"p": "Caves and light rays",
+"h": "Caves and light rays",
+"u": "caves.html",
+"t": "Paint the floor of a cave and Ink Hammer builds the walls, the rock and the darkness for you. Open holes in the cave's ceiling to let the sun in, or paint shafts of light on any map."
+},
+{
+"p": "Caves and light rays",
+"h": "Cave systems New in 0.9.25",
+"u": "caves.html#cave-system",
+"t": "The cave tool is the Cave systems plugin. It adds Tools > Specialized > Cave system..., a panel with everything you need. If the menu does not show it, turn on Cave systems in File > Modules.... It is an early version."
+},
+{
+"p": "Caves and light rays",
+"h": "Make a floor layer",
+"u": "caves.html#make-a-floor-layer",
+"t": "Open Tools > Specialized > Cave system.... Pick a ground layer under Floor layer, or click New cave floor for a new one with the texture in Floor texture."
+},
+{
+"p": "Caves and light rays",
+"h": "Paint the floor",
+"u": "caves.html#paint-the-floor",
+"t": "Click Paint the floor: the Paint brush goes on, on the floor layer. Paint the chambers and the passages. Right-drag rubs out. Rock you leave inside a chamber becomes a pillar. A passage you paint off the edge of the map stays open there."
+},
+{
+"p": "Caves and light rays",
+"h": "Pick the walls",
+"u": "caves.html#pick-the-walls",
+"t": "Under Walls, pick a style: Rough cave: dark broken rock. Worked stone: tidy fitted blocks, for a passage someone keeps. Earth wall: packed earth, for a dug tunnel. Wall depth (sq) is how far the walls climb into the rock, in squares. Wall height (ft) is how tall they are. The cave's ceiling sits at that height."
+},
+{
+"p": "Caves and light rays",
+"h": "Generate",
+"u": "caves.html#generate",
+"t": "Click Generate cave system. The walls stand on the edge you painted and climb into the rock, and the rock fades into darkness above them. One Ctrl+Z takes it all back. The walls go on a new Cave walls layer. The rock is a Cave rock layer that covers everything outside the floor. No sun or daylight gets in under the rock. The cave is dark until you add lamps: one every two or three squares along the routes is a good start."
+},
+{
+"p": "Caves and light rays",
+"h": "Reshape the walls",
+"u": "caves.html#cave-edit",
+"t": "The walls are ordinary cliffs with a few points each. Select one and drag its points. While the cave is linked, the floor and the darkness follow the walls you move. Pick the Cave walls layer in Layers and Properties shows All walls on this layer: one set of wall controls (look, depth, rubble, textures and the rest) that changes every wall at once. Pick a single wall to change it alone. Move a wall to another layer and it leaves the cave: it is a plain cliff after that and no longer moves the floor or the darkness. If you painted the floor again since the last Generate, moving a wall leaves th"
+},
+{
+"p": "Caves and light rays",
+"h": "Repaint the floor, Regenerate walls",
+"u": "caves.html#cave-repaint",
+"t": "The Cave walls layer and the floor layer each have a Cave section in Properties. Repaint the floor shows the painted floor in teal over everything, with the Paint brush ready. Paint new tunnels and rooms, right-drag rubs out. Regenerate walls builds the walls again from the floor as it is painted now, with the same style, depth and height. The Height of the sun holes stays as it was. Back to the walls (on the floor layer) picks the Cave walls layer again. Regenerate rebuilds every wallWall points you moved by hand are rebuilt from the paint. Generate cave system in the panel does the same, and"
+},
+{
+"p": "Caves and light rays",
+"h": "Unlink",
+"u": "caves.html#cave-unlink",
+"t": "Unlink in the panel makes the walls, the floor and the rock separate pieces. Editing one no longer changes the others: use it to build a house in the cave or to reshape the pieces by hand. Generate on an unlinked cave makes a new set of walls and leaves the old ones."
+},
+{
+"p": "Caves and light rays",
+"h": "For a virtual tabletop",
+"u": "caves.html#cave-vtt",
+"t": "The Cave rock layer is a void layer, so Tools > Specialized > Generate VTT walls from void makes the sight walls along it. Check them with Walls view before you export."
+},
+{
+"p": "Caves and light rays",
+"h": "Sun holes New in 0.9.25",
+"u": "caves.html#sun-holes",
+"t": "Sun holes are where the cave's ceiling is open to the sky: a hole in the roof, a crack in a wall, a volcano's mouth. Generate the cave first, then click Paint sun holes in the Cave system panel. It makes a Sun holes layer and turns the brush on. Paint where the ceiling is open; right-drag rubs out. With the sun on and 3D lighting, the sun comes through the holes at its slant, with soft edges, and lights what it really hits. Move the sun and the light moves. A low sun often lands on a wall, not the floor. A shaft of light runs down from each hole to where the sun lands and ends in a warm hot sp"
+},
+{
+"p": "Caves and light rays",
+"h": "Sun holes settings",
+"u": "caves.html#sun-hole-settings",
+"t": "Pick the Sun holes layer in Layers. Its painted holes show outlined in sun colour on the map, and Properties shows its settings: SettingWhat it does Paint the holes (B)The usual brush, on this layer. Height (ft)How high the holes are: the cave's ceiling. The light falls this far at the sun's angle, so lower lands nearer the hole. The real sunlight and the beam's hot spot land in the same place. Beam strengthHow strong the shafts in the air are. 0 turns them off. Ground glowThe hot spot where the light lands. DustSpecks floating in the light. FadeHow much the beams and their dust fade on the wa"
+},
+{
+"p": "Caves and light rays",
+"h": "Light rays New in 0.9.25",
+"u": "caves.html#light-rays",
+"t": "Painted shafts of light on any map, with or without a cave: light through a gap in a forest canopy, a broken roof, a high window or a crypt grate. Each shaft runs down at the sun's angle and ends in a warm spot on the ground, with dust drifting in it. Tools > Specialized > Light rays picks the map's light-rays layer, or makes one called Light rays. It selects the layer and turns the Paint brush on. Paint where the light comes in from above; right-drag rubs out. Small soft blobs read as fingers of light. A wide area gives an even haze, so lower Beam strength there. The settings are in the layer"
+},
+{
 "p": "Connect Claude",
 "h": "Connect Claude",
 "u": "claude.html",
@@ -62,13 +140,13 @@ window.INK_SEARCH = [
 },
 {
 "p": "Cliffs, dunes and hills",
-"h": "Breakup: ground on the ledges New in 0.9.24",
+"h": "Breakup: ground on the ledges New in 0.9.25",
 "u": "cliffs.html#breakup",
 "t": "The ground on top (grass, sand, snow) breaks onto the first ledges in patches and thins out down the face, so a cliff top blends into its rock instead of ending on a hard line. The ground at the foot can creep up the lowest ledges the same way. Properties > Breakup: ground on the ledges: Top ground and Foot ground (0 is off), Reach down and Reach up (how far along the face), Patch size. It uses the ground that is there. Pick a Top texture or Foot texture to use another. The rock looks start with a little top breakup already on. Off: the rock ends on a clean line Top ground 1: grass on the uppe"
 },
 {
 "p": "Cliffs, dunes and hills",
-"h": "Round top for dunes and banks New in 0.9.24",
+"h": "Round top for dunes and banks New in 0.9.25",
 "u": "cliffs.html#round-top",
 "t": "For a side made of the same stuff as the top (sand, earth, turf), Round top rolls the side over from the top like a dome, so a dune flows into its top with no edge. It is in the Sides: texture section. 0 is a straight bank, 1 a full dome. The Sand dune look starts with it on. Round top 0: a straight bank Round top 1: rolls into the top"
 },
@@ -80,7 +158,7 @@ window.INK_SEARCH = [
 },
 {
 "p": "Cliffs, dunes and hills",
-"h": "Opacity and tint New in 0.9.24",
+"h": "Opacity and tint New in 0.9.25",
 "u": "cliffs.html#look",
 "t": "Cliffs and the spills over them take Opacity and Tint in Properties > Look, like props. Use tint to match a cliff to a palette (a cold blue for a night map, a red rock for a desert). Opacity fades the whole cliff."
 },
@@ -92,7 +170,7 @@ window.INK_SEARCH = [
 },
 {
 "p": "Cliffs, dunes and hills",
-"h": "Submerge: sink a prop into the ground New in 0.9.24",
+"h": "Submerge: sink a prop into the ground New in 0.9.25",
 "u": "cliffs.html#submerge",
 "t": "Half-buried statues, a boulder sunk into sand, a log in mud: Properties > Submerge fades a prop into the ground from one side, with a ragged soft edge and a touch of dirt along the line. Its shadow shrinks with it. Side: Bottom, Top, Left, Right or All round. How far: how much of the picture is under the ground. Soft edge, Ragged edge and Dirt shape the line where it meets the ground. Off: lying on the sand Bottom, How far 0.4: sunk into it"
 },
@@ -202,13 +280,13 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Install",
 "u": "getting-started.html#install",
-"t": "Download three files from the store page: the Ink Hammer app, Anvil Pack Core (textures, walls, paths, doors) and Anvil Pack Items (props and furniture). Unzip all three to the same place you keep, for example Documents. Each zip has an Ink Hammer folder inside, so they end up in one Ink Hammer folder (the packs go into Ink Hammer\\Modules). Choose Replace if Windows asks. Open the folder and double-click Ink Hammer.exe. If Windows shows Windows protected your PC, click More info, then Run anyway. This appears because the beta is not code-signed yet. If a pack is missing, Ink Hammer says so whe"
+"t": "Download four files from the store page: the Ink Hammer app, Anvil Pack Core (textures, walls, paths, doors) and Anvil Pack Items in two parts (props and furniture; you need both parts). Unzip all four to the same place you keep, for example Documents. Each zip has an Ink Hammer folder inside, so they end up in one Ink Hammer folder (the packs go into Ink Hammer\\Modules). Choose Replace if Windows asks. Open the folder and double-click Ink Hammer.exe. If Windows shows Windows protected your PC, click More info, then Run anyway. This appears because the Early Access build is not code-signed yet"
 },
 {
 "p": "Install and first launch",
 "h": "Updating",
 "u": "getting-started.html#updating",
-"t": "Help > Check for updates... says whether a newer version is out and opens the download page. New in 0.9.24 Unzip the new app zip over your Ink Hammer folder and choose Replace. The art packs and your own imports stay as they are. Download a pack again only when the release notes say it changed."
+"t": "Help > Check for updates... says whether a newer version is out and opens the download page. New in 0.9.25 Unzip the new app zip over your Ink Hammer folder and choose Replace. The art packs and your own imports stay as they are. Download a pack again only when the release notes say it changed."
 },
 {
 "p": "Install and first launch",
@@ -256,7 +334,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Look things up",
 "u": "index.html#look-things-up",
-"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery water look, rivers that flow, the sea, waterfalls and spills. Light and shadowDaylight, the sun, lamps, shadows and the speed switches. Exporting for playGridless, gridded, Roll20 and Universal VTT files. Connect ClaudeLet Claude dr"
+"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery water look, rivers that flow, the sea, waterfalls and spills. Caves and light raysPaint a cave floor and generate its walls, open sun holes, paint shafts of light. Light and shadowDaylight, the sun, lamps, shadows and the speed swit"
 },
 {
 "p": "Welcome",
@@ -268,7 +346,13 @@ window.INK_SEARCH = [
 "p": "The main window",
 "h": "The main window",
 "u": "interface.html",
-"t": "The map fills the window and the panels float around it. Click a number, or use the arrow keys, to step through every part. MenusFile (new, open, save, export, package, settings), Edit (undo, copy, paste, copy settings), View (fit, grid, size references, fast editing), Window (show or hide panels), Tools (Claude connection, Asset Manager, prefab builder, specialized tools), Plugins and Help. Map name and scenesThe open map, then its scenes. Scenes are versions of the same map (day and night, before and after the battle). Click + to add one. Tool railThe tools, top to bottom in the order you us"
+"t": "The map fills the window and the panels float around it. Click a number, or use the arrow keys, to step through every part. MenusFile (new, open, save, export, package, settings), Edit (undo, copy, paste, copy settings), View (fit, grid, size references, fast editing), Window (show or hide panels), Tools (Claude connection, Asset Manager, prefab builder, specialized tools), Plugins and Help. Map name and scenesThe open map's name. When the map is one of a set (the maps in the same folder), < 3 / 6 > sits under the name: the arrows go to the previous and next map, the number opens a list of the"
+},
+{
+"p": "The main window",
+"h": "The top bar New in 0.9.25",
+"u": "interface.html#top-bar",
+"t": "The map's name sits over the < 3 / 6 > row, so a long name and the arrows both stay in view. Ctrl+Page Down and Ctrl+Page Up step through the set too. Grid, Snap and Wall snap are small chips. Click one to turn it on or off; it lights up when on. Wall snap: a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold Alt while you place or drag to put it down freely, or turn the chip off to lay props out freely all the time. It is the same switch as Snap to walls in the Place and Build options."
 },
 {
 "p": "The main window",
@@ -280,7 +364,7 @@ window.INK_SEARCH = [
 "p": "The main window",
 "h": "Levels",
 "u": "interface.html#levels",
-"t": "+ Level above and + Level below (top right of the map) make a floor above or below this one, each its own map in the same folder. The set button next to the file name (Upper floor (3 maps)) opens any of them. Wherever a level has no ground painted (or a hole in a building's floor), the level below shows through, lined up with it at 100% scale. Level look... sets its blur, haze, scale and shift, or a Background image of your own (a sea, clouds, a city far below) instead. The picture of a level is taken when you save it or leave it. After changing a lower level, save it so the levels above show "
+"t": "+ Level above and + Level below (top right of the map) make a floor above or below this one, each its own map in the same folder. The < 3 / 6 > row under the map name steps through them, and its number opens any of them. Wherever a level has no ground painted (or a hole in a building's floor), the level below shows through, lined up with it at 100% scale. Level look... sets its blur, haze, scale and shift, or a Background image of your own (a sea, clouds, a city far below) instead. The picture of a level is taken when you save it or leave it. After changing a lower level, save it so the levels"
 },
 {
 "p": "The main window",
@@ -388,13 +472,19 @@ window.INK_SEARCH = [
 "p": "Light and shadow",
 "h": "Scene darkness",
 "u": "lighting.html#scene-darkness",
-"t": "In the Lights tool (L), Day, Dusk, Night and Cave set the whole scene at once. Daylight is the light that reaches everywhere, shadows included. 100% means shadows are only as dark as the sun's extra light makes them. Ambient tint colours that light: blue for night, warm for a sunset. Daylight can go down to 0%: everything outside your lamps is black and the lamps keep their full colour (3D lighting). Overall brightness, Overall contrast, Overall saturation and Colour tone (cool to warm) grade the whole finished map; labels stay as drawn. Lamp exposure brightens or dims every lamp at once."
+"t": "In the Lights tool (L), Day, Dusk, Night and Cave set the whole scene at once. Daylight is the light that reaches everywhere, shadows included. 100% means shadows are only as dark as the sun's extra light makes them. Ambient tint colours that light: blue for night, warm for a sunset. Daylight can go down to 0%: everything outside your lamps is black and the lamps keep their full colour (3D lighting). Evenly lit and Overall brightness light the whole map while you build. See Evenly lit and the work light. New in 0.9.25 Overall brightness, Overall contrast, Overall saturation and Colour tone (co"
 },
 {
 "p": "Light and shadow",
 "h": "The sun or moon",
 "u": "lighting.html#the-sun-or-moon",
 "t": "From is the direction it shines from, Elevation how high it is. A low sun throws long shadows: at 14 degrees a shadow is about four times as long as the thing is tall. Intensity and Color set its strength and colour. Shadow colour and Shadow depth set how dark and what colour every shadow is. Cast shadows turns sun shadows on for this map. Shadow fade and Fade over: long shadows are darkest at the foot of what casts them and lighten toward the tip, as in life. 0 gives even shadows. Soft edges: shadow edges blur the further they reach from the caster. 0 keeps them crisp. Lamp shadow fade and La"
+},
+{
+"p": "Light and shadow",
+"h": "Evenly lit and the work light New in 0.9.25",
+"u": "lighting.html#evenly-lit",
+"t": "Two sliders in the Lights tool help you see a dark map while you build. Evenly lit (just above Overall brightness) blends the whole map toward one flat, even light, to see its layout. Up the slider, the sun, its shadows and the contact shade fade away, caves light up and painted rock fades to a see-through tint. 100% is fully even. 0% is your lighting and mood exactly as you set them. Evenly lit is saved with the map and exports that way too. Set it back to 0% before the final export if you want the mood. Lamps still add their light on top, and Overall brightness still works. Overall brightnes"
 },
 {
 "p": "Light and shadow",
@@ -407,6 +497,12 @@ window.INK_SEARCH = [
 "h": "3D lighting",
 "u": "lighting.html#light-3d",
 "t": "Lamps and the sun are lit and shadowed by a hidden 3D copy of the map: walls are solid with real door and window holes, props stand at their real height and lift, cliffs and terrain have their real slopes. Shadows soften as they widen, buildings with roofs only let the sun in through their doors and windows, and exports carry the same look. Render quality (top bar, and Settings > Speed), 10% to 100%: low settings give chunkier, softer shadows and much faster lighting while you work. Exports always render at full quality. 3D lighting in the Lights tool, under Master light (sun or moon), turns i"
+},
+{
+"p": "Light and shadow",
+"h": "Light rays New in 0.9.25",
+"u": "lighting.html#light-rays",
+"t": "Tools > Specialized > Light rays paints shafts of light with drifting dust: light through a gap in the trees, a broken roof or a high window. They fall at the sun's angle and work with the sun off. They need 3D lighting. See Light rays."
 },
 {
 "p": "Light and shadow",
@@ -490,7 +586,19 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Place",
 "u": "tools.html#place",
-"t": "Places the art you picked in the Assets panel at the bottom of the window. Choose a folder or type in Search assets (names and tags both work). Click a picture, then click the map. You go back to Select with the object ready to move. Hold Shift while clicking the map to place several in a row. The Prefabs tab places ready-made groups the same way. Each asset knows its size in squares and its height in feet, so it lands at the right scale and casts the right shadow. The Assets panel runs along the bottom of the window."
+"t": "Places the art you picked in the Assets panel at the bottom of the window. Choose a folder or type in Search assets (names and tags both work). Click a picture, then click the map. You go back to Select with the object ready to move. Hold Shift while clicking the map to place several in a row. The Prefabs tab places ready-made groups the same way. Each asset knows its size in squares and its height in feet, so it lands at the right scale and casts the right shadow."
+},
+{
+"p": "The tools",
+"h": "Snap to walls New in 0.9.25",
+"u": "tools.html#place",
+"t": "With Snap to walls on (in the Place options, the Build options and as Wall snap in the top bar), a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold Alt to place it freely. All three switches are the same setting, and it is kept on your computer."
+},
+{
+"p": "The tools",
+"h": "New props tint New in 0.9.25",
+"u": "tools.html#place",
+"t": "New props start tinted cecece, a little darker than the art, so they sit in the scene instead of glaring against the ground. New props tint in the Place options changes it. White gives the art as painted. Props already on your maps keep their own tint. The Assets panel runs along the bottom of the window."
 },
 {
 "p": "The tools",
@@ -590,19 +698,19 @@ window.INK_SEARCH = [
 },
 {
 "p": "Walls and buildings",
-"h": "Lift: walls off the ground New in 0.9.24",
+"h": "Lift: walls off the ground New in 0.9.25",
 "u": "walls.html#lift",
 "t": "A railing along a walkway, a beam across a gap, a screen hanging from a ceiling: Properties > Height > Lift (ft) hangs a wall that many feet up. Its shadow lands apart from it and light passes under it, in both the flat and the 3D lighting. Height is still how tall the wall itself is."
 },
 {
 "p": "Walls and buildings",
-"h": "Flip New in 0.9.24",
+"h": "Flip New in 0.9.25",
 "u": "walls.html#flip",
 "t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Cliffs, waterfalls, spills and fire do not flip: their high side or the way they flow would swap."
 },
 {
 "p": "Walls and buildings",
-"h": "Roof blend New in 0.9.24",
+"h": "Roof blend New in 0.9.25",
 "u": "walls.html#roof-blend",
 "t": "A drawn roof (Roofs tool) has Blend in Properties > Look: Normal, Multiply, Add or Subtract. The roof keeps its sun and lamp shading. Multiply with a lower opacity makes a shadowy overhang that lets the floor and walls show through. Normal Multiply, opacity 0.8: rooms show through Screen, Overlay and the other blends are not offered for drawn roofs: a roof is lit as it is drawn, and those blends would light what is under it a second time. Roof layers (painted roofs) take every blend."
 },
@@ -626,13 +734,13 @@ window.INK_SEARCH = [
 },
 {
 "p": "Water, the sea and waterfalls",
-"h": "Water looks New in 0.9.24",
+"h": "Water looks New in 0.9.25",
 "u": "water.html#looks",
 "t": "Every look in Pick a look..., on grass or sand with the afternoon sun from the top left. Rivers and streams flow; lakes, swamps and still water do not. The sea looks share one painted style. Clear stream Lake Murky river Swamp Sea: the default sea Ocean shore Painted sea Stormy sea: whitecaps and heavy surf Calm lagoon"
 },
 {
 "p": "Water, the sea and waterfalls",
-"h": "Rivers and flow New in 0.9.24",
+"h": "Rivers and flow New in 0.9.25",
 "u": "water.html#flow",
 "t": "Flowing water shows which way it runs: light streaks and tone along the current, also on wide slow rivers. Properties > Flow: Flows toward (deg), Speed (0 is still water) and Flow lines. Floating things and rocks in the water get foam around them, and Wake length sets how far their wake trails downstream."
 },
@@ -640,7 +748,7 @@ window.INK_SEARCH = [
 "p": "Water, the sea and waterfalls",
 "h": "The sea",
 "u": "water.html#sea",
-"t": "The quickest sea is Tools > Specialized > Ocean & coast: the sea, its beach and its seabed along one side of the map in one go. Its Sea look changes a sea already made. A sea layer's own settings are in Properties > Ocean: Waves toward (the wind; the arrow buttons set it to a map edge), Surf, Wave crests, Swell, Chop, Whitecaps, Tide line and Wet sand reach for the beach. Waves keep their direction past ships, logs and rocks, and a ship's wake fades into dashes behind it. New in 0.9.24"
+"t": "The quickest sea is Tools > Specialized > Ocean & coast: the sea, its beach and its seabed along one side of the map in one go. Its Sea look changes a sea already made. A sea layer's own settings are in Properties > Ocean: Waves toward (the wind; the arrow buttons set it to a map edge), Surf, Wave crests, Swell, Chop, Whitecaps, Tide line and Wet sand reach for the beach. Waves keep their direction past ships, logs and rocks, and a ship's wake fades into dashes behind it. New in 0.9.25"
 },
 {
 "p": "Water, the sea and waterfalls",
@@ -652,7 +760,13 @@ window.INK_SEARCH = [
 "p": "Water, the sea and waterfalls",
 "h": "Spills over a cliff",
 "u": "water.html#spills",
-"t": "Where water runs over a long cliff edge it spills as a sheet. The white water where it lands has a smooth, broken edge, and rocks in the spill show through the water with white streaks. Spills take Opacity and Tint in Properties. New in 0.9.24"
+"t": "Where water runs over a long cliff edge it spills as a sheet. The white water where it lands has a smooth, broken edge, and rocks in the spill show through the water with white streaks. Spills take Opacity and Tint in Properties. New in 0.9.25"
+},
+{
+"p": "Water, the sea and waterfalls",
+"h": "Things under the water New in 0.9.25",
+"u": "water.html#under-water",
+"t": "A kraken under the sea, a sunken statue in a lake: Under water in an object's Properties shows it through the water as if it sat that deep. Put the object on a layer under the water layer in Layers. In its Properties, set Under water > Depth (ft) to how far under the surface it is. Over the object the water is only as dark and murky as that depth, so it shows through deep water. Less depth shows it more clearly. 0 turns it off: the object sits on the bottom, as before. The section shows only on maps with water. If the object is on a layer above the water, Properties says so: drag its layer bel"
 },
 {
 "p": "Water, the sea and waterfalls",
@@ -664,13 +778,43 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "What's new",
 "u": "whats-new.html",
-"t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.24 tag marks what a version added."
+"t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.25 tag marks what a version added."
 },
 {
 "p": "What's new",
-"h": "0.9.24 New in 0.9.24",
-"u": "whats-new.html#v0-9-24",
-"t": ""
+"h": "0.9.25 New in 0.9.25",
+"u": "whats-new.html#v0-9-25",
+"t": "Everything since 0.9.23. It also holds all of the 0.9.24 test build, which was not released on its own."
+},
+{
+"p": "What's new",
+"h": "Caves and light rays",
+"u": "whats-new.html#caves-and-light-rays",
+"t": "Cave systems: paint a cave's floor, pick a wall style (Rough cave, Worked stone, Earth wall), depth and height, and Generate. The walls stand on the painted edge and climb into the rock, which fades into darkness. Rock left in a chamber becomes a pillar. Cave systems Move the wall points and, while the cave is linked, the floor and the darkness follow. Picking the Cave walls layer gives one set of controls for all its walls. Repaint the floor and Regenerate walls add tunnels and rooms later; Unlink makes walls, floor and rock separate pieces. Reshape the walls The sun and daylight no longer li"
+},
+{
+"p": "What's new",
+"h": "Lighting",
+"u": "whats-new.html#lighting",
+"t": "Evenly lit (Lights panel, above Overall brightness): blends the whole map toward one flat, even light to see its layout while you build. It is saved with the map and exports that way. Evenly lit Overall brightness above 100% works like a room light switched on: more even light over the whole map, caves included. It no longer turns dark walls into blocky pixels. Flat and spot lamps keep their shape in 3D lighting: width, cone and the soft fade work again. Overall contrast, Overall saturation and Colour tone grade the whole map. 3D roofs: every roof shape casts sun shadows and takes them, props "
+},
+{
+"p": "What's new",
+"h": "Top bar and placing props",
+"u": "whats-new.html#top-bar-and-placing-props",
+"t": "The map's name sits over the < 3 / 6 > map arrows, so both stay in view. Maps in the same folder form a set: step through them with the arrows or Ctrl+Page Down / Page Up. The top bar Grid, Snap and Wall snap are small chips that light up when on. Wall snap: props placed or dragged near a wall inside a building turn their back to the wall and sit flush. Hold Alt to place freely. Snap to walls New props start tinted cecece, a little darker than the art, so they sit in the scene. Place options > New props tint changes it; white is the art as painted. Props already on your maps keep their tint. N"
+},
+{
+"p": "What's new",
+"h": "Buildings",
+"u": "whats-new.html#buildings",
+"t": "Templates (Build tool): a Cottage, Inn, Tower, Barn, Longhouse or Chapel made of real rooms, doors, windows, floors and stairs, ready to change. Upper floor makes the level above with the same outline. Roof just the selected rooms, and pick a roof shape (hip, gable, shed, flat). Join two buildings into one: outer walls side by side become one shared wall. One Ctrl+Z splits them again. Faster room editing: Split, Bay / alcove, pick several rooms and drag, turn, mirror or flip them, and copy, cut and paste rooms between buildings. Room kits: pick a room, choose Bedroom, Kitchen, Tavern hall, Sto"
+},
+{
+"p": "What's new",
+"h": "Paths",
+"u": "whats-new.html#paths",
+"t": "New Path builder (Tools > Specialized, or the button under Paint > Path): lay out a path from pieces (boards, bricks, cobbles, posts, rope), see it repeat, and save it as a path style that bends and rounds corners. Right-click a path > Edit path design opens it again. New build parts in the library: boards, nails, brackets, rope lashings, bricks, cobbles and flagstones."
 },
 {
 "p": "What's new",
@@ -682,19 +826,19 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "Props",
 "u": "whats-new.html#props",
-"t": "New Submerge: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. Submerge A prop lying across the foot of a cliff no longer has a dark band cut across it."
-},
-{
-"p": "What's new",
-"h": "Walls, buildings and roofs",
-"u": "whats-new.html#walls-buildings-and-roofs",
-"t": "Flip for walls, lines, buildings and roofs, and a whole selection as one piece. F flips a building or roof. Flip Lift for walls: railings, beams and screens hang off the ground. Lift Drawn roofs take Blend (Multiply, Add, Subtract); roof layers take every blend. Roof blend Walls and buildings with Casts shadow off no longer throw shadows in the 3D lighting."
+"t": "New Submerge: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. Submerge A prop lying across the foot of a cliff no longer has a dark band cut across it. New Under water: show a prop through the water as if it sat that deep, like a kraken under the sea. Things under the water Props across the library share one size standard. Older maps keep the look they had. Check map warns when a prop is far bigger or smaller than things of its kind. New art: the Blackice Breakout and Clocktower packs."
 },
 {
 "p": "What's new",
 "h": "Water",
 "u": "whats-new.html#water",
-"t": "The sea: waves keep their direction past ships and rocks, crests and troughs show in a still, a ship's wake fades into dashes. The sea looks are retuned to one painted style. Rivers show which way they flow. Clear stream, Lake, Murky river and Swamp have the painted look; banks have light shallows and brush-stroke ripples. Waterfalls break into falling strands, show a bright roll over the lip and take the colour of the water they pour into. Spills over cliffs land in smooth broken white water, and rocks show through the water running over them."
+"t": "The sea: waves keep their direction past ships and rocks, crests and troughs show in a still, a ship's wake fades into dashes. The sea looks are retuned to one painted style. Rivers show which way they flow. Clear stream, Lake, Murky river and Swamp have the painted look; banks have light shallows and brush-stroke ripples. Waterfalls break into falling strands, show a bright roll over the lip and take the colour of the water they pour into. Spills over cliffs land in smooth broken white water, and rocks show through the water running over them. The painted sea: Foam lace, Foam at rocks, Depth "
+},
+{
+"p": "What's new",
+"h": "Fire and fog",
+"u": "whats-new.html#fire-and-fog",
+"t": "New fires are drawn live: a hot core, licking flames, sparks and embers flying downwind. Breeze lays the fire over sideways. Fires already on your maps keep the painted flames; Properties > Shape and motion > Flames switches between Drawn and Painted. Fog looks like real fog: wisps with ragged edges, lighter tops and darker folds, and a slow drift while Animation is on. Fog from an emitter fills its room and spills out of open doors. A lamp in fog gives a soft halo."
 },
 {
 "p": "What's new",
@@ -706,12 +850,12 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "Speed and fixes",
 "u": "whats-new.html#speed-and-fixes",
-"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z."
+"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z. Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks. The Claude connector knows caves, light rays, the new building tools and drawn fire."
 },
 {
 "p": "What's new",
 "h": "0.9.23 (Beta 2)",
 "u": "whats-new.html#v0-9-23",
-"t": "The current stable release (November 16, 2026). Earlier versions are listed on the store pages."
+"t": "Released November 16, 2026. Earlier versions are listed on the store pages."
 }
 ];

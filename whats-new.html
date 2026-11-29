@@ -11,9 +11,59 @@
 <main class="doc">
 <div class="crumb">Help</div>
 <h1>What's new</h1>
-<p class="lede">What changed in each version. Your version is in <span class="ui">Help &gt; About Ink Hammer</span>; <span class="ui">Help &gt; Check for updates</span> says whether a newer one is out. Through the guide, a <span class="since">New in 0.9.24</span> tag marks what a version added.</p>
+<p class="lede">What changed in each version. Your version is in <span class="ui">Help &gt; About Ink Hammer</span>; <span class="ui">Help &gt; Check for updates</span> says whether a newer one is out. Through the guide, a <span class="since">New in 0.9.25</span> tag marks what a version added.</p>
 
-<h2 id="v0-9-24">0.9.24 <span class="since">New in 0.9.24</span></h2>
+<h2 id="v0-9-25">0.9.25 <span class="since">New in 0.9.25</span></h2>
+<p>Everything since 0.9.23. It also holds all of the 0.9.24 test build, which was not released on its own.</p>
+
+<h3>Caves and light rays</h3>
+<ul>
+  <li><b>Cave systems</b>: paint a cave's floor, pick a wall style (Rough cave, Worked stone, Earth wall), depth and height, and Generate. The walls stand on the painted edge and climb into the rock, which fades into darkness. Rock left in a chamber becomes a pillar. <a href="caves.html#cave-system">Cave systems</a></li>
+  <li>Move the wall points and, while the cave is linked, the floor and the darkness follow. Picking the Cave walls layer gives one set of controls for all its walls. <span class="ui">Repaint the floor</span> and <span class="ui">Regenerate walls</span> add tunnels and rooms later; <span class="ui">Unlink</span> makes walls, floor and rock separate pieces. <a href="caves.html#cave-edit">Reshape the walls</a></li>
+  <li>The sun and daylight no longer light a cave from inside.</li>
+  <li><b>Sun holes</b>: paint where a cave's ceiling is open. The sun comes through at its slant, and a shaft of light with drifting dust runs down to a warm hot spot on the ground. Height, Beam strength, Ground glow, Dust, Beam colour, Fade and Rays are on the Sun holes layer. Props in the light shade it. <a href="caves.html#sun-holes">Sun holes</a></li>
+  <li><b>Light rays</b> (<span class="ui">Tools &gt; Specialized &gt; Light rays</span>): the same shafts of light on any map, through a forest canopy, a broken roof or a high window. They work with the sun off. <a href="caves.html#light-rays">Light rays</a></li>
+</ul>
+
+<h3>Lighting</h3>
+<ul>
+  <li><b>Evenly lit</b> (Lights panel, above Overall brightness): blends the whole map toward one flat, even light to see its layout while you build. It is saved with the map and exports that way. <a href="lighting.html#evenly-lit">Evenly lit</a></li>
+  <li><span class="ui">Overall brightness</span> above 100% works like a room light switched on: more even light over the whole map, caves included. It no longer turns dark walls into blocky pixels.</li>
+  <li>Flat and spot lamps keep their shape in 3D lighting: width, cone and the soft fade work again.</li>
+  <li><span class="ui">Overall contrast</span>, <span class="ui">Overall saturation</span> and <span class="ui">Colour tone</span> grade the whole map.</li>
+  <li>3D roofs: every roof shape casts sun shadows and takes them, props and lamps on a roof stand at its real height, and lamps light roofs by height.</li>
+  <li>No more light slipping out beside closed doors. A lamp over a raised floor no longer draws a rippled star under it, and buildings past the map edge no longer show dark bands.</li>
+</ul>
+
+<h3>Top bar and placing props</h3>
+<ul>
+  <li>The map's name sits over the <span class="ui">&lt; 3 / 6 &gt;</span> map arrows, so both stay in view. Maps in the same folder form a set: step through them with the arrows or <kbd>Ctrl</kbd>+<kbd>Page Down</kbd> / <kbd>Page Up</kbd>. <a href="interface.html#top-bar">The top bar</a></li>
+  <li><span class="ui">Grid</span>, <span class="ui">Snap</span> and <span class="ui">Wall snap</span> are small chips that light up when on.</li>
+  <li><b>Wall snap</b>: props placed or dragged near a wall inside a building turn their back to the wall and sit flush. Hold <kbd>Alt</kbd> to place freely. <a href="tools.html#snap-to-walls">Snap to walls</a></li>
+  <li>New props start tinted <b>cecece</b>, a little darker than the art, so they sit in the scene. <span class="ui">Place options &gt; New props tint</span> changes it; white is the art as painted. Props already on your maps keep their tint. <a href="tools.html#new-props-tint">New props tint</a></li>
+</ul>
+
+<h3>Buildings</h3>
+<ul>
+  <li><b>Templates</b> (Build tool): a Cottage, Inn, Tower, Barn, Longhouse or Chapel made of real rooms, doors, windows, floors and stairs, ready to change. <span class="ui">Upper floor</span> makes the level above with the same outline.</li>
+  <li>Roof just the selected rooms, and pick a roof shape (hip, gable, shed, flat).</li>
+  <li>Join two buildings into one: outer walls side by side become one shared wall. One <kbd>Ctrl</kbd>+<kbd>Z</kbd> splits them again.</li>
+  <li>Faster room editing: Split, Bay / alcove, pick several rooms and drag, turn, mirror or flip them, and copy, cut and paste rooms between buildings.</li>
+  <li><b>Room kits</b>: pick a room, choose Bedroom, Kitchen, Tavern hall, Storeroom, Chapel, Study or Guard room and Furnish. Props and lamps in a building go with it when you move, turn or mirror it.</li>
+  <li><b>Floor paint</b>: a second floor inside the rooms with a soft brush. Floors blend at doorways, and Wear adds grime, scuffs and worn paths.</li>
+  <li>New walls: clean joins at every corner, and doors and windows that bend round corners and round towers. New buildings use them, and any wall can have its own thickness.</li>
+  <li>A building can be a bridge deck over a chasm (<span class="ui">Properties &gt; Over a drop</span>).</li>
+  <li><b>Flip</b> for walls, lines, buildings and roofs, and a whole selection as one piece. <kbd>F</kbd> flips a building or roof. <a href="walls.html#flip">Flip</a></li>
+  <li><b>Lift</b> for walls: railings, beams and screens hang off the ground. <a href="walls.html#lift">Lift</a></li>
+  <li>Drawn roofs take <b>Blend</b> (Multiply, Add, Subtract); roof layers take every blend. <a href="walls.html#roof-blend">Roof blend</a></li>
+  <li>Walls and buildings with <span class="ui">Casts shadow</span> off no longer throw shadows in the 3D lighting.</li>
+</ul>
+
+<h3>Paths</h3>
+<ul>
+  <li>New <b>Path builder</b> (<span class="ui">Tools &gt; Specialized</span>, or the button under Paint &gt; Path): lay out a path from pieces (boards, bricks, cobbles, posts, rope), see it repeat, and save it as a path style that bends and rounds corners. Right-click a path &gt; <span class="ui">Edit path design</span> opens it again.</li>
+  <li>New build parts in the library: boards, nails, brackets, rope lashings, bricks, cobbles and flagstones.</li>
+</ul>
 
 <h3>Cliffs, dunes and hills</h3>
 <ul>
@@ -23,20 +73,16 @@
   <li>Cliff looks retuned: Earth slope is brown earth, Grassy hill is a low hill, the rock looks have breakup on, and a new cliff starts as warm grey painted rock. Cliffs already on your maps keep their look.</li>
   <li>Cliffs and the spills over them take <b>Opacity</b> and <b>Tint</b>. A cliff that had a tint saved on it now shows it.</li>
   <li>Dune and bank sides facing the sun are lit like the sand around them (every dune had a dark ring).</li>
+  <li>Rock blocks rebuilt as fitted stones of mixed sizes, and Jointed crag as upright columns at their own depths. Both turn their light and shadows with the sun.</li>
 </ul>
 
 <h3>Props</h3>
 <ul>
   <li>New <b>Submerge</b>: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. <a href="cliffs.html#submerge">Submerge</a></li>
   <li>A prop lying across the foot of a cliff no longer has a dark band cut across it.</li>
-</ul>
-
-<h3>Walls, buildings and roofs</h3>
-<ul>
-  <li><b>Flip</b> for walls, lines, buildings and roofs, and a whole selection as one piece. <kbd>F</kbd> flips a building or roof. <a href="walls.html#flip">Flip</a></li>
-  <li><b>Lift</b> for walls: railings, beams and screens hang off the ground. <a href="walls.html#lift">Lift</a></li>
-  <li>Drawn roofs take <b>Blend</b> (Multiply, Add, Subtract); roof layers take every blend. <a href="walls.html#roof-blend">Roof blend</a></li>
-  <li>Walls and buildings with <span class="ui">Casts shadow</span> off no longer throw shadows in the 3D lighting.</li>
+  <li>New <b>Under water</b>: show a prop through the water as if it sat that deep, like a kraken under the sea. <a href="water.html#under-water">Things under the water</a></li>
+  <li>Props across the library share one size standard. Older maps keep the look they had. Check map warns when a prop is far bigger or smaller than things of its kind.</li>
+  <li>New art: the Blackice Breakout and Clocktower packs.</li>
 </ul>
 
 <h3>Water</h3>
@@ -44,6 +90,14 @@
   <li>The sea: waves keep their direction past ships and rocks, crests and troughs show in a still, a ship's wake fades into dashes. The sea looks are retuned to one painted style.</li>
   <li>Rivers show which way they flow. Clear stream, Lake, Murky river and Swamp have the painted look; banks have light shallows and brush-stroke ripples.</li>
   <li>Waterfalls break into falling strands, show a bright roll over the lip and take the colour of the water they pour into. Spills over cliffs land in smooth broken white water, and rocks show through the water running over them.</li>
+  <li>The painted sea: Foam lace, Foam at rocks, Depth patches, Wave colour, Crest glow, Sun glitter, Foam web and Wave texture. Waves break on rocks and wrecks. New looks: Rough sea (painted), Dark storm sea and Murky flooded floor.</li>
+  <li>Waterfalls blend into the river at the top and split round rocks with spray off them.</li>
+</ul>
+
+<h3>Fire and fog</h3>
+<ul>
+  <li>New fires are drawn live: a hot core, licking flames, sparks and embers flying downwind. <span class="ui">Breeze</span> lays the fire over sideways. Fires already on your maps keep the painted flames; <span class="ui">Properties &gt; Shape and motion &gt; Flames</span> switches between Drawn and Painted.</li>
+  <li>Fog looks like real fog: wisps with ragged edges, lighter tops and darker folds, and a slow drift while Animation is on. Fog from an emitter fills its room and spills out of open doors. A lamp in fog gives a soft halo.</li>
 </ul>
 
 <h3>Selecting and Properties</h3>
@@ -60,10 +114,12 @@
   <li>Maps open about a third faster.</li>
   <li>Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening.</li>
   <li>Several undo fixes: a coast, a sea look change and the Fog command are each one <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
+  <li>Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks.</li>
+  <li>The Claude connector knows caves, light rays, the new building tools and drawn fire.</li>
 </ul>
 
 <h2 id="v0-9-23">0.9.23 (Beta 2)</h2>
-<p>The current stable release (November 16, 2026). Earlier versions are listed on the store pages.</p>
+<p>Released November 16, 2026. Earlier versions are listed on the store pages.</p>
 </main>
 <script src="assets/search.js"></script>
 <script src="assets/docs.js"></script>
