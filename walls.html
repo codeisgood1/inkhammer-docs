@@ -18,17 +18,32 @@
   <li><span class="ui">Walls</span> tool (<kbd>W</kbd>): click to add points, double-click or <kbd>Enter</kbd> to finish. Walls edit like Pen lines: points, widths, curves.</li>
   <li>Pick a style in the tool panel or in <span class="ui">Properties</span>. <span class="ui">Height (ft)</span> sets how tall it is for shadows and lighting; a 0 ft wall is a textured line that casts no shadow.</li>
   <li>Doors and windows snap to a wall, cut their own opening and slide along it.</li>
-  <li>Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement). <span class="ui">Walls view</span> in the top bar shows what a virtual tabletop gets.</li>
+  <li>Wall kinds: normal, invisible (for the virtual tabletop only) and <span class="ui">Blocks sight only</span> (called terrain up to 0.9.26). <span class="ui">Walls view</span> in the top bar shows what a virtual tabletop gets.</li>
 </ul>
 
 <h2 id="see-over">Walls players can see over <span class="since soon">New in the next update</span></h2>
 <p>A fence, a railing or a low wall stops people walking through, but not looking across.</p>
 <ul>
   <li><b>A wall you can see:</b> click it, and in Properties set <span class="ui">In a VTT</span> to <span class="ui">Blocks movement only (fence, railing)</span>.</li>
-  <li><b>A line that is not in the picture</b>, such as the edge of a balcony in your art: use <span class="ui">Pen &gt; VTT walls</span> and tick <span class="ui">Players can see over it</span>.</li>
+  <li><b>A line that is not in the picture</b>, such as the edge of a balcony in your art: use <span class="ui">Pen &gt; VTT walls</span> and set <span class="ui">Blocks</span> to <span class="ui">Movement only (see over it)</span>.</li>
 </ul>
-<p>These walls need one extra step in Foundry, and other tabletops leave them out: see <a href="export.html#fences">Fences in a virtual tabletop</a>.</p>
+<p>These walls need one extra step in Foundry, and other tabletops leave them out: see <a href="export.html#fences">Finish the map in Foundry</a>.</p>
 <div class="callout tip"><b>Try it</b><p>Put a fieldstone wall round the inn's yard and set it to block movement only. The players see the bandits coming, and still have to use the gate.</p></div>
+
+<h2 id="see-past">See it, not past it <span class="since soon">New in the next update</span></h2>
+<p>For a boulder, a bush or a tent. Players see the thing itself, but not what is hiding behind it.</p>
+<ol>
+  <li>Pick <span class="ui">Pen &gt; VTT walls</span> and set <span class="ui">Blocks</span> to <span class="ui">See it, not past it</span>.</li>
+  <li>Draw a closed loop round the thing. A single line hides nothing.</li>
+  <li>Turn on <span class="ui">Walls view</span> to check: these loops are green, and walls that block movement only are orange.</li>
+  <li>Export, and run the <a href="export.html#fences">setup macro</a> in Foundry. Other tabletops leave these loops out.</li>
+</ol>
+<p>A wall you have already drawn can do it too: <span class="ui">Properties &gt; In a VTT</span>.</p>
+<figure class="shot"><img src="img/vtt-kinds.jpg" alt="Walls view with a green loop round a boulder and an orange line along a low wall"><figcaption>Walls view. Green: players see the boulder, not what is behind it. Orange: they can look over the wall, not walk through it.</figcaption></figure>
+<div class="callout tip"><b>Try it</b><p>Loop a big boulder beside the road and put a goblin behind it. The players see a boulder until somebody walks round it.</p></div>
+
+<h2 id="door-kinds">Locked, secret and barred doors <span class="since soon">New in the next update</span></h2>
+<p>A door drawn in a wall has <span class="ui">Type</span> and <span class="ui">Locked</span> in Properties, and both now reach Foundry through the setup macro. <span class="ui">One-way</span> does not. For a door in a building, use <span class="ui">In a VTT</span> in the <a href="tools.html#build">Build tool</a>.</p>
 
 <h2 id="wall-effects">Snow, frost and moss on walls <span class="since soon">New in the next update</span></h2>
 <p>Walls now take the scene's <a href="lighting.html#environment-effects">environment effects</a>, like the ground and the props do. A wall has its own <span class="ui">Effects</span> slider in Properties, and a building has <span class="ui">Wall effects</span> in the Build tool. Until you set one, the wall follows its layer.</p>

@@ -262,13 +262,13 @@ window.INK_SEARCH = [
 "p": "Exporting for play",
 "h": "Into a virtual tabletop",
 "u": "export.html#into-a-virtual-tabletop",
-"t": "The .dd2vtt file is the Universal VTT format. It loads in: Foundry VTT with the Universal Battlemap Importer module. Owlbear Rodeo, Arkenforge, Fantasy Grounds and most tools that take Dungeondraft exports. Before exporting, turn on Walls view (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall). Windows in the VTT file: as closed doors (block sight until opened) or as gaps. Image inside the VTT file: PNG works everywhere; WebP is much smaller if your tabletop ta"
+"t": "The .dd2vtt file is the Universal VTT format. It loads in: Foundry VTT with the Universal Battlemap Importer module. Owlbear Rodeo, Arkenforge, Fantasy Grounds and most tools that take Dungeondraft exports. Before exporting, turn on Walls view (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall). Windows in the VTT file: as closed doors (block sight until opened) or as gaps. In Foundry, the setup macro makes them real windows either way (next update). Image insid"
 },
 {
 "p": "Exporting for play",
-"h": "Fences in a virtual tabletop New in the next update",
+"h": "Finish the map in Foundry New in the next update",
 "u": "export.html#fences",
-"t": "The Universal VTT format has no wall that blocks movement but not sight. So when a map has walls players can see over, the export writes a small Foundry macro beside the .dd2vtt, ending in _foundry_fences.js. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level this map is on first. Make a new macro and set its type to Script. Open the .js file in Notepad, copy all of it into the macro and run it once. Gates come in as doors. Running it again on the same level replaces the walls it added there, so it is safe to repeat after a new export. In other t"
+"t": "A .dd2vtt file can't hold everything Foundry can do. When a map needs more, the export writes a small Foundry macro beside it, ending in _foundry_setup.js. It sets up: Windows players see through from about two squares away. Doors that are open, locked or secret, and portcullises you can see through. Fences and other walls players can see over, things they see but not past, and walls that block sight only. Spot lights with their real angle and direction. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level this map is on first. Make a new macro and"
 },
 {
 "p": "Exporting for play",
@@ -934,7 +934,7 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Doors, windows and walls",
 "u": "tools.html#build",
-"t": "Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap. Right-click a wall > Delete this wall segment (corner to corner) opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press Delete. Floors and walls without walls: set Walls > Height to 0 (or press Floor only (no walls)) for a dock, a deck or a stage: just the floor with an ink edge, no wall art, no wall shadows. A single room can do the same with its own Wall height at 0; a wall it shares with a walled r"
+"t": "Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap. What a door is in Foundry New in the next update: click the door and set In a VTT to Door, Locked door, Secret door or See-through gate. Left on From its art, a portcullis is a see-through gate and a secret door is secret. It reaches Foundry through the setup macro. Right-click a wall > Delete this wall segment (corner to corner) opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press Delete. Floors an"
 },
 {
 "p": "The tools",
@@ -1036,13 +1036,25 @@ window.INK_SEARCH = [
 "p": "Walls and buildings",
 "h": "Drawing walls",
 "u": "walls.html#walls",
-"t": "Walls tool (W): click to add points, double-click or Enter to finish. Walls edit like Pen lines: points, widths, curves. Pick a style in the tool panel or in Properties. Height (ft) sets how tall it is for shadows and lighting; a 0 ft wall is a textured line that casts no shadow. Doors and windows snap to a wall, cut their own opening and slide along it. Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement). Walls view in the top bar shows what a virtual tabletop gets."
+"t": "Walls tool (W): click to add points, double-click or Enter to finish. Walls edit like Pen lines: points, widths, curves. Pick a style in the tool panel or in Properties. Height (ft) sets how tall it is for shadows and lighting; a 0 ft wall is a textured line that casts no shadow. Doors and windows snap to a wall, cut their own opening and slide along it. Wall kinds: normal, invisible (for the virtual tabletop only) and Blocks sight only (called terrain up to 0.9.26). Walls view in the top bar shows what a virtual tabletop gets."
 },
 {
 "p": "Walls and buildings",
 "h": "Walls players can see over New in the next update",
 "u": "walls.html#see-over",
-"t": "A fence, a railing or a low wall stops people walking through, but not looking across. A wall you can see: click it, and in Properties set In a VTT to Blocks movement only (fence, railing). A line that is not in the picture, such as the edge of a balcony in your art: use Pen > VTT walls and tick Players can see over it. These walls need one extra step in Foundry, and other tabletops leave them out: see Fences in a virtual tabletop. Try itPut a fieldstone wall round the inn's yard and set it to block movement only. The players see the bandits coming, and still have to use the gate."
+"t": "A fence, a railing or a low wall stops people walking through, but not looking across. A wall you can see: click it, and in Properties set In a VTT to Blocks movement only (fence, railing). A line that is not in the picture, such as the edge of a balcony in your art: use Pen > VTT walls and set Blocks to Movement only (see over it). These walls need one extra step in Foundry, and other tabletops leave them out: see Finish the map in Foundry. Try itPut a fieldstone wall round the inn's yard and set it to block movement only. The players see the bandits coming, and still have to use the gate."
+},
+{
+"p": "Walls and buildings",
+"h": "See it, not past it New in the next update",
+"u": "walls.html#see-past",
+"t": "For a boulder, a bush or a tent. Players see the thing itself, but not what is hiding behind it. Pick Pen > VTT walls and set Blocks to See it, not past it. Draw a closed loop round the thing. A single line hides nothing. Turn on Walls view to check: these loops are green, and walls that block movement only are orange. Export, and run the setup macro in Foundry. Other tabletops leave these loops out. A wall you have already drawn can do it too: Properties > In a VTT. Walls view. Green: players see the boulder, not what is behind it. Orange: they can look over the wall, not walk through it. Try"
+},
+{
+"p": "Walls and buildings",
+"h": "Locked, secret and barred doors New in the next update",
+"u": "walls.html#door-kinds",
+"t": "A door drawn in a wall has Type and Locked in Properties, and both now reach Foundry through the setup macro. One-way does not. For a door in a building, use In a VTT in the Build tool."
 },
 {
 "p": "Walls and buildings",
@@ -1222,7 +1234,7 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "The next update Not out yet",
 "u": "whats-new.html#next",
-"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Cliffs from the bottom: draw the foot of a cliff instead of its rim. Top edge or bottom edge Snow, frost and moss on walls. Effects on walls Lights: objects that give light say how high it sits, and every lamp keeps its shadows on maps with many lamps. Light height Fixed: a crash when placing art from a pack with badly written tags; props and lamps over a raised bridge l"
+"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Foundry setup macro: real windows, open, locked and secret doors, see-through gates and spot lights. Finish the map in Foundry See it, not past it: loops round boulders, bushes and tents that hide what is behind them. How to draw one Cliffs from the bottom: draw the foot of a cliff instead of its rim. Top edge or bottom edge Snow, frost and moss on walls. Effects on wall"
 },
 {
 "p": "What's new",
