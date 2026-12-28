@@ -22,7 +22,7 @@
       <li>The eye hides a layer, the lock stops it being changed. The number after a name is how many things it holds.</li>
       <li>Double-click a name to rename it. Right-click for copy, duplicate, move into a group, select everything on it, and new layers of each kind.</li>
       <li>Click the arrow on a layer to list what is on it; click a row to pick that one thing.</li>
-      <li>The buttons along the bottom add a layer, a mask, and ground, water, void and mist layers. Roof and rain layers come from the row of buttons in the Paint tool (<span class="ui">Add a paint layer</span>).</li>
+      <li>The buttons along the bottom add a layer, a mask, and ground, water, void and mist layers. The <span class="ui">...</span> button beside them has the rest, roof and rain among them. The row of buttons in the Paint tool (<span class="ui">Add a paint layer</span>) makes them too.</li>
       <li>New objects and prefabs go on the layer you have picked. Pick a group and they go on its top object layer; pick a ground, water or mist layer and they go on the nearest object layer above it. A locked or hidden layer takes nothing (the status bar says why).</li>
     </ul>
     <h3>Dragging rows</h3>
@@ -69,7 +69,7 @@
 <h2>Opacity and blend modes</h2>
 <p>Object, group, ground, roof and mist layers, and most objects, have an opacity and a blend mode (Multiply, Screen, Overlay and nine more) in Properties. Water, void and rain layers have no blend; cliffs, waterfalls, spills, fire and buildings have none either, and drawn roofs offer Normal, Multiply, Add and Subtract (see <a href="walls.html#roof-blend">Roof blend</a>). Every layer panel ends with the same Layer block: name, opacity, blend, tint, lit by the sun, scenes and mask. A half-transparent group fades as one picture, so the things inside it do not show through each other.</p>
 <p>Ground layers take a blend mode too, on the layer itself or from a group around it. Blended ground mixes with what is under it and is not lit again, like blended objects: Multiply reads right at night, Screen and Add stay bright in the dark.</p>
-<p>Mist and fog take blend modes too: Screen for a glowing haze, Add for magic light, Multiply with a dark or coloured fog for smoke or poison gas (white fog on Multiply or Overlay barely shows). For fog, set the blend on the Fog group, not on the Fog emitters layer: that layer only holds the markers, and its Properties has <span class="ui">Go to the fog</span>.</p>
+<p>Mist and fog take blend modes too: Screen for a glowing haze, Add for magic light, Multiply with a dark or coloured fog for smoke or poison gas (white fog on Multiply or Overlay barely shows). For fog, the Fog emitters layer's <span class="ui">Opacity</span> and <span class="ui">Blend</span> set the fog it makes (from 0.9.26); its other settings are on the fog itself: <span class="ui">Go to the fog</span>.</p>
 
 <h2 id="masks">Layer masks</h2>
 <p>A mask hides part of an object layer or a group without deleting anything, like a layer mask in Photoshop: half a statue buried in sand, a prop tucked under a cave wall, a rug cut off at a doorway, trees fading out at the map edge. White on the mask shows, black hides, grey is see-through.</p>

@@ -15,8 +15,8 @@
 
 <div class="tour" data-shot="editor" data-img="img/editor.jpg" data-alt="The Ink Hammer editor">
   <ol class="tour-list">
-    <li data-spot="menus"><b>Menus</b><span class="ui">File</span> (new, open, save, export, package, settings), <span class="ui">Edit</span> (undo, copy, paste, copy settings), <span class="ui">View</span> (fit, grid, size references, fast editing), <span class="ui">Window</span> (show or hide panels), <span class="ui">Tools</span> (Claude connection, Asset Manager, prefab builder, specialized tools), <span class="ui">Plugins</span> and <span class="ui">Help</span>.</li>
-    <li data-spot="title"><b>Map name and scenes</b>The open map's name. When the map is one of a set (the maps in the same folder), <span class="ui">&lt; 3 / 6 &gt;</span> sits under the name: the arrows go to the previous and next map, the number opens a list of them all. <span class="since">New in 0.9.25</span> Then come its scenes. Scenes are versions of the same map (day and night, before and after the battle). Click <span class="ui">+</span> to add one.</li>
+    <li data-spot="menus"><b>Menus</b><span class="ui">File</span> (new, open, save, export, package, settings), <span class="ui">Edit</span> (undo, copy, paste, copy settings), <span class="ui">View</span> (fit, grid, size references, fast editing), <span class="ui">Window</span> (show or hide panels), <span class="ui">Tools</span> (Claude connection, Asset Manager, prefab builder, specialized tools), <span class="ui">Plugins</span> and <span class="ui">Help</span>. Every entry is explained in <a href="menus.html">The menus</a>.</li>
+    <li data-spot="title"><b>Map name and scenes</b>The open map's name. When the map is one of a set (the maps in the same folder), <span class="ui">&lt; 3 / 6 &gt;</span> sits under the name: the arrows go to the previous and next map, the number opens a list of them all. <span class="since">New in 0.9.25</span> Then come its scenes. Scenes are versions of the same map (day and night, before and after the battle). Click <span class="ui">+</span> to add one. When the tabs don't fit beside the name they get their own row under the bar, and the <span class="ui">4 / 9</span> button lists every scene and every connected map. <span class="since">New in 0.9.26</span></li>
     <li data-spot="rail"><b>Tool rail</b>The tools, top to bottom in the order you usually build a map: Select, Paint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels, Grid. Hover a tool for its name and shortcut. See <a href="tools.html">The tools</a>.</li>
     <li data-spot="options"><b>Tool options</b>Settings for the tool you are using. The <span class="ui">?</span> button on its title shows how-to tips for that tool.</li>
     <li data-spot="map" data-pin="center"><b>The map</b>Drag with the middle mouse button (or hold <kbd>Space</kbd> and drag) to pan, turn the wheel to zoom, press <kbd>F1</kbd> to fit the whole map. The <span class="ui">+</span> on each edge makes or opens the map next door.</li>
@@ -32,12 +32,14 @@
 
 <h2 id="top-bar">The top bar <span class="since">New in 0.9.25</span></h2>
 <ul>
-  <li>The map's name sits over the <span class="ui">&lt; 3 / 6 &gt;</span> row, so a long name and the arrows both stay in view. <kbd>Ctrl</kbd>+<kbd>Page Down</kbd> and <kbd>Ctrl</kbd>+<kbd>Page Up</kbd> step through the set too.</li>
+  <li>The map's name sits over the <span class="ui">&lt; 3 / 6 &gt;</span> row, so a long name and the arrows both stay in view. <kbd>Ctrl</kbd>+<kbd>Page Down</kbd> and <kbd>Ctrl</kbd>+<kbd>Page Up</kbd> step through the set too. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Page Down</kbd> and <kbd>Page Up</kbd> step through the scenes of the open map.</li>
   <li><span class="ui">Grid</span>, <span class="ui">Snap</span> and <span class="ui">Wall snap</span> are small chips. Click one to turn it on or off; it lights up when on.</li>
   <li><span class="ui">Wall snap</span>: a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold <kbd>Alt</kbd> while you place or drag to put it down freely, or turn the chip off to lay props out freely all the time. It is the same switch as <span class="ui">Snap to walls</span> in the Place and Build options.</li>
 </ul>
 
-<h2>Panels</h2>
+<p>The small slider beside the render scale is <span class="ui">Render quality</span>: how sharp the 3D light is while you work. The gear at the far right opens Settings.</p>
+
+<h2 id="panels">Panels</h2>
 <p>Panels dock like Photoshop's: along the left, along the right and along the bottom, stacked, or floating over the map.</p>
 <ul>
   <li><b>Move a panel:</b> press on any empty part of its title bar and drag. Near the left or right column or the bottom, a blue box shows where it will go and the panels there make room when you let go. Let go over the map and it floats.</li>

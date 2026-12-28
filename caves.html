@@ -16,6 +16,8 @@
 <h2 id="cave-system">Cave systems <span class="since">New in 0.9.25</span></h2>
 <p>The cave tool is the <b>Cave systems</b> plugin. It adds <span class="ui">Tools &gt; Specialized &gt; Cave system...</span>, a panel with everything you need. If the menu does not show it, turn on <span class="ui">Cave systems</span> in <span class="ui">File &gt; Modules...</span>. It is an early version.</p>
 
+<figure class="shot"><img src="img/spec-cave.jpg" alt="A generated cave with lamps in it"><figcaption>A cave painted, generated and lit with five lamps.</figcaption></figure>
+
 <div class="progress"><span></span></div>
 <ol class="steps" data-save="caves">
 
@@ -75,8 +77,21 @@
 <h3 id="cave-unlink">Unlink</h3>
 <p><span class="ui">Unlink</span> in the panel makes the walls, the floor and the rock separate pieces. Editing one no longer changes the others: use it to build a house in the cave or to reshape the pieces by hand. Generate on an unlinked cave makes a new set of walls and leaves the old ones.</p>
 
+<h3 id="cave-carve">Carve a cave into a rock outcrop</h3>
+<p>A cave can be cut into one rock mass on a surface map instead of solid rock filling the whole map. The rock mass is a raised cliff shape: a closed cliff whose inside is high ground.</p>
+<ol>
+  <li>Draw the outcrop as a closed cliff with <span class="ui">Inside is</span> set to high ground. Give its top a rock texture if you like.</li>
+  <li>In the Cave system panel set <span class="ui">Carve into</span> to the outcrop.</li>
+  <li>Paint the passages and chambers inside it. Where a way in or out should be, paint across the outcrop's edge and on a little way past its rock face (a square or two). The rock face opens there.</li>
+  <li>Click <span class="ui">Generate cave system</span>.</li>
+</ol>
+<p>The cave is open from above: you see the rock top all round, and the cave walls drop from it to a floor level with the ground outside. The walls take the outcrop's height (<span class="ui">Wall height</span> is not used), there is no Cave rock layer, and the walls draw the floor texture themselves. Paint outside the outcrop stays ordinary painted ground. Generate again after repainting: the openings move to match the new paint, and sides you set to "no cliff" yourself stay as they are.</p>
+<h4 id="cave-roof">Rock roof</h4>
+<p>A carved cave has a rock roof: you still see into it from above, but it is lit like a cave. Inside is dim, daylight comes in at each way in and fades over about three squares, and the sun reaches in only through the openings, at its slant. Lamps light it as usual. <span class="ui">Rock roof</span> in the Cave system panel turns it off (open to the sky), and <span class="ui">Inside light</span> sets how much daylight is left deep inside (0 is dark, 1 is as bright as outside; 0.3 to start). A map with <span class="ui">Evenly lit</span> raised shows less of the difference.</p>
+<div class="callout"><b>Water through the cave</b><p>A river or pool inside the carved cave goes on a water layer above the Cave walls layer. Below it, the outcrop and the cave floor cover it.</p></div>
+
 <h3 id="cave-vtt">For a virtual tabletop</h3>
-<p>The Cave rock layer is a void layer, so <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void</span> makes the sight walls along it. Check them with <span class="ui">Walls view</span> before you export.</p>
+<p>For an underground cave: the Cave rock layer is a void layer, so <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void</span> makes the sight walls along it. Check them with <span class="ui">Walls view</span> before you export.</p>
 
 <h2 id="sun-holes">Sun holes <span class="since">New in 0.9.25</span></h2>
 <p>Sun holes are where the cave's ceiling is open to the sky: a hole in the roof, a crack in a wall, a volcano's mouth.</p>

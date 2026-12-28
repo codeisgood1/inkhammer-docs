@@ -8,11 +8,15 @@
     ["Start", [
       ["index.html", "Welcome"],
       ["getting-started.html", "Install and first launch"],
+      ["ways-to-start.html", "Ways to get started"],
       ["first-map.html", "Your first map"]
     ]],
     ["Using Ink Hammer", [
       ["interface.html", "The main window"],
+      ["menus.html", "The menus"],
       ["tools.html", "The tools"],
+      ["specialized.html", "Specialized tools"],
+      ["assets.html", "Your art library"],
       ["cliffs.html", "Cliffs, dunes and hills"],
       ["walls.html", "Walls and buildings"],
       ["water.html", "Water and waterfalls"],
@@ -30,7 +34,7 @@
       ["troubleshooting.html", "Troubleshooting"]
     ]]
   ];
-  var VERSION = "0.9.25";
+  var VERSION = "0.9.26";
 
   document.documentElement.classList.remove("no-js");
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();
@@ -227,11 +231,11 @@
     var tabs = box.querySelectorAll(":scope > .tab");
     var bar = el("div", { class: "tab-bar", role: "tablist" });
     var key = "tab:" + here + ":" + (box.id || "");
-    function show(i) {
+    function show(i, first) {
       tabs.forEach(function (t, j) { t.classList.toggle("on", i === j); });
       bar.querySelectorAll("button").forEach(function (b, j) { b.classList.toggle("on", i === j); });
       store(key, String(i));
-      if (tabs[i].id && history.replaceState) history.replaceState(null, "", "#" + tabs[i].id);
+      if (!first && tabs[i].id && history.replaceState) history.replaceState(null, "", "#" + tabs[i].id);
     }
     tabs.forEach(function (t, i) {
       var b = el("button", { type: "button", role: "tab" }, esc(t.dataset.title) + (t.dataset.key ? " <kbd>" + esc(t.dataset.key) + "</kbd>" : ""));
@@ -242,7 +246,7 @@
     var start = 0;
     tabs.forEach(function (t, i) { if (t.id && location.hash === "#" + t.id) start = i; });
     if (!location.hash && store(key)) start = Math.min(tabs.length - 1, +store(key) || 0);
-    show(start);
+    show(start, true);   // the first one leaves the address alone, so page.html#section links still land
     // a link to one tab: open it and show the tab bar, not the middle of the page
     if (tabs[start].id && location.hash === "#" + tabs[start].id) {
       var up = function () { box.scrollIntoView(); };
@@ -271,7 +275,7 @@
       '<div><h4></h4><p></p></div><div class="tour-nav"><button type="button" data-d="-1" aria-label="Previous">&larr;</button><button type="button" data-d="1" aria-label="Next">&rarr;</button></div>');
     var cur = -1;
     var pins = [];
-    function show(i) {
+    function show(i, first) {
       cur = (i + items.length) % items.length;
       var s = byId[items[cur].dataset.spot];
       box.style.left = s.x + "%"; box.style.top = s.y + "%"; box.style.width = s.w + "%"; box.style.height = s.h + "%";

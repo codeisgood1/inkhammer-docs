@@ -102,6 +102,26 @@
   <li><span class="ui">Bounce light</span> lifts shadows next to a lamp's pool or a sunlit wall and tints them with its colour.</li>
 </ul>
 
+<h2 id="props-in-scene">Props in the scene <span class="since">New in 0.9.26</span></h2>
+<p><span class="ui">Lights &gt; Props in the scene</span> settles props into the ground so they stop looking pasted on. Each has its own slider; 0 turns it off.</p>
+<ul>
+  <li><span class="ui">Ground colour</span>: props take on a little of the ground colour round them.</li>
+  <li><span class="ui">Edge wrap</span>: the colour behind a prop bleeds over its outline.</li>
+  <li><span class="ui">Ground at the foot</span>: the ground at a prop's foot is disturbed (or drifted, with a cover).</li>
+  <li><span class="ui">Soften props</span>: props are softened to the ground's sharpness.</li>
+  <li><span class="ui">Grain</span>: a fine grain over the whole map.</li>
+</ul>
+
+<h2 id="environment-effects">Environment effects: snow, frost, dust, wet, moss <span class="since">New in 0.9.26</span></h2>
+<p>Pick the scene's weather once, then say where it lands. With nothing set, the map stays clean.</p>
+<ol>
+  <li><b>Pick the cover.</b> <span class="ui">Lights &gt; Props in the scene &gt; Cover</span>: Snow, Frost, Dust, Wet or Moss. <span class="ui">Cover amount</span> is its strength.</li>
+  <li><b>Give it a place.</b> <span class="ui">Properties &gt; Environment &gt; Effects</span> on a layer or a layer folder sets how much it gets (a slider). A folder passes it to everything inside: ground paint, paths, cliffs, props and folders within it, until a layer sets its own.</li>
+  <li><b>Buildings:</b> <span class="ui">Build &gt; Floor effects</span>. Left unset, rooms open to the sky get full cover and roofed rooms none, which is right for most maps.</li>
+  <li><b>One prop or line:</b> its own <span class="ui">Effects</span> slider in Properties, for a barrel under the eaves (0) or a ruined wall half buried in snow. Paths, wall-set lines, lines of assets and cliffs have it too; bridge lines do not.</li>
+</ol>
+<p>Snow drifts against walls and props, sits on cliff lips and ledges and on the top faces of props. Moss climbs cliff faces from the foot. Trodden paths look right at about half strength.</p>
+
 <h2 id="speed-switches">Speed switches</h2>
 <figure><img src="img/speed-switches.jpg" alt="The speed switches" style="max-width:420px"></figure>
 <p>The row of switches at the top right of the window turns heavy effects off while you work: <b>sun shadows</b>, <b>lamp shadows</b>, <b>contact shade</b>, <b>animation</b>, <b>draft detail</b> and the <b>void</b>, then the <b>render scale</b>. A lit switch is on.</p>

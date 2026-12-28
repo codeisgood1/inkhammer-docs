@@ -1,4 +1,4 @@
-// Written by map-editor/devtools/docs_shots.gd: where each part of the window is in the
+// Written by tools/docs_shots.py: where each part of the window is in the
 // screenshots (percent of the window). Re-run it after UI changes.
 window.INK_SHOTS = {
 	"editor": {
@@ -13,8 +13,8 @@ window.INK_SHOTS = {
 			{
 				"h": 1.81,
 				"id": "title",
-				"w": 9.43,
-				"x": 31.64,
+				"w": 9.67,
+				"x": 29.24,
 				"y": 1.41
 			},
 			{
@@ -27,15 +27,15 @@ window.INK_SHOTS = {
 			{
 				"h": 10.24,
 				"id": "options",
-				"w": 13.13,
+				"w": 15.94,
 				"x": 3.75,
 				"y": 4.42
 			},
 			{
-				"h": 74.63,
+				"h": 76.31,
 				"id": "map",
-				"w": 65.16,
-				"x": 17.34,
+				"w": 62.34,
+				"x": 20.16,
 				"y": 5.22
 			},
 			{
@@ -56,34 +56,34 @@ window.INK_SHOTS = {
 				"h": 2.81,
 				"id": "levels",
 				"w": 8.2,
-				"x": 57.6,
+				"x": 73.83,
 				"y": 7.83
 			},
 			{
-				"h": 92.97,
+				"h": 35.1,
 				"id": "layers",
 				"w": 16.99,
 				"x": 82.97,
 				"y": 4.42
 			},
 			{
-				"h": 75.64,
+				"h": 57.27,
 				"id": "properties",
-				"w": 16.23,
-				"x": 66.39,
-				"y": 4.42
+				"w": 16.99,
+				"x": 82.97,
+				"y": 40.12
 			},
 			{
-				"h": 16.73,
+				"h": 15.06,
 				"id": "assets",
-				"w": 65.39,
-				"x": 17.23,
-				"y": 80.66
+				"w": 62.58,
+				"x": 20.04,
+				"y": 82.33
 			},
 			{
 				"h": 1.71,
 				"id": "status",
-				"w": 53.91,
+				"w": 53.85,
 				"x": 1.88,
 				"y": 97.79
 			}

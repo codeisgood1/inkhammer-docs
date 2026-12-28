@@ -1,6 +1,54 @@
 // Search index for the guide, written by tools/build_docs_index.py. Do not edit.
 window.INK_SEARCH = [
 {
+"p": "Your art library",
+"h": "Your art library",
+"u": "assets.html",
+"t": "Finding art, bringing in your own, and saving groups of props to use again."
+},
+{
+"p": "Your art library",
+"h": "Finding art",
+"u": "assets.html#find",
+"t": "The Assets panel along the bottom holds everything. Type in Search assets: names and tags both work, so kitchen finds pots as well as the word. The list beside it narrows things down to one collection. Click a picture, then click the map. Hold Shift to place several. Double-click a picture to edit it (size, height, relief). Manage opens the Asset Manager. + New adds your own art. Try itSearch barrel, place three with Shift held, then turn each a different way with R."
+},
+{
+"p": "Your art library",
+"h": "Asset Manager",
+"u": "assets.html#manager",
+"t": "Tools > Asset Manager... or Ctrl+Shift+A. The whole library with room to work: collections on the left, art in the middle, the picked asset on the right. Collections. Untick a collection you never use and it leaves the Assets panel. Maps that use its art still open correctly. Names and tags. Click an asset and add tags on the right. Pick several to tag them all at once. Height. The height in feet decides how long its shadow is. A rug is 0, a table about 3, a wardrobe about 6. Height map. Gives the picture relief, so a lamp catches its edges. Design 3D shape. Right-click an asset for this when "
+},
+{
+"p": "Your art library",
+"h": "Bring in your own art",
+"u": "assets.html#new",
+"t": "Tools > New assets... or + New on the Assets panel. Use PNG pictures with a see-through background for props; JPG is fine for ground. Say what you are adding: props, flat decals, ground textures, a wall set, a path set, doors and windows or a cliff set. Name the folder it goes in. Click Import images... or Import a folder.... Your originals are copied, never changed. Use a folder in place leaves them where they are. Props or flat decals?If it stands up, it is a prop and casts a shadow. If you could walk over it (a rug, a stain, chalk marks), it is a decal."
+},
+{
+"p": "Your art library",
+"h": "Set the sizes",
+"u": "assets.html#setup",
+"t": "Art from elsewhere rarely knows how big it is. Tools > Set up assets (import)... shows a folder's pictures on a grid where one square is 5 feet. Pick the folder on the left and check what it is under This folder is. Set Px per square if the whole set was drawn at one scale, or click a picture and set its Size (squares). Set Height (ft) for things that stand up. Click Apply. The pictures themselves are not touched. Try itA bed is about 1.3 squares long and 2 feet high. Set one bed right, then judge everything else in the set against it."
+},
+{
+"p": "Your art library",
+"h": "Slice a sheet",
+"u": "assets.html#slice",
+"t": "For one picture with many props on it. Tools > Slice a sheet... finds each piece and cuts it out. Eight pieces found by themselves on a plain background. Open sheet.... A plain, bright background that is not used in the art works best. Check the boxes. One prop in two boxes: select both and click Merge, or raise Join gap. Two props in one: select it, delete it and drag new boxes. Click a piece in the list to name it. Choose the Type and Pack name, then Import pieces. Try itDraw six potion bottles on one sheet of paper, photograph it straight down, and slice it. Your own art, in your own map, t"
+},
+{
+"p": "Your art library",
+"h": "Prefabs",
+"u": "assets.html#prefabs",
+"t": "A prefab is a group you can place in one click: a laid table, a loaded cart, a campsite. The ones that come with Ink Hammer are in the Prefabs tab of the Assets panel. From something on your map: select the pieces, right-click and choose Make prefab from these.... From scratch: Tools > Prefab builder... gives you a clean sheet. Your map is put aside and comes back when you finish. Build the group on the sheet with any tool. Type a name in the bar at the top. Click Save prefab. Also save as one image draws faster when you use dozens, but each piece can no longer be moved. Changing a prefab late"
+},
+{
+"p": "Your art library",
+"h": "Pink squares",
+"u": "assets.html#missing",
+"t": "A pink square is art the map uses that this computer does not have. Turn its pack on in File > Modules..., or ask whoever sent the map to use File > Package map with its assets...."
+},
+{
 "p": "Caves and light rays",
 "h": "Caves and light rays",
 "u": "caves.html",
@@ -10,7 +58,7 @@ window.INK_SEARCH = [
 "p": "Caves and light rays",
 "h": "Cave systems New in 0.9.25",
 "u": "caves.html#cave-system",
-"t": "The cave tool is the Cave systems plugin. It adds Tools > Specialized > Cave system..., a panel with everything you need. If the menu does not show it, turn on Cave systems in File > Modules.... It is an early version."
+"t": "The cave tool is the Cave systems plugin. It adds Tools > Specialized > Cave system..., a panel with everything you need. If the menu does not show it, turn on Cave systems in File > Modules.... It is an early version. A cave painted, generated and lit with five lamps."
 },
 {
 "p": "Caves and light rays",
@@ -56,9 +104,15 @@ window.INK_SEARCH = [
 },
 {
 "p": "Caves and light rays",
+"h": "Carve a cave into a rock outcrop",
+"u": "caves.html#cave-carve",
+"t": "A cave can be cut into one rock mass on a surface map instead of solid rock filling the whole map. The rock mass is a raised cliff shape: a closed cliff whose inside is high ground. Draw the outcrop as a closed cliff with Inside is set to high ground. Give its top a rock texture if you like. In the Cave system panel set Carve into to the outcrop. Paint the passages and chambers inside it. Where a way in or out should be, paint across the outcrop's edge and on a little way past its rock face (a square or two). The rock face opens there. Click Generate cave system. The cave is open from above: y"
+},
+{
+"p": "Caves and light rays",
 "h": "For a virtual tabletop",
 "u": "caves.html#cave-vtt",
-"t": "The Cave rock layer is a void layer, so Tools > Specialized > Generate VTT walls from void makes the sight walls along it. Check them with Walls view before you export."
+"t": "For an underground cave: the Cave rock layer is a void layer, so Tools > Specialized > Generate VTT walls from void makes the sight walls along it. Check them with Walls view before you export."
 },
 {
 "p": "Caves and light rays",
@@ -220,13 +274,13 @@ window.INK_SEARCH = [
 "p": "Your first map",
 "h": "Your first map",
 "u": "first-map.html",
-"t": "A roadside tavern, from a blank map to files you can play on. Tick each step off as you go; this page remembers where you got to."
+"t": "A roadside tavern, from a blank map to files you can play on. Tick each step off as you go; this page remembers where you got to. Want something quicker first? See Ways to get started."
 },
 {
 "p": "Your first map",
 "h": "Make the map",
 "u": "first-map.html#make-the-map",
-"t": "On the start screen click New map... (or File > New map, Ctrl+N). Name it, pick Medium 30x20 and click Create map. A new map comes with a stack of empty layers ready to use: Floor, Paths, Floor Decals, Objects, Walls, Canopy and Above Walls."
+"t": "On the start screen click New map... (or File > New map, Ctrl+N). Name it, pick Medium 30x20 and click Create map. A new map comes with a stack of empty layers ready to use: Floor at the bottom, then Paths, Walls, Floor Decals, an Objects group (Furniture and Props), Canopy, and Above Walls on top."
 },
 {
 "p": "Your first map",
@@ -238,13 +292,13 @@ window.INK_SEARCH = [
 "p": "Your first map",
 "h": "Build the tavern",
 "u": "first-map.html#build-the-tavern",
-"t": "Pick Build (U) and drag a rectangle for the main hall. Walls, floor and ink lines appear on their own. Drag another rectangle touching the first to add a kitchen; the shared wall becomes a thin inner wall. Draw a rectangle inside a room to split it into two. Use the doors mode in the bar over the map, pick a door, and click a wall. It cuts its own opening."
+"t": "Pick Build (U) and drag a rectangle for the main hall. Walls, floor and ink lines appear on their own. Drag another rectangle touching the first to add a kitchen; the shared wall becomes a thin inner wall. Draw a rectangle inside a room to split it into two. Press 8 (or click Door in the bar over the map), pick a door, and click a wall. It cuts its own opening."
 },
 {
 "p": "Your first map",
 "h": "Furnish it",
 "u": "first-map.html#furnish-it",
-"t": "In the Assets panel at the bottom, type table in Search assets. Click a table, then click inside the hall. Hold Shift to place several. R turns the selection 15 degrees, F mirrors it, Ctrl+drag drags out a copy. Furniture goes on the Furniture layer and small things on Props, so you can hide or lock them separately."
+"t": "In the Assets panel at the bottom, type table in Search assets. Click a table, then click inside the hall. Hold Shift to place several. R turns the selection 15 degrees, F mirrors it, Ctrl+drag drags out a copy. New props go on the layer picked in Layers. Pick Furniture for tables and beds and Props for small things, and you can hide or lock them separately later. In a hurry? In Build, click a room, pick a Room kit and click Furnish."
 },
 {
 "p": "Your first map",
@@ -274,7 +328,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Install and first launch",
 "u": "getting-started.html",
-"t": "Ink Hammer runs from its own folder. There is no installer: unzip it and start it. Windows will warn you the first time. This is expected. Ink Hammer has no installer and changes nothing on your system: you unzip the folder and run Ink Hammer.exe. Because this beta is not code-signed yet, Windows SmartScreen shows a blue box saying Windows protected your PC and \"unknown publisher\". Click More info, then Run anyway. You only need to do this once. Some antivirus programs may also ask about it; allow Ink Hammer.exe from the folder you unzipped. Only run a copy you downloaded from the official sto"
+"t": "Ink Hammer runs from its own folder. There is no installer: unzip it and start it. If you bought it on Steam, Steam installs and updates everything: press Play and skip to What is in the folder. Windows will warn you the first time. This is expected. Ink Hammer has no installer and changes nothing on your system: you unzip the folder and run Ink Hammer.exe. Because it is not code-signed yet, Windows SmartScreen shows a blue box saying Windows protected your PC and \"unknown publisher\". Click More info, then Run anyway. You only need to do this once. Some antivirus programs may also ask about it"
 },
 {
 "p": "Install and first launch",
@@ -286,13 +340,19 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Updating",
 "u": "getting-started.html#updating",
-"t": "Help > Check for updates... says whether a newer version is out and opens the download page. New in 0.9.25 Unzip the new app zip over your Ink Hammer folder and choose Replace. The art packs and your own imports stay as they are. Download a pack again only when the release notes say it changed."
+"t": "Help > Check for updates... says whether a newer version is out and opens the download page (the Steam version has no such entry: Steam updates it). New in 0.9.25 Unzip the new app zip over your Ink Hammer folder and choose Replace. The art packs, your own imports and your maps stay as they are. Download a pack again only when the release notes say it changed. Don't delete the old folder firstVersions before 0.9.26 saved new maps and exports inside the program folder (Ink Hammer\\maps and Ink Hammer\\exports). Unzipping over it keeps them; deleting the folder deletes them too. Start 0.9.26 once "
+},
+{
+"p": "Install and first launch",
+"h": "Where your files are saved",
+"u": "getting-started.html#save-folder",
+"t": "Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds Maps, Exports and Anvil Pack (art you import, and prefabs and path sets you make). Normally that is Documents\\Ink Hammer, or Documents\\Ink Hammer Files when you unzipped the program itself into Documents. New in 0.9.26 To use another folder, such as one on a backup drive, open Settings > Files > Choose folder..., or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and still open."
 },
 {
 "p": "Install and first launch",
 "h": "What is in the folder",
 "u": "getting-started.html#what-is-in-the-folder",
-"t": "Folder or fileWhat it holds Ink Hammer.exeThe program. ModulesThe art packs (anvilnink.pack-core, anvilnink.pack-items) and the built-in tool plugins. Turn any of them off in File > Modules... Anvil PackYour own imports, saved prefabs and wall or path sets. Images you copy in here show up the next time you start Ink Hammer (or after Rescan). mapsWhere new maps are saved unless you pick another folder. exportsWhere exports go unless you pick another folder. mcpThe connector that lets Claude work in Ink Hammer (see Connect Claude). docsThis guide. Open docs\\index.html any time, or use Help > Use"
+"t": "Folder or fileWhat it holds Ink Hammer.exeThe program. ModulesThe art packs (anvilnink.pack-core, anvilnink.pack-items) and the built-in tool plugins. Turn any of them off in File > Modules... Anvil PackYour own imports, saved prefabs and wall or path sets. Images you copy in here show up the next time you start Ink Hammer (or after Rescan). maps, exportsOnly in an install from before 0.9.26: where new maps and exports used to go. Keep them; they still open. mcpThe connector that lets Claude work in Ink Hammer (see Connect Claude). docsThis guide. Open docs\\index.html any time, or use Help > U"
 },
 {
 "p": "Install and first launch",
@@ -310,7 +370,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Make a new map",
 "u": "getting-started.html#make-a-new-map",
-"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can change all of it later in File > Settings. Click Create map and the editor opens. Next: Your first map."
+"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Save in starts in Documents\\Ink Hammer\\Maps, then in the last folder you made a map in. Exports go to Documents\\Ink Hammer\\Exports unless you pick another folder. Both stay put when you update. New in 0.9.26 Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can change all o"
 },
 {
 "p": "Install and first launch",
@@ -322,19 +382,19 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Ink Hammer user guide",
 "u": "index.html",
-"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or any virtual tabletop."
+"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or any virtual tabletop. This guide is for 0.9.26Have an older version? Things it does not have yet are marked New in 0.9.26. Your version is in Help > About Ink Hammer."
 },
 {
 "p": "Welcome",
 "h": "Start here",
 "u": "index.html#start-here",
-"t": "Step 1Install and first launchUnzip, run Ink Hammer.exe, and find your way around the start screen. Step 2Your first mapA tavern from blank map to finished export, one tool at a time. Step 3The main windowClick around a screenshot of the editor to learn every panel."
+"t": "Step 1Install and first launchUnzip, run Ink Hammer.exe, and find your way around the start screen. Step 2Ways to get startedFour ways in, from five minutes of looking around to an inn you can play in. Step 3Your first mapA tavern from blank map to finished export, one tool at a time. Step 4The main windowClick around a screenshot of the editor to learn every panel."
 },
 {
 "p": "Welcome",
 "h": "Look things up",
 "u": "index.html#look-things-up",
-"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery water look, rivers that flow, the sea, waterfalls and spills. Caves and light raysPaint a cave floor and generate its walls, open sun holes, paint shafts of light. Light and shadowDaylight, the sun, lamps, shadows and the speed swit"
+"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. Specialized toolsCaves, fire, rain, fog, the sea, rocks, scatter brush, trees and builders. The menusEvery menu and window, with a picture and what it is for. Your art libraryFind art, import your own, slice sheets, make prefabs. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery wa"
 },
 {
 "p": "Welcome",
@@ -346,13 +406,13 @@ window.INK_SEARCH = [
 "p": "The main window",
 "h": "The main window",
 "u": "interface.html",
-"t": "The map fills the window and the panels float around it. Click a number, or use the arrow keys, to step through every part. MenusFile (new, open, save, export, package, settings), Edit (undo, copy, paste, copy settings), View (fit, grid, size references, fast editing), Window (show or hide panels), Tools (Claude connection, Asset Manager, prefab builder, specialized tools), Plugins and Help. Map name and scenesThe open map's name. When the map is one of a set (the maps in the same folder), < 3 / 6 > sits under the name: the arrows go to the previous and next map, the number opens a list of the"
+"t": "The map fills the window and the panels float around it. Click a number, or use the arrow keys, to step through every part. MenusFile (new, open, save, export, package, settings), Edit (undo, copy, paste, copy settings), View (fit, grid, size references, fast editing), Window (show or hide panels), Tools (Claude connection, Asset Manager, prefab builder, specialized tools), Plugins and Help. Every entry is explained in The menus. Map name and scenesThe open map's name. When the map is one of a set (the maps in the same folder), < 3 / 6 > sits under the name: the arrows go to the previous and n"
 },
 {
 "p": "The main window",
 "h": "The top bar New in 0.9.25",
 "u": "interface.html#top-bar",
-"t": "The map's name sits over the < 3 / 6 > row, so a long name and the arrows both stay in view. Ctrl+Page Down and Ctrl+Page Up step through the set too. Grid, Snap and Wall snap are small chips. Click one to turn it on or off; it lights up when on. Wall snap: a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold Alt while you place or drag to put it down freely, or turn the chip off to lay props out freely all the time. It is the same switch as Snap to walls in the Place and Build options."
+"t": "The map's name sits over the < 3 / 6 > row, so a long name and the arrows both stay in view. Ctrl+Page Down and Ctrl+Page Up step through the set too. Ctrl+Shift+Page Down and Page Up step through the scenes of the open map. Grid, Snap and Wall snap are small chips. Click one to turn it on or off; it lights up when on. Wall snap: a prop you place or drag near a wall inside a building turns its back to the wall and sits flush against it. Hold Alt while you place or drag to put it down freely, or turn the chip off to lay props out freely all the time. It is the same switch as Snap to walls in th"
 },
 {
 "p": "The main window",
@@ -388,7 +448,7 @@ window.INK_SEARCH = [
 "p": "Layers",
 "h": "The Layers panel",
 "u": "layers.html#the-layers-panel",
-"t": "The top of the list is drawn last, over everything else. Drag a layer up or down to reorder it. Drag objects between layers too. The eye hides a layer, the lock stops it being changed. The number after a name is how many things it holds. Double-click a name to rename it. Right-click for copy, duplicate, move into a group, select everything on it, and new layers of each kind. Click the arrow on a layer to list what is on it; click a row to pick that one thing. The buttons along the bottom add a layer, a mask, and ground, water, void and mist layers. Roof and rain layers come from the row of but"
+"t": "The top of the list is drawn last, over everything else. Drag a layer up or down to reorder it. Drag objects between layers too. The eye hides a layer, the lock stops it being changed. The number after a name is how many things it holds. Double-click a name to rename it. Right-click for copy, duplicate, move into a group, select everything on it, and new layers of each kind. Click the arrow on a layer to list what is on it; click a row to pick that one thing. The buttons along the bottom add a layer, a mask, and ground, water, void and mist layers. The ... button beside them has the rest, roof"
 },
 {
 "p": "Layers",
@@ -518,9 +578,141 @@ window.INK_SEARCH = [
 },
 {
 "p": "Light and shadow",
+"h": "Props in the scene New in 0.9.26",
+"u": "lighting.html#props-in-scene",
+"t": "Lights > Props in the scene settles props into the ground so they stop looking pasted on. Each has its own slider; 0 turns it off. Ground colour: props take on a little of the ground colour round them. Edge wrap: the colour behind a prop bleeds over its outline. Ground at the foot: the ground at a prop's foot is disturbed (or drifted, with a cover). Soften props: props are softened to the ground's sharpness. Grain: a fine grain over the whole map."
+},
+{
+"p": "Light and shadow",
+"h": "Environment effects: snow, frost, dust, wet, moss New in 0.9.26",
+"u": "lighting.html#environment-effects",
+"t": "Pick the scene's weather once, then say where it lands. With nothing set, the map stays clean. Pick the cover. Lights > Props in the scene > Cover: Snow, Frost, Dust, Wet or Moss. Cover amount is its strength. Give it a place. Properties > Environment > Effects on a layer or a layer folder sets how much it gets (a slider). A folder passes it to everything inside: ground paint, paths, cliffs, props and folders within it, until a layer sets its own. Buildings: Build > Floor effects. Left unset, rooms open to the sky get full cover and roofed rooms none, which is right for most maps. One prop or "
+},
+{
+"p": "Light and shadow",
 "h": "Speed switches",
 "u": "lighting.html#speed-switches",
 "t": "The row of switches at the top right of the window turns heavy effects off while you work: sun shadows, lamp shadows, contact shade, animation, draft detail and the void, then the render scale. A lit switch is on. No sun shadows?Check the first switch (the sun). When it is off, no sun shadows show in the editor, even with Cast shadows ticked. The Lights panel says so and has a Show sun shadows button. Exports always have every effect. View > Fast editing turns all of them off and drops the render scale to 50%. View > Full quality turns them back on. The switches are saved on your computer, not"
+},
+{
+"p": "The menus",
+"h": "The menus",
+"u": "menus.html",
+"t": "Every menu, entry by entry, with a picture of each and the windows they open. You rarely need more than Save, Undo and Export; the rest is here for when you do."
+},
+{
+"p": "The menus",
+"h": "File",
+"u": "menus.html#file",
+"t": "EntryWhat it does and when to use it New map...Name, size and grid for a new map. Ctrl+N Open...Any .anvilmap file. Ctrl+O SaveSaves, and keeps the version before as a .bak file beside it. Ctrl+S Save as...A copy under another name. Good before a big change. On a map with levels it offers to copy the whole set. Ctrl+Shift+S Export...Pictures and virtual tabletop files. See Exporting for play. Ctrl+E Package map with its assets...One folder with the map and all the art it uses, to move to another computer or send to a friend who has Ink Hammer. Modules...Turn art packs and tool plugins on and o"
+},
+{
+"p": "The menus",
+"h": "The Modules window",
+"u": "menus.html#modules",
+"t": "Art packs and plugins you own, each with a tick. Untick one to switch it off: maps keep working, only its tool or art is hidden. Install module file... adds one you downloaded."
+},
+{
+"p": "The menus",
+"h": "Edit",
+"u": "menus.html#edit",
+"t": "EntryWhat it does and when to use it UndoBack one step. Each stroke, move or setting is one step. Ctrl+Z RedoForward again. Ctrl+Y CutCtrl+X CopyWorks between maps: copy, open another map, paste. Ctrl+C PasteCtrl+V DuplicateA copy beside the original. Ctrl+D Copy settingsCopies how a thing looks (size, tint, light colour), not the thing. Ctrl+Shift+C Paste settingsPuts that look on others of the same kind. Ctrl+Shift+V DeleteDel Select allCtrl+A Try itGet one torch exactly right. Click it, Copy settings, box-select the other torches, Paste settings. They all match."
+},
+{
+"p": "The menus",
+"h": "View",
+"u": "menus.html#view",
+"t": "EntryWhat it does and when to use it Fit mapThe whole map in the window. F1 GridShows or hides the grid lines. Snap to gridThings you place or move jump to the grid. Off to start with; hold Alt to ignore it. Show shadow shapes (3D)Draws the 3D shape each object uses for its shadow. Use it when a shadow looks wrong. Size referencesPuts a figure on the map (a person, a horse...) to judge size by. They are never exported. Remove all size references clears them. Fast editing (effects off, 50% render)For big maps or slow computers. Exports are not affected. Full qualityTurns everything back on. Try"
+},
+{
+"p": "The menus",
+"h": "Window",
+"u": "menus.html#window",
+"t": "Ticks show or hide each panel: Tools, Tool options, Tool bar, Layers, Properties, Assets and 3D view. Put floating panels back docks any panel you pulled out over the map.Reset layout puts everything back where it started, sizes too. How to move and dock panels: Panels.Try itLost a panel? Window > Reset layout brings back every one."
+},
+{
+"p": "The menus",
+"h": "Tools",
+"u": "menus.html#tools-menu",
+"t": "EntryWhat it does and when to use it Local API for ClaudeLets the Claude desktop app work in Ink Hammer. Off unless you tick it. See Connect Claude. Brush settings...Brush shape, size and splatter. See below. Scenes...A new version of this map. See below. Map background...What shows where nothing is painted. See below. Prefab builder...A clean sheet to build a reusable group on. See Prefabs. Check map...Looks for mistakes. See below. Asset Manager...The whole art library. See Your art library. Ctrl+Shift+A Slice a sheet...Cuts one picture with many props on it into separate assets. New assets."
+},
+{
+"p": "The menus",
+"h": "Brush settings",
+"u": "menus.html#brush",
+"t": "One brush is shared by every painting tool. Size, Strength and Softness are also on the bar over the map; the rest is here. Rough edge breaks up the outline.Scatter, Size jitter and Dabs throw the paint about, like a splatter brush.Soft, Hard, Rough and Spray set the lot in one click. Image... uses your own picture as the brush.Try itFor mud at the edge of a road, click Spray and dab along the verge on a mud layer."
+},
+{
+"p": "The menus",
+"h": "Scenes",
+"u": "menus.html#scenes",
+"t": "Scenes are versions of one place: day and night, before and after the fire. Tools > Scenes... or the + beside the map's name makes the next one. A ticked layer is shared: change it in one scene and it changes in both.An unticked layer is copied, so each scene has its own.Night version sets night lighting and switches lamps on for you.Double-click a scene's tab to rename it; right-click to delete it.Try itYour tavern burns down in act two. Make a scene called Burnt, untick Furniture and Props, then swap the tables for wreckage and paint a fire. The first scene stays tidy."
+},
+{
+"p": "The menus",
+"h": "Map background",
+"u": "menus.html#background",
+"t": "The background sits under everything. It shows wherever no ground is painted, and through void layers. Colour sets a flat colour.From assets... or From a file... uses a picture. It is copied beside the map, so it travels with it.Darken pushes it back so the map stands out.Try itFor a tower top, use a picture of a town far below as the background and paint only the roof."
+},
+{
+"p": "The menus",
+"h": "Check map",
+"u": "menus.html#check",
+"t": "Lists things that are easy to miss: missing art, props off the edge, two copies on top of each other, lamps that throw a hard wedge of shadow, empty layers. Click a line to jump to it. It never changes anything. Empty layers in this list are harmless: a new map starts with several."
+},
+{
+"p": "The menus",
+"h": "Plugins",
+"u": "menus.html#plugins",
+"t": "The same tools as Tools > Specialized, grouped by the plugin that adds them. Plugins you install yourself show up here too. Modules and plugins... opens the Modules window."
+},
+{
+"p": "The menus",
+"h": "Help",
+"u": "menus.html#help",
+"t": "EntryWhat it does and when to use it Help topics...This guide in a window inside Ink Hammer, opened at the tool you are using. Shift+F1 User guide (in your browser)The copy that came with your version. The newest is at help.inkhammer.com. Keyboard shortcutsA short list. The full one is here. Connect Claude (MCP)...A reminder of the setup steps. Report a bug...A short form with an optional picture. Your version and graphics card are added for you. Register Ink Hammer...For copies bought on Payhip or itch.io. Optional. The Steam version does not have it. License agreement...What you may do with "
+},
+{
+"p": "The menus",
+"h": "Settings",
+"u": "menus.html#settings",
+"t": "File > Settings..., Ctrl+, or the gear at the top right. Map size, grid lines and Levels are saved with the open map. The rest is kept on your computer."
+},
+{
+"p": "The menus",
+"h": "Map",
+"u": "menus.html#settings-map",
+"t": "Name, feet per square and size. To make a map bigger, set the new Width (squares) and Height (squares), choose which side grows under Where, and click Change map size. Undo works on it."
+},
+{
+"p": "The menus",
+"h": "Grid and snapping",
+"u": "menus.html#settings-grid",
+"t": "Square or hex, how strong the lines are and their colour, and what things snap to."
+},
+{
+"p": "The menus",
+"h": "Interface",
+"u": "menus.html#settings-interface",
+"t": "Show tool names under icons puts words under the tool buttons, a help while you learn. Show tips in Tool Options prints how-to notes in the panel. Usage stats are off unless you turn them on."
+},
+{
+"p": "The menus",
+"h": "Files",
+"u": "menus.html#settings-files",
+"t": "Where your maps, exports and imported art are kept. Choose folder... moves it, for example to a drive that is backed up. New in 0.9.26"
+},
+{
+"p": "The menus",
+"h": "Speed",
+"u": "menus.html#settings-speed",
+"t": "The same switches as the top bar, with words, plus helpers for big maps such as Rest when idle. None of them change your exports."
+},
+{
+"p": "The menus",
+"h": "Levels",
+"u": "menus.html#settings-levels",
+"t": "How the floor below shows through this one: blur, haze, scale and shift, or a picture of your own instead. See Levels."
 },
 {
 "p": "Keyboard shortcuts",
@@ -535,28 +727,124 @@ window.INK_SEARCH = [
 "t": "These work while the Layers panel is in use and a layer (not an object) is picked. KeyWhat it does Ctrl+clickAdd a layer or object to the pick, or take it out Shift+clickPick every row between the last click and this one Ctrl+A / EscPick every layer / let go of the pick Alt+Up / DownMove the picked layers up or down Alt+Right / LeftInto the group above / out of its group Ctrl+G / Ctrl+Shift+GGroup the picked layers / ungroup Ctrl+DDuplicate the picked layers Ctrl+C / VCopy the picked layers / paste them above the current one F2Rename DelDelete the picked layers"
 },
 {
+"p": "Specialized tools",
+"h": "Specialized tools",
+"u": "specialized.html",
+"t": "Caves, fire, weather, the sea, rocks and builders. What each one is for, how to use it, and something to try. These live in Tools > Specialized so they do not crowd the tool rail. Most are built-in plugins: File > Modules... switches each one off or on. Switching one off only hides the tool. Maps that use it still look the same. I want...Use A cave or mineCave system Something burningFire, Fire builder Bad weatherRain, Fog SunbeamsLight rays A beach or the open seaOcean & coast, Wave direction A waterfallWaterfall Rocky groundRocks & outcrops Lots of small things, quicklyScatter brush A tree n"
+},
+{
+"p": "Specialized tools",
+"h": "Cave system",
+"u": "specialized.html#cave",
+"t": "Paint where people can walk. The walls, the rock and the darkness are made around it. Where: Tools > Specialized > Cave system... Click New cave floor, then Paint the floor, and paint the chambers and tunnels.Pick Walls: Rough cave, Worked stone or Earth wall.Click Generate cave system.It will be dark. That is right: add lamps every two or three squares. Sun holes, carving into an outcrop and reshaping walls: Caves and light rays. New in 0.9.25 Try itPaint one big chamber and two thin tunnels off opposite sides of the map. Leave an unpainted island in the chamber and it becomes a pillar to hid"
+},
+{
+"p": "Specialized tools",
+"h": "Fire",
+"u": "specialized.html#fire",
+"t": "Flames, smoke, sparks and flickering light, painted where it burns. Where: Tools > Specialized > Fire, or Paint fire... in the Paint tool Pick a look in the panel: Burnt out, Embers, Campfire, Blaze or Inferno.Drag on the map. Each stroke is one fire; [ and ] change the width.Click a fire with Select to change its look, smoke and light in Properties. For a fire along an exact line, draw it with the Pen and pick Fire. Try itDrag a Blaze along one wall of a barn, then a short Embers stroke where it started."
+},
+{
+"p": "Specialized tools",
+"h": "Fire builder",
+"u": "specialized.html#fire-builder",
+"t": "Makes your own fire look and saves it by name beside the built-in ones. Where: Tools > Specialized > Fire builder..., or the button in the Fire panel Open the look closest to what you want.Move the sliders; the picture at the top changes as you go. + adds flame pictures of your own.Type a new name and click Save. Use for new fires makes the Fire tool paint with it. Reset to factory brings back a built-in look you saved over.Try itOpen Blaze, set Flame colour to green and save it as Witchfire."
+},
+{
+"p": "Specialized tools",
+"h": "Rain",
+"u": "specialized.html#rain",
+"t": "Falling rain, wet ground and puddles over the whole map or part of it. Where: Tools > Specialized > Rain... Click a preset, from Drizzle to Thunderstorm. The picture beside it shows the look.Set Heaviness, Puddles and Wind.Under Where choose the whole map or only where you paint.Click Apply. Everything else is in the rain layer's Properties. Rooms stay dry. Lightning flashes in the editor only; exported pictures are still. Open the window again to change the rain you have. Try itMake a second scene called Storm and add rain there only. One click takes the players from a calm evening to a downp"
+},
+{
+"p": "Specialized tools",
+"h": "Fog",
+"u": "specialized.html#fog",
+"t": "Fog, smoke, magic mist and poison gas that flow round walls and rocks and pool in hollows. Where: Tools > Specialized > Fog Under Gives off pick Fog, Smoke, Magic mist or Poison gas.Pick a Type: it pours out of the point, or covers its reach.Click the map to drop an emitter, or drag out its reach. The fog follows a moment later.Fog settings opens its flow and look in Properties, where it can also roll in from a map edge, rise off water or seep from cave walls. Try itDrop one Poison gas emitter in a doorway at the top of some stairs. It sinks to the low ground and stays there."
+},
+{
+"p": "Specialized tools",
+"h": "Light rays",
+"u": "specialized.html#light-rays",
+"t": "Shafts of light with drifting dust, coming down through a gap overhead. The sun can be off. Where: Tools > Specialized > Light rays Open it. You get a Light rays layer and the Paint brush.Dab small soft spots where the light comes in.In Properties set Height (ft), Beam strength and Beam colour. While the layer is picked, the painted spots show in yellow so you can see them. More in Light rays. New in 0.9.25 Try itThree small dabs over a ruined chapel's altar, with Beam colour a pale blue. Instant moonlight."
+},
+{
+"p": "Specialized tools",
+"h": "Ocean & coast",
+"u": "specialized.html#ocean",
+"t": "A sea, its beach and its seabed along one side of the map, in one go. Where: Tools > Specialized > Ocean & coast... Choose the Sea look, the Sea side and the Beach texture.Set How much is sea and Wavy coast. New coast shape rolls a different shoreline.Click Apply. Surf, swell and foam are then in the water layer's Properties. To restyle a sea you already have, open it again and choose that under Do. See The sea. Try itSet How much is sea to 0.6 and Beach (squares) to 3 for a landing fight, with room for boats and a beach to run up."
+},
+{
+"p": "Specialized tools",
+"h": "Wave direction",
+"u": "specialized.html#waves",
+"t": "Where: Tools > Specialized > Wave direction. Turns the waves of a sea you already have. The pink arrows show which way they roll (they never export). Pick the sea under Water if the map has more than one.Drag on the map in the direction the waves should go, or set Toward (deg).Turn the current with it turns the drift as well. Try itDrag from the open sea toward the harbour mouth, so the waves come straight at the players' boat."
+},
+{
+"p": "Specialized tools",
+"h": "Waterfall",
+"u": "specialized.html#waterfall",
+"t": "A fall between two levels of water, with a pool, spray and mist. Where: Tools > Specialized > Waterfall Paint the water above and below first.Click the lip where the water tips over, then click where it lands. More clicks bend it.Double-click, Enter or right-click to finish. Backspace takes back a point.Set foam, speed, spray and mist in Properties. If your water already runs over a cliff, Generate waterfalls in the water layer's Properties makes the falls for you. See Waterfalls. Try itPut a boulder in the fall. The water slides over it and foams round its dry top."
+},
+{
+"p": "Specialized tools",
+"h": "Rocks & outcrops",
+"u": "specialized.html#rocks",
+"t": "Rocky high ground and holes without drawing cliffs by hand. Where: Tools > Specialized > Rocks & outcrops Under Make pick an outcrop, a rock pit, a ridge or a boulder field.Pick a Look, then set the size, Height (ft) and Roughness.Click the map to place it. Drag for a ridge.Each one is an ordinary cliff now: select it to reshape it. More about cliffs and their looks: Cliffs, dunes and hills. Try itPlace one large outcrop and two small ones in an empty field. That is cover, high ground and a flank, in three clicks."
+},
+{
+"p": "Specialized tools",
+"h": "Scatter brush",
+"u": "specialized.html#scatter",
+"t": "Paints props instead of colour. For everything there is a lot of. Where: Tools > Specialized > Scatter brush Pick a brush: Rubble, Grass tufts, Reeds (bank), Lily pads or Leaves.Drag to paint. One stroke is one undo step.Shift+drag removes that brush's props under the circle.Each dab sets how many and how far apart. Each item sets the range of sizes and turns. Try itPlace four different mushrooms by hand, select them, click New from selection and name it. Now you have a mushroom brush for every map."
+},
+{
+"p": "Specialized tools",
+"h": "Tree Composer",
+"u": "specialized.html#trees",
+"t": "Designs trees, bushes, stumps and fallen logs, seen from above and with a real 3D shape for their shadows. The finished picture is top left. The other views show the shape its shadow comes from.Where: Tools > Specialized > Tree Composer Pick a Shape, then Leaves and Bark.Click Randomise until one is close, then move the sliders.Click Save to My Trees. It goes into My Trees and shows up in the Assets panel. Try itSave three versions of the same tree with different seeds. A wood made of three trees looks natural; a wood made of one looks stamped."
+},
+{
+"p": "Specialized tools",
+"h": "Wall and path builder",
+"u": "specialized.html#wall-path-builder",
+"t": "Makes a wall or path style from pictures of its pieces: straights that repeat, corners and end caps. Where: Tools > Specialized > Wall and path builder..., or the button under the styles in the Walls and Pen tools Pick a style to change under Style, or start a new one and name it.Add wall or path pieces with +. Two or three different ones stop it looking repeated.Add corner pieces and caps if you have them.Drag the gold box to trim a piece. The preview shows the join.Save, then Use for walls or Use for paths.Try itOpen a stone wall, click Save as new, swap one straight piece for a cracked one."
+},
+{
+"p": "Specialized tools",
+"h": "Path builder (laid pieces)",
+"u": "specialized.html#path-builder",
+"t": "Makes a path by laying props side by side: planks, stepping stones, a rope with knots, a fence with posts. The strip at the top is what repeats. The box under it shows it on a corner, a curve or a circle.Where: Tools > Specialized > Path builder (laid pieces)... Click a prop in the Assets panel, then + Picked asset. Or lay some out on the map, select them and click + Selected props.Arrange them inside the gold strip.Set Post every (sq) if it needs posts.Save, then Draw with it. Try itFour planks, each turned a degree or two and one a little short, make a better walkway than one perfect plank r"
+},
+{
+"p": "Specialized tools",
+"h": "Generate VTT walls from void",
+"u": "specialized.html#vtt-walls",
+"t": "Sight walls along the edge of the dark, so a cave blocks sight in Foundry, Owlbear and others. Where: Tools > Specialized > Generate VTT walls from void... You need a void layer. A generated cave has one already (Cave rock).Open the tool. The pink line on the map is what you will get.Raise Offset (px) a little to let players see the face of the rock.Click Generate walls. Run it again after you change the cave; it replaces the old ones. Try itTurn on Walls view in the top bar afterwards and follow the line round. A gap is easier to fix now than on game night."
+},
+{
 "p": "The tools",
 "h": "The tools",
 "u": "tools.html",
-"t": "The tool rail on the left, in the order you usually build a map. Pick a tool below to see its panel and what it does. Click any picture to see it full size."
+"t": "The tool rail on the left, in the order you usually build a map. Each tool below says what it is for, how to use it, and gives you something small to try. Click any picture to see it full size."
 },
 {
 "p": "The tools",
 "h": "Select",
 "u": "tools.html#select",
-"t": "Click, move, scale and turn anything on the map. This is where you end up after placing something, and Esc always brings you back here. Drag a corner to scale, just outside a corner to turn. Arrow keys nudge (Shift moves further). Drag on empty map to box-select: the box picks everything it touches, by its real shape (part of a road or a wall is enough). Ctrl+drag drags out a copy. Right-click for the object menu: tint, flip, turn 90 degrees, front or back, move to layer, link (Ctrl+G), make a prefab, distort, hide (H), lock (Ctrl+L). Properties (right) shows the settings of what you picked, i"
+"t": "Click, move, scale and turn anything on the map. This is where you end up after placing something, and Esc always brings you back here. Click a thing on the map. A blue box shows what you have.Drag it to move, drag a corner to size it, drag just outside a corner to turn it.Change the rest in Properties on the right. Drag a corner to scale, just outside a corner to turn. Arrow keys nudge (Shift moves further). Drag on empty map to box-select: the box picks everything it touches, by its real shape (part of a road or a wall is enough). Ctrl+drag drags out a copy. Right-click for the object menu: "
 },
 {
 "p": "The tools",
 "h": "Paint",
 "u": "tools.html#paint",
-"t": "Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind. Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first). Ctrl+drag on the map changes the brush size and softness. Hold Shift while painting for a straight line: it runs along whichever way the stroke first moves. Let go of Shift to paint freely again. Shape modes paint rectangles or click-the-corners shapes, handy for water and roofs. Each ground layer has"
+"t": "Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind. Click a layer button under Add a paint layer: ground, water, void, mist, roof or rain.Pick a texture from the pictures.Left-drag to paint, right-drag to rub out. [ and ] change the brush size.Fill all covers the map in one go; Clear all empties the layer. Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first). Ctrl+drag on the map changes the brush size an"
 },
 {
 "p": "The tools",
 "h": "Pen",
 "u": "tools.html#pen",
-"t": "Draw any line, then decide what it is: a path, bridge, wall, cliff, waterfall, fire, a line of assets, a floor or stairs. Click to add points. Double-click, Enter or right-click finishes; click the first point to close the shape. Hold Shift as you finish to draw another. Change what a line is (path, wall, cliff...) any time in Properties. Each point has its own width. Right-click a point or segment to split, delete, straighten, bend or close the shape. Paths take textured style sets with end caps and corners. A bridge has its own deck height and casts a shadow into the drop. Pen > Stairs drags"
+"t": "Draw any line, then decide what it is: a path, bridge, wall, cliff, waterfall, fire, a line of assets, a floor or stairs. Pick what you are drawing on the bar over the map: a path, bridge, wall, cliff, waterfall, fire, assets, floor, stairs or VTT walls.Pick a style in the panel.Click along the map to add points. Double-click or Enter finishes. Click to add points. Double-click, Enter or right-click finishes; click the first point to close the shape. Hold Shift as you finish to draw another. Change what a line is (path, wall, cliff...) any time in Properties. Each point has its own width. Righ"
 },
 {
 "p": "The tools",
@@ -580,7 +868,7 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Height",
 "u": "tools.html#height",
-"t": "Raise and lower the ground. Hills shade themselves, cliff tops get an ink line, and low ground is hazier, like a hand-drawn map. Modes: Raise, Lower, Flatten, Smooth, Cliff (terraces) and Level (an exact height). Steep ground can show a cliff texture or a cliff set laid along every drop. Show heights draws the height map over the map; the status bar shows the height under the cursor. For sharp drawn cliffs, use Pen and make the line a cliff."
+"t": "Raise and lower the ground. Hills shade themselves, cliff tops get an ink line, and low ground is hazier, like a hand-drawn map. Pick a mode on the bar over the map.Set Amount (or Height for Level), then drag on the map.Turn on Show heights (colours and contour lines) to see what you have done. Modes: Level (paint to an exact height), Raise, Lower, Flatten (to the height where you start), Smooth and Cliff (terraces with sharp steps). Steep ground can show a cliff texture or a cliff set laid along every drop. Show heights draws the height map over the map; the status bar shows the height under "
 },
 {
 "p": "The tools",
@@ -598,49 +886,85 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "New props tint New in 0.9.25",
 "u": "tools.html#place",
-"t": "New props start tinted cecece, a little darker than the art, so they sit in the scene instead of glaring against the ground. New props tint in the Place options changes it. White gives the art as painted. Props already on your maps keep their own tint. The Assets panel runs along the bottom of the window."
+"t": "New props start tinted cecece, a little darker than the art, so they sit in the scene instead of glaring against the ground. New props tint in the Place options changes it. White gives the art as painted. Props already on your maps keep their own tint. The Assets panel runs along the bottom of the window. Try itType bookcase, turn Snap to walls on and click near a wall inside a room. It turns its back to the wall by itself."
 },
 {
 "p": "The tools",
 "h": "Build",
 "u": "tools.html#build",
-"t": "Draw rooms; the walls, floors, ink lines and doors are made for you. Thick walls go outside, thin ones between rooms. Draw a rectangle or click the corners of any shape. Draw inside a room to split it, beside it to add on. Round room: drag a box for a circle or oval with smooth curved walls (a tower, a well house, a hut). Right-click a room in the Build tool > Make round turns a room drawn as many short sides into a clean circle or oval. Doors and windows stay where they were. The tool bar over the map has the modes: rooms, wall lines, doors and windows, stairs, cut away, merge rooms (M). Door"
+"t": "Draw rooms; the walls, floors, ink lines and doors are made for you. Thick walls go outside, thin ones between rooms. Pick Room on the bar over the map (or press 2) and drag a rectangle.Drag another beside it. The wall between them is shared.Press 8 and click a wall to add a door, 9 for a window.Click a room in Select / move (1) to change its floor, walls and height."
+},
+{
+"p": "The tools",
+"h": "Templates and room kits",
+"u": "tools.html#build",
+"t": "Template and Add template drop in a ready-made Cottage, Inn, Tower, Barn, Longhouse or Chapel. Everything in it can be changed. Click a room and pick a Room kit: Bedroom, Kitchen, Tavern hall, Storeroom, Chapel, Study or Guard room. Furnish fills the room with real props, clear of the doors. Reroll tries another arrangement. While you build, the rest of the map dims so the building stands out. It goes back when you pick another tool. Touching buildings decides what happens when a new room touches another building: ask, join them or keep them separate."
+},
+{
+"p": "The tools",
+"h": "Rooms",
+"u": "tools.html#build",
+"t": "Draw a rectangle or click the corners of any shape. Draw inside a room to split it, beside it to add on. Round room: drag a box for a circle or oval with smooth curved walls (a tower, a well house, a hut). Right-click a room in the Build tool > Make round turns a room drawn as many short sides into a clean circle or oval. Doors and windows stay where they were. The bar over the map has the modes. Number keys pick the common ones: 1 select, 2 room, 3 room shape, 4 add to room, 5 cut away, 6 wall line, 7 remove corner, 8 door, 9 window, 0 archway. M merges the picked rooms. Merge joins the picke"
+},
+{
+"p": "The tools",
+"h": "Doors, windows and walls",
+"u": "tools.html#build",
+"t": "Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap. Right-click a wall > Delete this wall segment (corner to corner) opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press Delete. Floors and walls without walls: set Walls > Height to 0 (or press Floor only (no walls)) for a dock, a deck or a stage: just the floor with an ink edge, no wall art, no wall shadows. A single room can do the same with its own Wall height at 0; a wall it shares with a walled r"
+},
+{
+"p": "The tools",
+"h": "Floors, colours and heights",
+"u": "tools.html#build",
+"t": "Pictures for the floor, the wall fill and the wall art are buttons: click one to open the picker, with a search box and Textures or Everything (any picture in your library, such as grass as a floor). The panel is split into Building, Floor and Walls. Colours: right-click a building > Tint colours its floors and walls; Floor > Colour colours the floor only, for the whole building or one room (select it). Pick a room for Raised floor (a quarterdeck, a stage, a dais) and Wall height (a ship's rail at 3 ft, a cabin at 8 ft). Props, lamps and stairs on a raised floor stand that high and its edge ca"
+},
+{
+"p": "The tools",
+"h": "Stairs",
+"u": "tools.html#build",
+"t": "Stairs: Fade to runs the steps toward a colour along the flight, going up or down. Lower its alpha (transparency) and the steps fade out toward the far end; steps faded nearly out cast no shadow. Distort a flight (right-click > Distort...) to bend it: the steps, the well and their shadows follow the new shape. Edit > Copy settings on stairs copies their look (art, colour, fade) onto every flight you paste it on."
+},
+{
+"p": "The tools",
+"h": "The whole building",
+"u": "tools.html#build",
+"t": "Move, turn, flip or scale a whole building and the walls keep their thickness. Turning or sizing it turns and sizes the floor picture with it (a flip leaves the floor picture as it was). Add a roof covers the building with a roof you can then shape in the Roofs tool. A ship at sea: pick the building and tick Under way under Sailing in Properties (shown when the map has water). The water draws a bow wave, a foam line along the hull, a V of waves behind it and churned water astern. Drag the blue arrow to turn the heading; V lines sets how far the two white lines of the V run back from the bow. S"
 },
 {
 "p": "The tools",
 "h": "Roofs",
 "u": "tools.html#roofs",
-"t": "Draw roofs and shape them: hip, gable, shed, flat, cone, dome and barrel. Shapes: drag out a rectangle, round, octagon, L, T, U or cross. Hold Shift to add to a roof, Alt to cut from it. Edit lines: drag the ridge, hips and corners; double-click a line to add a point and bend it; drag two points together to join them. Right-click an end to make it a gable or a hip. Draw line: draw a line across a roof to split a slope. Faces: give any slope its own texture, size and turn. Double-click a slope in Edit lines for quick turns. Ridge and hip caps, a gutter along the eave, and a faint shadow under b"
+"t": "Draw roofs and shape them: hip, gable, shed, flat, cone, dome and barrel. Click Add a roof on a building, or drag one out with Shapes.Pick the Shape and Pitch and a texture.Drag the yellow lines in Edit lines to change it. Shapes: drag out a rectangle, round, octagon, L, T, U or cross. Hold Shift to add to a roof, Alt to cut from it. Edit lines: drag the ridge, hips and corners; double-click a line to add a point and bend it; drag two points together to join them. Right-click an end to make it a gable or a hip. Draw line: draw a line across a roof to split a slope. Faces: give any slope its ow"
 },
 {
 "p": "The tools",
 "h": "Lights",
 "u": "tools.html#lights",
-"t": "Set the daylight and the sun, and place lamps. Scene darkness: Day, Dusk, Night, Cave. Daylight is how bright the shadows are. Master light: the sun or moon, where it comes from, how high, how strong, and whether it casts shadows. New light: torch, candle, campfire, brazier, magic, spotlight, floodlight, window, fireplace, moonlight. Click a preset, then click the map. Drag a lamp's handles to change its reach, falloff, aim and width. More in Light and shadow."
+"t": "Set the daylight and the sun, and place lamps. Click Day, Dusk, Night or Cave to set the mood.Pick a lamp under New light and click the map.Drag its ring to change how far it reaches. Scene darkness: Day, Dusk, Night, Cave. Daylight is how bright the shadows are. Master light: the sun or moon, where it comes from, how high, how strong, and whether it casts shadows. New light: torch, candle, campfire, brazier, magic, spotlight, floodlight, window, fireplace, moonlight. Click a preset, then click the map. Drag a lamp's handles to change its reach, falloff, aim and width. More in Light and shadow"
 },
 {
 "p": "The tools",
 "h": "Walls",
 "u": "tools.html#walls",
-"t": "Draw single walls (outside the Build tool), and add doors, windows and openings to any wall. Every wall style with a picture, Lift, Flip and roof blend: Walls and buildings. A wall can be 0 ft tall (Properties > Height): a textured line on the map. It casts no shadow, lets light through and is left out of VTT walls. Walls edit like Pen lines: points, widths, curves. Doors and windows snap to a wall, cut their own opening and slide along it. Open, close, flip, lock or make them one-way. Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement). Walls"
+"t": "Draw single walls (outside the Build tool), and add doors, windows and openings to any wall. Pick a style and set the Thickness (px).Draw walls: click along the map, double-click to finish. Draw a room: drag a rectangle.Add doors and windows: pick one and click a wall. Every wall style with a picture, Lift, Flip and roof blend: Walls and buildings. A wall can be 0 ft tall (Properties > Height): a textured line on the map. It casts no shadow, lets light through and is left out of VTT walls. Walls edit like Pen lines: points, widths, curves. Doors and windows snap to a wall, cut their own openin"
 },
 {
 "p": "The tools",
 "h": "Labels",
 "u": "tools.html#labels",
-"t": "Notes for the game master (a trap, a monster, stairs down) that sit over everything and are never lit. Click to add a label, double-click to type in it. Ctrl+B, I and U for bold, italic and underline. Pull arrows out of the box edge and aim them. Drop a tip back on the box to remove it. Show in exports decides whether a label goes into exported pictures. Export can also write a DM copy and a clean player copy."
+"t": "Notes for the game master (a trap, a monster, stairs down) that sit over everything and are never lit. Click the map and type.Drag a dot on the edge of the box to pull out an arrow.Drag the box where it does not cover anything. Click to add a label, double-click to type in it. Ctrl+B, I and U for bold, italic and underline. Pull arrows out of the box edge and aim them. Drop a tip back on the box to remove it. Show in exports decides whether a label goes into exported pictures. Export can also write a DM copy and a clean player copy. Try itLabel the trap your players have not found and pull an "
 },
 {
 "p": "The tools",
 "h": "Grid",
 "u": "tools.html#grid",
-"t": "Turns and resizes the snap guide, so you can line things up with a building drawn at an angle. The map's own grid never moves, so exports and virtual tabletops stay aligned. Square, pointy hex and flat hex grids. Snap to corners, centres or edge middles. Hold Alt while placing to ignore the snap. Grid line colour and strength are in File > Settings."
+"t": "Turns and resizes the snap guide, so you can line things up with a building drawn at an angle. The map's own grid never moves, so exports and virtual tabletops stay aligned. Square, pointy hex and flat hex grids. Snap to corners, centres or edge middles. Hold Alt while placing to ignore the snap. Grid line colour and strength are in File > Settings. Set Turn to the angle of your building, or click one of the angle buttons.Set Size if you want finer steps: 1/2 or 1/4.Turn on Snap in the top bar and place things.Line up with the map puts it back. Try itYour ship is drawn at 15 degrees. Click 15,"
 },
 {
 "p": "The tools",
 "h": "Specialized tools",
 "u": "tools.html#specialized-tools",
-"t": "Less common tools live in Tools > Specialized so they do not crowd the rail: Waterfall: a fall between two water levels with a plunge pool, spray and mist. Click the lip where the water tips over, then where it lands (more clicks bend it); double-click, Enter or right-click finishes, Esc drops the line, Backspace takes back a point. Foam, speed, spray and mist are set per waterfall in Properties. Waterfalls made from water over a cliff are curves: a start, middle and end point along the edge with curve handles, and an orange bottom curve you drag to where the water lands (older ones: Propertie"
+"t": "Caves, fire, rain, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in Tools > Specialized. Each has a picture, steps and an example on its own page: Specialized tools. For importing art, slicing sheets and making prefabs, see Your art library."
 },
 {
 "p": "Troubleshooting",
@@ -658,7 +982,7 @@ window.INK_SEARCH = [
 "p": "Troubleshooting",
 "h": "Speed",
 "u": "troubleshooting.html#speed",
-"t": "The editor feels slow View > Fast editing turns heavy effects off and draws at 50%. View > Full quality puts them back. Or turn single speed switches off at the top right: animation and contact shade cost the most on big maps. Lower the render scale (the % box at the top right). The map looks softer; exports are not affected. The status bar shows frames per second and how long the map takes to draw, so you can see what helped. The map looks soft or blurry The render scale (top right) is below 100%, or Fast editing is on. Set it back to 100% or use View > Full quality."
+"t": "The editor feels slow View > Fast editing turns heavy effects off and draws at 50%. View > Full quality puts them back. Or turn single speed switches off at the top right: animation and contact shade cost the most on big maps. Lower the render scale (the % box at the top right). The map looks softer; exports are not affected. Lower Render quality (the slider beside it). Shadows get chunkier and lighting gets much faster. The status bar shows frames per second and how long the map takes to draw, so you can see what helped. The map looks soft or blurry The render scale (top right) is below 100%,"
 },
 {
 "p": "Troubleshooting",
@@ -706,7 +1030,7 @@ window.INK_SEARCH = [
 "p": "Walls and buildings",
 "h": "Flip New in 0.9.25",
 "u": "walls.html#flip",
-"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Cliffs, waterfalls, spills and fire do not flip: their high side or the way they flow would swap."
+"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Flip side New in 0.9.26: Properties > Line > Art side puts the art of a wall or line on its other side and leaves its shape where it is. Use it when a battlement's parapet is on the inside and should face out. Doors keep thei"
 },
 {
 "p": "Walls and buildings",
@@ -754,7 +1078,7 @@ window.INK_SEARCH = [
 "p": "Water, the sea and waterfalls",
 "h": "Waterfalls",
 "u": "water.html#waterfalls",
-"t": "The Jungle of Falls sample map: streams over two cliff lines, with spills, spray and mist. From water over a cliff: paint the water across a cliff's top edge onto its face, then press Generate waterfalls in the water layer's Properties. A fall forms wherever the water goes over: its lip on the cliff's top line, its foot at the cliff's foot. Water that stops partway down turns to mist. Press it again after you repaint. On its own: Tools > Specialized > Waterfall. Click the lip, then where it lands (more clicks bend it). Falls take the colour of the water they pour into. Pick your own colour in "
+"t": "Streams over two cliff lines, with spills, spray and mist. From water over a cliff: paint the water across a cliff's top edge onto its face, then press Generate waterfalls in the water layer's Properties. A fall forms wherever the water goes over: its lip on the cliff's top line, its foot at the cliff's foot. Water that stops partway down turns to mist. Press it again after you repaint. On its own: Tools > Specialized > Waterfall. Click the lip, then where it lands (more clicks bend it). Falls take the colour of the water they pour into. Pick your own colour in Properties; Match the water puts"
 },
 {
 "p": "Water, the sea and waterfalls",
@@ -772,13 +1096,97 @@ window.INK_SEARCH = [
 "p": "Water, the sea and waterfalls",
 "h": "Tips",
 "u": "water.html#tips",
-"t": "Water is drawn on the graphics card. On a slow laptop, switch off Anim among the speed switches at the top right: moving water and torch flicker stop while you work. Exports are still pictures either way. See Speed switches."
+"t": "To turn the waves of a sea, use Tools > Specialized > Wave direction and drag on the map. See Wave direction. Water is drawn on the graphics card. On a slow laptop, switch off Anim among the speed switches at the top right: moving water and torch flicker stop while you work. Exports are still pictures either way. See Speed switches."
+},
+{
+"p": "Ways to get started",
+"h": "Ways to get started",
+"u": "ways-to-start.html",
+"t": "There is no single right order. Pick the way in that suits you, make something small, and learn the rest when you need it. 5 minutesLook around a finished mapOpen the sample map, switch things on and off, see how it is put together. 10 minutesStart from a buildingDrop in a ready-made inn, furnish it with one button, light it. 15 minutesStart from the groundFor a road, a camp or a riverbank: paint first, then dress it. Any timeStart from your own sketchYou know the rooms already: draw them."
+},
+{
+"p": "Ways to get started",
+"h": "1. Look around a finished map",
+"u": "ways-to-start.html#look",
+"t": "The quickest way to understand Ink Hammer is to poke at a map that is already done. On the start screen click Open map... and go to maps\\Sample maps in the Ink Hammer folder. Open 01 - Bandit Caves of Thornwater. Turn the mouse wheel to zoom, drag with the middle button to move, press F1 to see it all. In the Layers panel on the right, click the eye on a few layers. That is the whole idea of the program: a map is a stack of layers. Click the Day and Night tabs beside the map's name. One map, two scenes. Click anything on the map and look at Properties. Drag it, press R to turn it, press Ctrl+Z"
+},
+{
+"p": "Ways to get started",
+"h": "2. Start from a building",
+"u": "ways-to-start.html#building",
+"t": "Best for a first map of your own. A template gives you walls, floors, doors and windows, and you change what you don't like. This is a wayside inn, start to finish."
+},
+{
+"p": "Ways to get started",
+"h": "Make a map",
+"u": "ways-to-start.html#make-a-map",
+"t": "On the start screen click New map..., type a name, click Medium 30x20, then Create map."
+},
+{
+"p": "Ways to get started",
+"h": "Give it some ground",
+"u": "ways-to-start.html#give-it-some-ground",
+"t": "Press B for Paint. Click the first button under Add a paint layer, pick a grass texture and click Fill all at the bottom of the panel. Click the first button again for a second layer, pick gravel, and drag a road across the bottom of the map. Two ground layers: grass everywhere, gravel only where you painted it."
+},
+{
+"p": "Ways to get started",
+"h": "Drop in an inn",
+"u": "ways-to-start.html#drop-in-an-inn",
+"t": "Press U for Build. Set Template to Inn and click Add template. Everything else dims while you build; that is only to help you see. A common room, a kitchen and a storeroom, with doors and windows in place."
+},
+{
+"p": "Ways to get started",
+"h": "Furnish the rooms",
+"u": "ways-to-start.html#furnish-the-rooms",
+"t": "Still in Build, click inside the big room. Room kit appears in the panel: pick Tavern hall and click Furnish. Do the same for the other two with Kitchen and Storeroom. Don't like the arrangement? Click Reroll. Furniture stands against the walls and keeps clear of the doors."
+},
+{
+"p": "Ways to get started",
+"h": "Make it yours",
+"u": "ways-to-start.html#make-it-yours",
+"t": "Press V for Select. Move a table, turn a bench, delete what you don't want. Then type wagon in Search assets at the bottom, click a wagon and click the map. Add a well and a signpost."
+},
+{
+"p": "Ways to get started",
+"h": "Light it",
+"u": "ways-to-start.html#light-it",
+"t": "Press L for Lights. Click Dusk, untick On under Master light (sun or moon), then click Torch under New light and click the middle of the hall. Add a Candle to each back room and a torch by the front door. The same map two minutes later. Light does more for a map than anything else."
+},
+{
+"p": "Ways to get started",
+"h": "Take it to the table",
+"u": "ways-to-start.html#take-it-to-the-table",
+"t": "Ctrl+S saves. Ctrl+E opens Export: leave the ticks as they are and click Export. See Exporting for play."
+},
+{
+"p": "Ways to get started",
+"h": "3. Start from the ground",
+"u": "ways-to-start.html#outside",
+"t": "For a forest road, a camp, a coast or a mountain pass there is no building to begin with, so start with what is underfoot and work up. Big shapes. Fill a ground layer. Paint a second and third over it: path, mud, dry grass. Use a big brush and be quick. Water and height. Add a water layer in Paint for a stream. Use the Height tool (T) for a hill, or Rocks & outcrops for a rocky one. The few things that matter. The campfire, the broken cart, the standing stone. Place these by hand, where the players will fight. Then the clutter. The Scatter brush does grass tufts, rubble and leaves in seconds. "
+},
+{
+"p": "Ways to get started",
+"h": "4. Start from your own sketch",
+"u": "ways-to-start.html#sketch",
+"t": "You already know the layout: three rooms and a corridor, on the back of an envelope. Press U for Build, then 2 for Room. Drag each room as a rectangle. One square is 5 feet. Rooms that touch share a wall. Draw a rectangle inside a room to split it. Press 8 and click a wall for a door, 9 for a window, 0 for an open archway. Get every room and door down before you decorate anything. Walk the party through it in your head: can they get stuck, and is there a second way in? Now furnish, light and export as above."
+},
+{
+"p": "Ways to get started",
+"h": "Habits worth having early",
+"u": "ways-to-start.html#habits",
+"t": "Rough first, pretty later. Lay out the whole map before finishing one corner of it. It is quicker to move an empty room than a furnished one. Think about play. Leave tokens room to move: two squares wide for a corridor people fight in, one clear square around a table. Undo is your friend. Ctrl+Z goes back a long way. Try the thing. Pick the layer, then place. New props go on the layer you have picked. If something lands under a rug, check which layer was picked. Stop at good enough. Your players will look at it for one evening, and mostly at their own tokens. Press Esc when lost. It backs out "
 },
 {
 "p": "What's new",
 "h": "What's new",
 "u": "whats-new.html",
-"t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.25 tag marks what a version added."
+"t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.26 tag marks what a version added."
+},
+{
+"p": "What's new",
+"h": "0.9.26 New in 0.9.26",
+"u": "whats-new.html#v0-9-26",
+"t": "Everything since 0.9.25. Your own save folder. Maps, exports and imported art are saved outside the program folder, and Settings > Files lets you choose where. Ink Hammer warns you before an update if files of yours are still in the program folder, and copies them out for you. Where your files are saved Scenes: tabs that don't fit the top bar get their own row, and a list button shows every scene and every connected map. The top bar Environment effects: snow, frost, dust, wet or moss on the layers, buildings, lines and props you choose. Lighting Props in the scene: props pick up the ground's c"
 },
 {
 "p": "What's new",

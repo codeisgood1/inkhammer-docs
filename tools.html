@@ -11,23 +11,26 @@
 <main class="doc">
 <div class="crumb">Using Ink Hammer</div>
 <h1>The tools</h1>
-<p class="lede">The tool rail on the left, in the order you usually build a map. Pick a tool below to see its panel and what it does. Click any picture to see it full size.</p>
+<p class="lede">The tool rail on the left, in the order you usually build a map. Each tool below says what it is for, how to use it, and gives you something small to try. Click any picture to see it full size.</p>
 
 <div class="tabs" id="tools">
 
 <section class="tab" id="select" data-title="Select" data-key="V">
   <h2>Select</h2>
   <p>Click, move, scale and turn anything on the map. This is where you end up after placing something, and <kbd>Esc</kbd> always brings you back here.</p>
+      <ol><li>Click a thing on the map. A blue box shows what you have.</li><li>Drag it to move, drag a corner to size it, drag just outside a corner to turn it.</li><li>Change the rest in Properties on the right.</li></ol>
   <ul>
     <li>Drag a corner to scale, just outside a corner to turn. Arrow keys nudge (<kbd>Shift</kbd> moves further).</li>
     <li>Drag on empty map to box-select: the box picks everything it touches, by its real shape (part of a road or a wall is enough). <kbd>Ctrl</kbd>+drag drags out a copy.</li>
     <li>Right-click for the object menu: tint, flip, turn 90 degrees, front or back, move to layer, link (<kbd>Ctrl</kbd>+<kbd>G</kbd>), make a prefab, distort, hide (<kbd>H</kbd>), lock (<kbd>Ctrl</kbd>+<kbd>L</kbd>).</li>
     <li>Properties (right) shows the settings of what you picked, in the same order for every kind of thing: its own settings first, then Placement (name, layer, position, turn, size), Look (opacity, tint, blend, flip), Height and Sun. Settings that do nothing for that kind of thing are hidden.</li>
     <li>With different kinds of things selected, Properties shows only the settings they all have. <span class="since">New in 0.9.25</span></li>
-    <li><span class="ui">Look &gt; Flip</span>: <span class="ui">Left-right</span> and <span class="ui">Top-bottom</span> mirror the whole selection as one piece. <kbd>F</kbd> flips a single thing. See <a href="walls.html#flip">Flip</a>. <span class="since">New in 0.9.25</span></li>
+    <li><span class="ui">Look &gt; Flip</span>: <span class="ui">Left-right</span> and <span class="ui">Top-bottom</span> mirror the whole selection as one piece. With one prop picked you get <span class="ui">Flip H</span> and <span class="ui">Flip V</span> tick boxes instead; <kbd>F</kbd> does the same. See <a href="walls.html#flip">Flip</a>. <span class="since">New in 0.9.25</span></li>
     <li>Pick two or more things (or two or more points of a line while editing it) and the bar over the map shows <span class="ui">Align in a row</span>, <span class="ui">Align in a column</span>, <span class="ui">Space evenly across</span> and <span class="ui">Space evenly down</span> (spacing needs three or more; the end ones stay put).</li>
     <li>Distort (right-click &gt; Distort...): drag the corners, edges or grid lines to bend the picture (<kbd>Shift</kbd> keeps a move straight). To cut your own lines, turn on <span class="ui">Slice</span> (<kbd>S</kbd>) and click or drag along an edge or line where you want the cut: a new line runs across the picture there, with points you can drag. <kbd>Shift</kbd> snaps the cut to eighths, <kbd>Alt</kbd>+click removes a line. <span class="ui">+ Column</span> / <span class="ui">+ Row</span> split the widest part in half. <kbd>Enter</kbd> or <kbd>Esc</kbd> when done.</li>
   </ul>
+  <figure class="shot"><img src="img/tool-select.jpg" alt="A covered wagon selected"></figure>
+  <div class="callout tip"><b>Try it</b><p>Place one chair at a table. Hold <kbd>Ctrl</kbd> and drag it to make a copy, press <kbd>R</kbd> six times to turn it 90 degrees. Do it twice more and the table is set.</p></div>
 </section>
 
 <section class="tab" id="paint" data-title="Paint" data-key="B">
@@ -35,6 +38,7 @@
   <div class="side-by-side">
     <div>
       <p>Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind.</p>
+      <ol><li>Click a layer button under <span class="ui">Add a paint layer</span>: ground, water, void, mist, roof or rain.</li><li>Pick a texture from the pictures.</li><li>Left-drag to paint, right-drag to rub out. <kbd>[</kbd> and <kbd>]</kbd> change the brush size.</li><li><span class="ui">Fill all</span> covers the map in one go; <span class="ui">Clear all</span> empties the layer.</li></ol>
       <ul>
         <li>Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first).</li>
         <li><kbd>Ctrl</kbd>+drag on the map changes the brush size and softness.</li>
@@ -47,6 +51,7 @@
     <figure><img class="zoom" src="img/panel-paint.jpg" alt="Paint tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-paint.jpg" alt="Paint tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Fill a layer with grass. Add a dirt layer above it and drag a path with the brush at 60% strength. Go over the middle twice: the edges stay soft and the middle looks walked on.</p></div>
 </section>
 
 <section class="tab" id="pen" data-title="Pen" data-key="P">
@@ -54,6 +59,7 @@
   <div class="side-by-side">
     <div>
       <p>Draw any line, then decide what it is: a path, bridge, wall, cliff, waterfall, fire, a line of assets, a floor or stairs.</p>
+      <ol><li>Pick what you are drawing on the bar over the map: a path, bridge, wall, cliff, waterfall, fire, assets, floor, stairs or VTT walls.</li><li>Pick a style in the panel.</li><li>Click along the map to add points. Double-click or <kbd>Enter</kbd> finishes.</li></ol>
       <ul>
         <li>Click to add points. Double-click, <kbd>Enter</kbd> or right-click finishes; click the first point to close the shape. Hold <kbd>Shift</kbd> as you finish to draw another.</li>
         <li>Change what a line is (path, wall, cliff...) any time in Properties.</li>
@@ -96,6 +102,7 @@
     <li>Tall props near a clifftop edge cast their sun shadow across the top. If a dark patch comes and goes as you move the edge, it is a prop's shadow: move the prop or lower its height.</li>
   </ul>
   <figure class="shot"><img src="img/tool-path.jpg" alt="Pen tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Pick the <span class="ui">Stepping Stones</span> style and click four or five points from the inn door to the well. Double-click the line afterwards and drag a point to bend it.</p></div>
 </section>
 
 <section class="tab" id="height" data-title="Height" data-key="T">
@@ -103,8 +110,9 @@
   <div class="side-by-side">
     <div>
       <p>Raise and lower the ground. Hills shade themselves, cliff tops get an ink line, and low ground is hazier, like a hand-drawn map.</p>
+      <ol><li>Pick a mode on the bar over the map.</li><li>Set <span class="ui">Amount</span> (or <span class="ui">Height</span> for Level), then drag on the map.</li><li>Turn on <span class="ui">Show heights (colours and contour lines)</span> to see what you have done.</li></ol>
       <ul>
-        <li>Modes: Raise, Lower, Flatten, Smooth, Cliff (terraces) and Level (an exact height).</li>
+        <li>Modes: <span class="ui">Level</span> (paint to an exact height), <span class="ui">Raise</span>, <span class="ui">Lower</span>, <span class="ui">Flatten</span> (to the height where you start), <span class="ui">Smooth</span> and <span class="ui">Cliff</span> (terraces with sharp steps).</li>
         <li>Steep ground can show a cliff texture or a cliff set laid along every drop.</li>
         <li>Show heights draws the height map over the map; the status bar shows the height under the cursor.</li>
         <li>For sharp drawn cliffs, use <span class="ui">Pen</span> and make the line a cliff.</li>
@@ -113,6 +121,7 @@
     <figure><img class="zoom" src="img/panel-height.jpg" alt="Height tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-height.jpg" alt="Height tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Set <span class="ui">Amount</span> to 10 ft, choose <span class="ui">Raise</span> with a big soft brush, and dab once in the middle of a field. Now switch to <span class="ui">Cliff</span> and run along one side. A hill with a drop.</p></div>
 </section>
 
 <section class="tab" id="place" data-title="Place">
@@ -129,6 +138,7 @@
   <h3 id="new-props-tint">New props tint <span class="since">New in 0.9.25</span></h3>
   <p>New props start tinted <b>cecece</b>, a little darker than the art, so they sit in the scene instead of glaring against the ground. <span class="ui">New props tint</span> in the Place options changes it. White gives the art as painted. Props already on your maps keep their own tint.</p>
   <figure class="shot"><img src="img/editor.jpg" alt="The Assets panel along the bottom"><figcaption>The Assets panel runs along the bottom of the window.</figcaption></figure>
+  <div class="callout tip"><b>Try it</b><p>Type <span class="path">bookcase</span>, turn <span class="ui">Snap to walls</span> on and click near a wall inside a room. It turns its back to the wall by itself.</p></div>
 </section>
 
 <section class="tab" id="build" data-title="Build" data-key="U">
@@ -136,32 +146,54 @@
   <div class="side-by-side">
     <div>
       <p>Draw rooms; the walls, floors, ink lines and doors are made for you. Thick walls go outside, thin ones between rooms.</p>
+      <ol><li>Pick <span class="ui">Room</span> on the bar over the map (or press <kbd>2</kbd>) and drag a rectangle.</li><li>Drag another beside it. The wall between them is shared.</li><li>Press <kbd>8</kbd> and click a wall to add a door, <kbd>9</kbd> for a window.</li><li>Click a room in <span class="ui">Select / move</span> (<kbd>1</kbd>) to change its floor, walls and height.</li></ol>
+      <h3 id="build-templates">Templates and room kits</h3>
+      <ul>
+        <li><span class="ui">Template</span> and <span class="ui">Add template</span> drop in a ready-made Cottage, Inn, Tower, Barn, Longhouse or Chapel. Everything in it can be changed.</li>
+        <li>Click a room and pick a <span class="ui">Room kit</span>: Bedroom, Kitchen, Tavern hall, Storeroom, Chapel, Study or Guard room. <span class="ui">Furnish</span> fills the room with real props, clear of the doors. <span class="ui">Reroll</span> tries another arrangement.</li>
+        <li>While you build, the rest of the map dims so the building stands out. It goes back when you pick another tool.</li>
+        <li><span class="ui">Touching buildings</span> decides what happens when a new room touches another building: ask, join them or keep them separate.</li>
+      </ul>
+      <h3>Rooms</h3>
       <ul>
         <li>Draw a rectangle or click the corners of any shape. Draw inside a room to split it, beside it to add on.</li>
         <li><span class="ui">Round room</span>: drag a box for a circle or oval with smooth curved walls (a tower, a well house, a hut). Right-click a room in the Build tool &gt; <span class="ui">Make round</span> turns a room drawn as many short sides into a clean circle or oval. Doors and windows stay where they were.</li>
-        <li>The tool bar over the map has the modes: rooms, wall lines, doors and windows, stairs, cut away, merge rooms (<kbd>M</kbd>).</li>
-        <li>Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap.</li>
-        <li>Move, turn, flip or scale a whole building and the walls keep their thickness. Turning or sizing it turns and sizes the floor picture with it (a flip leaves the floor picture as it was).</li>
-        <li>Right-click a wall &gt; <span class="ui">Delete this wall segment (corner to corner)</span> opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press <kbd>Delete</kbd>.</li>
-        <li><span class="ui">Add a roof</span> covers the building with a roof you can then shape in the Roofs tool.</li>
-        <li><span class="ui">Curve</span> mode makes Bezier walls, like the Pen: drag a wall to bow it, drag out of a corner to pull smooth handles, drag a handle to shape the curve (<kbd>Alt</kbd> moves just that side). Double-click a corner to make it sharp again, a wall to straighten it. Adding a corner on a curved wall splits the curve and keeps its shape. Doors and windows on a curved wall bend with it.</li>
+        <li>The bar over the map has the modes. Number keys pick the common ones: <kbd>1</kbd> select, <kbd>2</kbd> room, <kbd>3</kbd> room shape, <kbd>4</kbd> add to room, <kbd>5</kbd> cut away, <kbd>6</kbd> wall line, <kbd>7</kbd> remove corner, <kbd>8</kbd> door, <kbd>9</kbd> window, <kbd>0</kbd> archway. <kbd>M</kbd> merges the picked rooms.</li>
+        <li><span class="ui">Merge</span> joins the picked rooms into one room with one outline, so no line or stray corners stay where they met. Rooms merged in older builds: press <span class="ui">Tidy &gt; Clean up</span>. Clean up also drops deleted-wall marks that no longer sit on any wall.</li>
         <li><kbd>Shift</kbd>+click corners to pick several: drag one to move them all, arrows nudge, <kbd>Delete</kbd> removes them, and the align bar over the map lines them up or spaces them.</li>
-        <li>Pick a room for <span class="ui">Raised floor</span> (a quarterdeck, a stage, a dais) and <span class="ui">Wall height</span> (a ship's rail at 3 ft, a cabin at 8 ft). Props, lamps and stairs on a raised floor stand that high and its edge casts a shadow. Delete the wall between a raised room and the one below for an open step. For a ship, untick <span class="ui">Roofed</span> so the deck gets the sun.</li>
+        <li><span class="ui">Curve</span> mode makes Bezier walls, like the Pen: drag a wall to bow it, drag out of a corner to pull smooth handles, drag a handle to shape the curve (<kbd>Alt</kbd> moves just that side). Double-click a corner to make it sharp again, a wall to straighten it. Adding a corner on a curved wall splits the curve and keeps its shape. Doors and windows on a curved wall bend with it.</li>
+        <li><span class="ui">Floor hole</span>: an opening in a room's floor (a hatch, a stairwell, a gap in a deck). Pick <span class="ui">Rectangle</span>, <span class="ui">Round</span> or <span class="ui">Shape</span> (click the corners) and draw it inside a room. The walls stay and the hole gets an ink edge; on a level above, the level below shows through it. Click a hole in <span class="ui">Select / move</span> to drag it, drag its corners to reshape it, nudge it with the arrow keys, or set its <span class="ui">Width</span>, <span class="ui">Depth</span> and <span class="ui">Edge</span> (ink line, raised lip, none) in the panel. Right-click its edge to add a corner, a corner to remove it.</li>
+      </ul>
+      <h3>Doors, windows and walls</h3>
+      <ul>
+        <li>Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap.</li>
+        <li>Right-click a wall &gt; <span class="ui">Delete this wall segment (corner to corner)</span> opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press <kbd>Delete</kbd>.</li>
         <li>Floors and walls without walls: set <span class="ui">Walls &gt; Height</span> to 0 (or press <span class="ui">Floor only (no walls)</span>) for a dock, a deck or a stage: just the floor with an ink edge, no wall art, no wall shadows. A single room can do the same with its own <span class="ui">Wall height</span> at 0; a wall it shares with a walled room keeps that room's height. <span class="ui">Roofed</span> is a toggle: under Walls for the whole building, and on each selected room. Untick it for a deck or a courtyard so the sun reaches the floor.</li>
-        <li><span class="ui">Lift</span> (Properties &gt; Height, or <span class="ui">Floor</span> in the Build tool): raise the whole building, its 1 ft thick floor and its walls, this many ft over the highest ground under its corners, like a prop's Lift. The ground, water or chasm under it stays, so a lifted dock across a river or a chasm is a bridge with its shadow below, and props on it stand on it.</li>
+      </ul>
+      <h3>Floors, colours and heights</h3>
+      <ul>
         <li>Pictures for the floor, the wall fill and the wall art are buttons: click one to open the picker, with a search box and <span class="ui">Textures</span> or <span class="ui">Everything</span> (any picture in your library, such as grass as a floor). The panel is split into <span class="ui">Building</span>, <span class="ui">Floor</span> and <span class="ui">Walls</span>.</li>
         <li>Colours: right-click a building &gt; <span class="ui">Tint</span> colours its floors and walls; <span class="ui">Floor &gt; Colour</span> colours the floor only, for the whole building or one room (select it).</li>
-        <li><span class="ui">Merge</span> joins the picked rooms into one room with one outline, so no line or stray corners stay where they met. Rooms merged in older builds: press <span class="ui">Tidy &gt; Clean up</span>. Clean up also drops deleted-wall marks that no longer sit on any wall.</li>
-        <li><span class="ui">Floor hole</span>: an opening in a room's floor (a hatch, a stairwell, a gap in a deck). Pick <span class="ui">Rectangle</span>, <span class="ui">Round</span> or <span class="ui">Shape</span> (click the corners) and draw it inside a room. The walls stay and the hole gets an ink edge; on a level above, the level below shows through it. Click a hole in <span class="ui">Select / move</span> to drag it, drag its corners to reshape it, nudge it with the arrow keys, or set its <span class="ui">Width</span>, <span class="ui">Depth</span> and <span class="ui">Edge</span> (ink line, raised lip, none) in the panel. Right-click its edge to add a corner, a corner to remove it.</li>
+        <li>Pick a room for <span class="ui">Raised floor</span> (a quarterdeck, a stage, a dais) and <span class="ui">Wall height</span> (a ship's rail at 3 ft, a cabin at 8 ft). Props, lamps and stairs on a raised floor stand that high and its edge casts a shadow. Delete the wall between a raised room and the one below for an open step. For a ship, untick <span class="ui">Roofed</span> so the deck gets the sun.</li>
+        <li><span class="ui">Lift</span> (Properties &gt; Height, or <span class="ui">Floor</span> in the Build tool): raise the whole building, its 1 ft thick floor and its walls, this many ft over the highest ground under its corners, like a prop's Lift. The ground, water or chasm under it stays, so a lifted dock across a river or a chasm is a bridge with its shadow below, and props on it stand on it.</li>
+      </ul>
+      <h3>Stairs</h3>
+      <ul>
         <li>Stairs: <span class="ui">Fade to</span> runs the steps toward a colour along the flight, going up or down. Lower its alpha (transparency) and the steps fade out toward the far end; steps faded nearly out cast no shadow.</li>
         <li>Distort a flight (right-click &gt; <span class="ui">Distort...</span>) to bend it: the steps, the well and their shadows follow the new shape.</li>
         <li><span class="ui">Edit &gt; Copy settings</span> on stairs copies their look (art, colour, fade) onto every flight you paste it on.</li>
+      </ul>
+      <h3>The whole building</h3>
+      <ul>
+        <li>Move, turn, flip or scale a whole building and the walls keep their thickness. Turning or sizing it turns and sizes the floor picture with it (a flip leaves the floor picture as it was).</li>
+        <li><span class="ui">Add a roof</span> covers the building with a roof you can then shape in the Roofs tool.</li>
         <li>A ship at sea: pick the building and tick <span class="ui">Under way</span> under <span class="ui">Sailing</span> in Properties (shown when the map has water). The water draws a bow wave, a foam line along the hull, a V of waves behind it and churned water astern. Drag the blue arrow to turn the heading; <span class="ui">V lines</span> sets how far the two white lines of the V run back from the bow. Speed 0 leaves it at anchor with just the foam line.</li>
       </ul>
     </div>
     <figure><img class="zoom" src="img/panel-structure.jpg" alt="Build tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-structure.jpg" alt="Build tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Set <span class="ui">Template</span> to <span class="ui">Cottage</span> and click <span class="ui">Add template</span>. Click a room, pick a <span class="ui">Room kit</span> and click <span class="ui">Furnish</span>. A lived-in house in four clicks.</p></div>
 </section>
 
 <section class="tab" id="roofs" data-title="Roofs">
@@ -169,6 +201,7 @@
   <div class="side-by-side">
     <div>
       <p>Draw roofs and shape them: hip, gable, shed, flat, cone, dome and barrel.</p>
+      <ol><li>Click <span class="ui">Add a roof</span> on a building, or drag one out with <span class="ui">Shapes</span>.</li><li>Pick the <span class="ui">Shape</span> and <span class="ui">Pitch</span> and a texture.</li><li>Drag the yellow lines in <span class="ui">Edit lines</span> to change it.</li></ol>
       <ul>
         <li><span class="ui">Shapes</span>: drag out a rectangle, round, octagon, L, T, U or cross. Hold <kbd>Shift</kbd> to add to a roof, <kbd>Alt</kbd> to cut from it.</li>
         <li><span class="ui">Edit lines</span>: drag the ridge, hips and corners; double-click a line to add a point and bend it; drag two points together to join them. Right-click an end to make it a gable or a hip.</li>
@@ -181,6 +214,7 @@
     <figure><img class="zoom" src="img/panel-roof.jpg" alt="Roofs tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-roof.jpg" alt="Roofs tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Add a roof to the cottage and set <span class="ui">Shape</span> to Gable. Then hide the Roofs layer with its eye: the roof is there for the players' first look, gone when they walk in.</p></div>
 </section>
 
 <section class="tab" id="lights" data-title="Lights" data-key="L">
@@ -188,6 +222,7 @@
   <div class="side-by-side">
     <div>
       <p>Set the daylight and the sun, and place lamps.</p>
+      <ol><li>Click <span class="ui">Day</span>, <span class="ui">Dusk</span>, <span class="ui">Night</span> or <span class="ui">Cave</span> to set the mood.</li><li>Pick a lamp under <span class="ui">New light</span> and click the map.</li><li>Drag its ring to change how far it reaches.</li></ol>
       <ul>
         <li><span class="ui">Scene darkness</span>: Day, Dusk, Night, Cave. <span class="ui">Daylight</span> is how bright the shadows are.</li>
         <li><span class="ui">Master light</span>: the sun or moon, where it comes from, how high, how strong, and whether it casts shadows.</li>
@@ -199,6 +234,7 @@
     <figure><img class="zoom" src="img/panel-light.jpg" alt="Lights tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-light.jpg" alt="Lights tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Click <span class="ui">Night</span>. Put a <span class="ui">Fireplace</span> against the hall's back wall and one <span class="ui">Candle</span> on a table. Two lamps are often enough; dark corners are where the story is.</p></div>
 </section>
 
 <section class="tab" id="walls" data-title="Walls" data-key="W">
@@ -206,6 +242,7 @@
   <div class="side-by-side">
     <div>
       <p>Draw single walls (outside the Build tool), and add doors, windows and openings to any wall.</p>
+      <ol><li>Pick a style and set the <span class="ui">Thickness (px)</span>.</li><li><span class="ui">Draw walls</span>: click along the map, double-click to finish. <span class="ui">Draw a room</span>: drag a rectangle.</li><li><span class="ui">Add doors and windows</span>: pick one and click a wall.</li></ol>
       <p>Every wall style with a picture, Lift, Flip and roof blend: <a href="walls.html">Walls and buildings</a>.</p>
       <ul>
         <li>A wall can be 0 ft tall (Properties &gt; Height): a textured line on the map. It casts no shadow, lets light through and is left out of VTT walls.</li>
@@ -218,6 +255,7 @@
     <figure><img class="zoom" src="img/panel-wall.jpg" alt="Walls tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-wall.jpg" alt="Walls tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Draw a <span class="ui">Fieldstone wall</span> round the inn's yard, then use <span class="ui">Add doors and windows</span> to put a gate where the road meets it.</p></div>
 </section>
 
 <section class="tab" id="labels" data-title="Labels" data-key="N">
@@ -225,6 +263,7 @@
   <div class="side-by-side">
     <div>
       <p>Notes for the game master (a trap, a monster, stairs down) that sit over everything and are never lit.</p>
+      <ol><li>Click the map and type.</li><li>Drag a dot on the edge of the box to pull out an arrow.</li><li>Drag the box where it does not cover anything.</li></ol>
       <ul>
         <li>Click to add a label, double-click to type in it. <kbd>Ctrl</kbd>+<kbd>B</kbd>, <kbd>I</kbd> and <kbd>U</kbd> for bold, italic and underline.</li>
         <li>Pull arrows out of the box edge and aim them. Drop a tip back on the box to remove it.</li>
@@ -234,6 +273,7 @@
     <figure><img class="zoom" src="img/panel-label.jpg" alt="Labels tool panel"></figure>
   </div>
   <figure class="shot"><img src="img/tool-label.jpg" alt="Labels tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Label the trap your players have not found and pull an arrow to the exact square. Export a DM copy and a player copy: only yours has it.</p></div>
 </section>
 
 <section class="tab" id="grid" data-title="Grid" data-key="G">
@@ -244,28 +284,16 @@
     <li>Hold <kbd>Alt</kbd> while placing to ignore the snap.</li>
     <li>Grid line colour and strength are in <span class="ui">File &gt; Settings</span>.</li>
   </ul>
+  <ol><li>Set <span class="ui">Turn</span> to the angle of your building, or click one of the angle buttons.</li><li>Set <span class="ui">Size</span> if you want finer steps: 1/2 or 1/4.</li><li>Turn on <span class="ui">Snap</span> in the top bar and place things.</li><li><span class="ui">Line up with the map</span> puts it back.</li></ol>
+  <figure class="shot"><img src="img/tool-grid.jpg" alt="The Grid tool"></figure>
+  <div class="callout tip"><b>Try it</b><p>Your ship is drawn at 15 degrees. Click <span class="ui">15</span>, and crates line up with the deck instead of the map.</p></div>
 </section>
 
 </div>
 
 <h2 id="specialized-tools">Specialized tools</h2>
-<p>Less common tools live in <span class="ui">Tools &gt; Specialized</span> so they do not crowd the rail:</p>
-<ul>
-  <li><b>Waterfall</b>: a fall between two water levels with a plunge pool, spray and mist. Click the lip where the water tips over, then where it lands (more clicks bend it); double-click, <kbd>Enter</kbd> or right-click finishes, <kbd>Esc</kbd> drops the line, <kbd>Backspace</kbd> takes back a point. Foam, speed, spray and mist are set per waterfall in Properties.
-    <br>Waterfalls made from water over a cliff are curves: a start, middle and end point along the edge with curve handles, and an orange bottom curve you drag to where the water lands (older ones: <span class="ui">Properties &gt; Make it a curve</span>). Taller drops crash harder. A rock or other object placed in a fall sits in the water: it slides over its lower part and foams round its dry top; <span class="ui">Out of the water</span> in its Properties sets how much stays dry.</li>
-  <li><b>Fire</b> and <b>Fire builder</b>: paint where it burns, from embers to an inferno or a burnt-out ruin, with smoke, sparks and flickering light. Drag where it burns; each stroke is one fire. <kbd>[</kbd> and <kbd>]</kbd> change the width; pick the look for new fires in Tool options. The Paint tool has a <span class="ui">Paint fire...</span> shortcut to it. For a fire along a line, draw the line with the Pen and pick Fire.</li>
-  <li><b>Rain</b>: falling rain, wet ground and puddles. The window shows each preset as a picture; set heaviness, puddles, wind, gusts and lightning, choose the whole map or only where you paint it, and which scenes it rains in. With rain on the map already it changes that layer, or adds another (a storm in one scene only). Lightning flashes in the editor only; exports stay still. Everything else is in Properties.</li>
-  <li><b>Scatter brush</b>: paint props from a brush, a set of assets with size, turn and mirror ranges, spacing, a gap between items and clumping. Drag to paint (one stroke is one undo step); <kbd>Shift</kbd>+drag removes the brush's props under the circle. Select some props on the map and click <span class="ui">New from selection</span> for a brush of your own; <span class="ui">+ Asset</span> adds the asset picked in the strip. Brushes are kept for every map. Built in: Rubble, Grass tufts, Reeds (bank), Lily pads, Leaves. Claude can also fill an area with a brush or dress the edge of a pond, road or cave rim.</li>
-  <li><b>Fog</b>: fog, smoke, magic mist and poison gas. Drop emitters like lights (reach and falloff), roll it in from a map edge, raise it off water, seep it from cave walls or paint where it starts. It flows with the wind, wraps round buildings and standing stones, pools in hollows and spills out of open doors. Select the Fog group to change its flow, heaviness, look and blend.</li>
-  <li><b>Tree Composer</b>: make your own trees, bushes, stumps and fallen logs. Pick a shape and leaves, move the sliders, set a glow if you like, and Save: the tree goes into <span class="path">My Trees</span> and shows up in the asset strip, with its own 3D shape for shadows.</li>
-  <li><b>Ocean &amp; coast</b>: a sea, its beach and its seabed along one side of the map in one go, with waves that catch the sun.</li>
-  <li><b>Rocks &amp; outcrops</b>: outcrops, pits, ridges and boulder fields made as ordinary cliff shapes you can edit afterwards.</li>
-  <li><b>Wall and path builder</b>: make your own wall and path styles from pieces.</li>
-  <li><b>Generate VTT walls from void</b>: walls for a cave drawn with a void layer.</li>
-  <li><b>Cave system</b>: paint a cave's floor, pick a wall style and Generate: walls, rock and darkness are made for you. Paint sun holes to let the sun in. See <a href="caves.html">Caves and light rays</a>. <span class="since">New in 0.9.25</span></li>
-  <li><b>Light rays</b>: paint shafts of light with drifting dust where light comes in from above, on any map. They work with the sun off. See <a href="caves.html#light-rays">Light rays</a>. <span class="since">New in 0.9.25</span></li>
-  <li>Waterfall, Fire, Rain, Fog, Scatter brush, Tree Composer, Ocean &amp; coast, Rocks &amp; outcrops, Generate VTT walls, Cave system and Light rays are built-in plugins, updated on their own. <span class="ui">File &gt; Modules</span> turns them off and on at any time, no restart needed. Off only hides the tool: your maps still show their waterfalls, fires and rain.</li>
-</ul>
+<p>Caves, fire, rain, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in <span class="ui">Tools &gt; Specialized</span>. Each has a picture, steps and an example on its own page: <a href="specialized.html">Specialized tools</a>.</p>
+<p>For importing art, slicing sheets and making prefabs, see <a href="assets.html">Your art library</a>.</p>
 </main>
 <script src="assets/shots.js"></script>
 <script src="assets/search.js"></script>

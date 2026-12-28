@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your art library | Ink Hammer guide</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<main class="doc">
+<div class="crumb">Using Ink Hammer</div>
+<h1>Your art library</h1>
+<p class="lede">Finding art, bringing in your own, and saving groups of props to use again.</p>
+
+<h2 id="find">Finding art</h2>
+<p>The Assets panel along the bottom holds everything. Type in <span class="ui">Search assets</span>: names and tags both work, so <span class="path">kitchen</span> finds pots as well as the word. The list beside it narrows things down to one collection.</p>
+<ul>
+  <li>Click a picture, then click the map. Hold <kbd>Shift</kbd> to place several.</li>
+  <li>Double-click a picture to edit it (size, height, relief).</li>
+  <li><span class="ui">Manage</span> opens the Asset Manager. <span class="ui">+ New</span> adds your own art.</li>
+</ul>
+<div class="callout tip"><b>Try it</b><p>Search <span class="path">barrel</span>, place three with <kbd>Shift</kbd> held, then turn each a different way with <kbd>R</kbd>.</p></div>
+
+<h2 id="manager">Asset Manager</h2>
+<p><span class="ui">Tools &gt; Asset Manager...</span> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>. The whole library with room to work: collections on the left, art in the middle, the picked asset on the right.</p>
+<figure class="shot"><img src="img/win-asset-manager.jpg" alt="The Asset Manager showing barrels"></figure>
+<ul>
+  <li><b>Collections.</b> Untick a collection you never use and it leaves the Assets panel. Maps that use its art still open correctly.</li>
+  <li><b>Names and tags.</b> Click an asset and add tags on the right. Pick several to tag them all at once.</li>
+  <li><b>Height.</b> The height in feet decides how long its shadow is. A rug is 0, a table about 3, a wardrobe about 6.</li>
+  <li><b>Height map.</b> Gives the picture relief, so a lamp catches its edges.</li>
+  <li><b>Design 3D shape.</b> Right-click an asset for this when its shadow does not match its outline.</li>
+</ul>
+<div class="callout tip"><b>Try it</b><p>Make a collection for your campaign with <span class="ui">+ New</span> and put the twenty things you use most in it. Everything else can wait in the library.</p></div>
+
+<h2 id="new">Bring in your own art</h2>
+<p><span class="ui">Tools &gt; New assets...</span> or <span class="ui">+ New</span> on the Assets panel. Use PNG pictures with a see-through background for props; JPG is fine for ground.</p>
+<figure class="shot"><img src="img/win-new-assets.jpg" alt="The Add new assets window"></figure>
+<ol>
+  <li>Say what you are adding: props, flat decals, ground textures, a wall set, a path set, doors and windows or a cliff set.</li>
+  <li>Name the folder it goes in.</li>
+  <li>Click <span class="ui">Import images...</span> or <span class="ui">Import a folder...</span>. Your originals are copied, never changed. <span class="ui">Use a folder in place</span> leaves them where they are.</li>
+</ol>
+<div class="callout"><b>Props or flat decals?</b><p>If it stands up, it is a prop and casts a shadow. If you could walk over it (a rug, a stain, chalk marks), it is a decal.</p></div>
+
+<h3 id="setup">Set the sizes</h3>
+<p>Art from elsewhere rarely knows how big it is. <span class="ui">Tools &gt; Set up assets (import)...</span> shows a folder's pictures on a grid where one square is 5 feet.</p>
+<figure class="shot"><img src="img/win-import.jpg" alt="The Set up assets window"></figure>
+<ol>
+  <li>Pick the folder on the left and check what it is under <span class="ui">This folder is</span>.</li>
+  <li>Set <span class="ui">Px per square</span> if the whole set was drawn at one scale, or click a picture and set its <span class="ui">Size (squares)</span>.</li>
+  <li>Set <span class="ui">Height (ft)</span> for things that stand up.</li>
+  <li>Click <span class="ui">Apply</span>. The pictures themselves are not touched.</li>
+</ol>
+<div class="callout tip"><b>Try it</b><p>A bed is about 1.3 squares long and 2 feet high. Set one bed right, then judge everything else in the set against it.</p></div>
+
+<h2 id="slice">Slice a sheet</h2>
+<p>For one picture with many props on it. <span class="ui">Tools &gt; Slice a sheet...</span> finds each piece and cuts it out.</p>
+<figure class="shot"><img src="img/win-slicer.jpg" alt="A sheet of eight props, each found and boxed"><figcaption>Eight pieces found by themselves on a plain background.</figcaption></figure>
+<ol>
+  <li><span class="ui">Open sheet...</span>. A plain, bright background that is not used in the art works best.</li>
+  <li>Check the boxes. One prop in two boxes: select both and click <span class="ui">Merge</span>, or raise <span class="ui">Join gap</span>. Two props in one: select it, delete it and drag new boxes.</li>
+  <li>Click a piece in the list to name it.</li>
+  <li>Choose the <span class="ui">Type</span> and <span class="ui">Pack name</span>, then <span class="ui">Import pieces</span>.</li>
+</ol>
+<div class="callout tip"><b>Try it</b><p>Draw six potion bottles on one sheet of paper, photograph it straight down, and slice it. Your own art, in your own map, the same evening.</p></div>
+
+<h2 id="prefabs">Prefabs</h2>
+<p>A prefab is a group you can place in one click: a laid table, a loaded cart, a campsite. The ones that come with Ink Hammer are in the <span class="ui">Prefabs</span> tab of the Assets panel.</p>
+<p><b>From something on your map:</b> select the pieces, right-click and choose <span class="ui">Make prefab from these...</span>. <b>From scratch:</b> <span class="ui">Tools &gt; Prefab builder...</span> gives you a clean sheet. Your map is put aside and comes back when you finish.</p>
+<figure class="shot"><img src="img/win-prefab-builder.jpg" alt="The Prefab builder with a hay cart and two bales"></figure>
+<ol>
+  <li>Build the group on the sheet with any tool.</li>
+  <li>Type a name in the bar at the top.</li>
+  <li>Click <span class="ui">Save prefab</span>. <span class="ui">Also save as one image</span> draws faster when you use dozens, but each piece can no longer be moved.</li>
+</ol>
+<p>Changing a prefab later does not change the copies already on your maps.</p>
+<div class="callout tip"><b>Try it</b><p>Lay one inn table properly: cloth, two plates, a candle, four stools a little askew. Save it. Your next inn has six tables in six clicks.</p></div>
+
+<h2 id="missing">Pink squares</h2>
+<p>A pink square is art the map uses that this computer does not have. Turn its pack on in <span class="ui">File &gt; Modules...</span>, or ask whoever sent the map to use <span class="ui">File &gt; Package map with its assets...</span>.</p>
+</main>
+<script src="assets/shots.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/docs.js"></script>
+</body>
+</html>

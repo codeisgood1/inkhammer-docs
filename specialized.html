@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specialized tools | Ink Hammer guide</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<main class="doc">
+<div class="crumb">Using Ink Hammer</div>
+<h1>Specialized tools</h1>
+<p class="lede">Caves, fire, weather, the sea, rocks and builders. What each one is for, how to use it, and something to try.</p>
+
+<div class="side-by-side"><div>
+<p>These live in <span class="ui">Tools &gt; Specialized</span> so they do not crowd the tool rail. Most are built-in plugins: <span class="ui">File &gt; Modules...</span> switches each one off or on. Switching one off only hides the tool. Maps that use it still look the same.</p>
+<table>
+<tr><th>I want...</th><th>Use</th></tr>
+<tr><td>A cave or mine</td><td><a href="#cave">Cave system</a></td></tr>
+<tr><td>Something burning</td><td><a href="#fire">Fire</a>, <a href="#fire-builder">Fire builder</a></td></tr>
+<tr><td>Bad weather</td><td><a href="#rain">Rain</a>, <a href="#fog">Fog</a></td></tr>
+<tr><td>Sunbeams</td><td><a href="#light-rays">Light rays</a></td></tr>
+<tr><td>A beach or the open sea</td><td><a href="#ocean">Ocean &amp; coast</a>, <a href="#waves">Wave direction</a></td></tr>
+<tr><td>A waterfall</td><td><a href="#waterfall">Waterfall</a></td></tr>
+<tr><td>Rocky ground</td><td><a href="#rocks">Rocks &amp; outcrops</a></td></tr>
+<tr><td>Lots of small things, quickly</td><td><a href="#scatter">Scatter brush</a></td></tr>
+<tr><td>A tree nobody else has</td><td><a href="#trees">Tree Composer</a></td></tr>
+<tr><td>My own wall or path</td><td><a href="#wall-path-builder">Wall and path builder</a>, <a href="#path-builder">Path builder</a></td></tr>
+<tr><td>A cave that works on a virtual tabletop</td><td><a href="#vtt-walls">Generate VTT walls from void</a></td></tr>
+</table>
+</div><figure><img class="zoom" src="img/menu-specialized.jpg" alt="The Specialized menu"></figure></div>
+<h2 id="cave">Cave system</h2>
+<p>Paint where people can walk. The walls, the rock and the darkness are made around it.</p>
+<figure class="shot"><img src="img/spec-cave.jpg" alt="A generated cave lit by lamps"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Cave system...</span></p>
+<ol><li>Click <span class="ui">New cave floor</span>, then <span class="ui">Paint the floor</span>, and paint the chambers and tunnels.</li><li>Pick <span class="ui">Walls</span>: Rough cave, Worked stone or Earth wall.</li><li>Click <span class="ui">Generate cave system</span>.</li><li>It will be dark. That is right: add lamps every two or three squares.</li></ol>
+<p>Sun holes, carving into an outcrop and reshaping walls: <a href="caves.html">Caves and light rays</a>. <span class="since">New in 0.9.25</span></p>
+<div class="callout tip"><b>Try it</b><p>Paint one big chamber and two thin tunnels off opposite sides of the map. Leave an unpainted island in the chamber and it becomes a pillar to hide behind.</p></div><h2 id="fire">Fire</h2>
+<p>Flames, smoke, sparks and flickering light, painted where it burns.</p>
+<figure class="shot"><img src="img/spec-fire.jpg" alt="A blaze painted with the Fire tool"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Fire</span>, or <span class="ui">Paint fire...</span> in the Paint tool</p>
+<ol><li>Pick a look in the panel: Burnt out, Embers, Campfire, Blaze or Inferno.</li><li>Drag on the map. Each stroke is one fire; <kbd>[</kbd> and <kbd>]</kbd> change the width.</li><li>Click a fire with Select to change its look, smoke and light in Properties.</li></ol>
+<p>For a fire along an exact line, draw it with the Pen and pick Fire.</p>
+<div class="callout tip"><b>Try it</b><p>Drag a <span class="ui">Blaze</span> along one wall of a barn, then a short <span class="ui">Embers</span> stroke where it started.</p></div><h2 id="fire-builder">Fire builder</h2>
+<div class="side-by-side">
+<div>
+<p>Makes your own fire look and saves it by name beside the built-in ones.</p>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Fire builder...</span>, or the button in the Fire panel</p>
+<ol><li>Open the look closest to what you want.</li><li>Move the sliders; the picture at the top changes as you go. <span class="ui">+</span> adds flame pictures of your own.</li><li>Type a new name and click <span class="ui">Save</span>. <span class="ui">Use for new fires</span> makes the Fire tool paint with it.</li></ol>
+<p><span class="ui">Reset to factory</span> brings back a built-in look you saved over.</p><div class="callout tip"><b>Try it</b><p>Open <span class="ui">Blaze</span>, set <span class="ui">Flame colour</span> to green and save it as <span class="path">Witchfire</span>.</p></div>
+</div>
+<figure><img class="zoom" src="img/win-fire-builder.jpg" alt="The Fire builder"></figure>
+</div><h2 id="rain">Rain</h2>
+<p>Falling rain, wet ground and puddles over the whole map or part of it.</p>
+<figure class="shot"><img src="img/spec-rain.jpg" alt="Rain and puddles outside the inn"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Rain...</span></p>
+<ol><li>Click a preset, from Drizzle to Thunderstorm. The picture beside it shows the look.</li><li>Set <span class="ui">Heaviness</span>, <span class="ui">Puddles</span> and <span class="ui">Wind</span>.</li><li>Under <span class="ui">Where</span> choose the whole map or only where you paint.</li><li>Click <span class="ui">Apply</span>. Everything else is in the rain layer's Properties.</li></ol>
+<p>Rooms stay dry. Lightning flashes in the editor only; exported pictures are still. Open the window again to change the rain you have.</p>
+<div class="callout tip"><b>Try it</b><p>Make a second scene called <span class="path">Storm</span> and add rain there only. One click takes the players from a calm evening to a downpour.</p></div><h2 id="fog">Fog</h2>
+<p>Fog, smoke, magic mist and poison gas that flow round walls and rocks and pool in hollows.</p>
+<figure class="shot"><img src="img/spec-fog.jpg" alt="Fog rolling in from the west edge and pouring from an emitter"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Fog</span></p>
+<ol><li>Under <span class="ui">Gives off</span> pick Fog, Smoke, Magic mist or Poison gas.</li><li>Pick a <span class="ui">Type</span>: it pours out of the point, or covers its reach.</li><li>Click the map to drop an emitter, or drag out its reach. The fog follows a moment later.</li><li><span class="ui">Fog settings</span> opens its flow and look in Properties, where it can also roll in from a map edge, rise off water or seep from cave walls.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Drop one <span class="ui">Poison gas</span> emitter in a doorway at the top of some stairs. It sinks to the low ground and stays there.</p></div><h2 id="light-rays">Light rays</h2>
+<p>Shafts of light with drifting dust, coming down through a gap overhead. The sun can be off.</p>
+<figure class="shot"><img src="img/spec-light-rays.jpg" alt="Three shafts of light on dark mossy ground"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Light rays</span></p>
+<ol><li>Open it. You get a <span class="ui">Light rays</span> layer and the Paint brush.</li><li>Dab small soft spots where the light comes in.</li><li>In Properties set <span class="ui">Height (ft)</span>, <span class="ui">Beam strength</span> and <span class="ui">Beam colour</span>.</li></ol>
+<p>While the layer is picked, the painted spots show in yellow so you can see them. More in <a href="caves.html#light-rays">Light rays</a>. <span class="since">New in 0.9.25</span></p>
+<div class="callout tip"><b>Try it</b><p>Three small dabs over a ruined chapel's altar, with <span class="ui">Beam colour</span> a pale blue. Instant moonlight.</p></div><h2 id="ocean">Ocean &amp; coast</h2>
+<p>A sea, its beach and its seabed along one side of the map, in one go.</p>
+<figure class="shot"><img src="img/spec-wave-direction.jpg" alt="A coast made with Ocean and coast"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Ocean &amp; coast...</span></p>
+<ol><li>Choose the <span class="ui">Sea look</span>, the <span class="ui">Sea side</span> and the <span class="ui">Beach</span> texture.</li><li>Set <span class="ui">How much is sea</span> and <span class="ui">Wavy coast</span>. <span class="ui">New coast shape</span> rolls a different shoreline.</li><li>Click <span class="ui">Apply</span>. Surf, swell and foam are then in the water layer's Properties.</li></ol>
+<p>To restyle a sea you already have, open it again and choose that under <span class="ui">Do</span>. See <a href="water.html#sea">The sea</a>.</p>
+<div class="callout tip"><b>Try it</b><p>Set <span class="ui">How much is sea</span> to 0.6 and <span class="ui">Beach (squares)</span> to 3 for a landing fight, with room for boats and a beach to run up.</p></div><h2 id="waves">Wave direction</h2>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Wave direction</span>. Turns the waves of a sea you already have. The pink arrows show which way they roll (they never export).</p>
+<ol><li>Pick the sea under <span class="ui">Water</span> if the map has more than one.</li><li>Drag on the map in the direction the waves should go, or set <span class="ui">Toward (deg)</span>.</li><li><span class="ui">Turn the current with it</span> turns the drift as well.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Drag from the open sea toward the harbour mouth, so the waves come straight at the players' boat.</p></div><h2 id="waterfall">Waterfall</h2>
+<p>A fall between two levels of water, with a pool, spray and mist.</p>
+<figure class="shot"><img src="img/spec-waterfall.jpg" alt="A river dropping over a ledge"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Waterfall</span></p>
+<ol><li>Paint the water above and below first.</li><li>Click the lip where the water tips over, then click where it lands. More clicks bend it.</li><li>Double-click, <kbd>Enter</kbd> or right-click to finish. <kbd>Backspace</kbd> takes back a point.</li><li>Set foam, speed, spray and mist in Properties.</li></ol>
+<p>If your water already runs over a cliff, <span class="ui">Generate waterfalls</span> in the water layer's Properties makes the falls for you. See <a href="water.html#waterfalls">Waterfalls</a>.</p>
+<div class="callout tip"><b>Try it</b><p>Put a boulder in the fall. The water slides over it and foams round its dry top.</p></div><h2 id="rocks">Rocks &amp; outcrops</h2>
+<p>Rocky high ground and holes without drawing cliffs by hand.</p>
+<figure class="shot"><img src="img/spec-rocks.jpg" alt="A raised outcrop beside a rock pit"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Rocks &amp; outcrops</span></p>
+<ol><li>Under <span class="ui">Make</span> pick an outcrop, a rock pit, a ridge or a boulder field.</li><li>Pick a <span class="ui">Look</span>, then set the size, <span class="ui">Height (ft)</span> and <span class="ui">Roughness</span>.</li><li>Click the map to place it. Drag for a ridge.</li><li>Each one is an ordinary cliff now: select it to reshape it.</li></ol>
+<p>More about cliffs and their looks: <a href="cliffs.html">Cliffs, dunes and hills</a>.</p>
+<div class="callout tip"><b>Try it</b><p>Place one large outcrop and two small ones in an empty field. That is cover, high ground and a flank, in three clicks.</p></div><h2 id="scatter">Scatter brush</h2>
+<p>Paints props instead of colour. For everything there is a lot of.</p>
+<figure class="shot"><img src="img/spec-scatter.jpg" alt="Rubble and grass tufts painted with the Scatter brush"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Scatter brush</span></p>
+<ol><li>Pick a brush: Rubble, Grass tufts, Reeds (bank), Lily pads or Leaves.</li><li>Drag to paint. One stroke is one undo step.</li><li><kbd>Shift</kbd>+drag removes that brush's props under the circle.</li><li><span class="ui">Each dab</span> sets how many and how far apart. <span class="ui">Each item</span> sets the range of sizes and turns.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Place four different mushrooms by hand, select them, click <span class="ui">New from selection</span> and name it. Now you have a mushroom brush for every map.</p></div><h2 id="trees">Tree Composer</h2>
+<p>Designs trees, bushes, stumps and fallen logs, seen from above and with a real 3D shape for their shadows.</p>
+<figure class="shot"><img src="img/win-tree-composer.jpg" alt="The Tree Composer window"><figcaption>The finished picture is top left. The other views show the shape its shadow comes from.</figcaption></figure><p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Tree Composer</span></p>
+<ol><li>Pick a <span class="ui">Shape</span>, then <span class="ui">Leaves</span> and <span class="ui">Bark</span>.</li><li>Click <span class="ui">Randomise</span> until one is close, then move the sliders.</li><li>Click <span class="ui">Save to My Trees</span>. It goes into <span class="path">My Trees</span> and shows up in the Assets panel.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Save three versions of the same tree with different seeds. A wood made of three trees looks natural; a wood made of one looks stamped.</p></div><h2 id="wall-path-builder">Wall and path builder</h2>
+<div class="side-by-side">
+<div>
+<p>Makes a wall or path style from pictures of its pieces: straights that repeat, corners and end caps.</p>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Wall and path builder...</span>, or the button under the styles in the Walls and Pen tools</p>
+<ol><li>Pick a style to change under <span class="ui">Style</span>, or start a new one and name it.</li><li>Add wall or path pieces with <span class="ui">+</span>. Two or three different ones stop it looking repeated.</li><li>Add corner pieces and caps if you have them.</li><li>Drag the gold box to trim a piece. The preview shows the join.</li><li><span class="ui">Save</span>, then <span class="ui">Use for walls</span> or <span class="ui">Use for paths</span>.</li></ol><div class="callout tip"><b>Try it</b><p>Open a stone wall, click <span class="ui">Save as new</span>, swap one straight piece for a cracked one. A tired version of the same wall, in a minute.</p></div>
+</div>
+<figure><img class="zoom" src="img/win-line-builder.jpg" alt="The Wall and path builder with a fieldstone wall"></figure>
+</div><h2 id="path-builder">Path builder (laid pieces)</h2>
+<p>Makes a path by laying props side by side: planks, stepping stones, a rope with knots, a fence with posts.</p>
+<figure class="shot"><img src="img/win-path-builder.jpg" alt="The Path builder window"><figcaption>The strip at the top is what repeats. The box under it shows it on a corner, a curve or a circle.</figcaption></figure><p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Path builder (laid pieces)...</span></p>
+<ol><li>Click a prop in the Assets panel, then <span class="ui">+ Picked asset</span>. Or lay some out on the map, select them and click <span class="ui">+ Selected props</span>.</li><li>Arrange them inside the gold strip.</li><li>Set <span class="ui">Post every (sq)</span> if it needs posts.</li><li><span class="ui">Save</span>, then <span class="ui">Draw with it</span>.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Four planks, each turned a degree or two and one a little short, make a better walkway than one perfect plank repeated.</p></div><h2 id="vtt-walls">Generate VTT walls from void</h2>
+<p>Sight walls along the edge of the dark, so a cave blocks sight in Foundry, Owlbear and others.</p>
+<figure class="shot"><img src="img/spec-vtt-walls.jpg" alt="The pink line shows the walls that will be made"></figure>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void...</span></p>
+<ol><li>You need a void layer. A generated cave has one already (<span class="ui">Cave rock</span>).</li><li>Open the tool. The pink line on the map is what you will get.</li><li>Raise <span class="ui">Offset (px)</span> a little to let players see the face of the rock.</li><li>Click <span class="ui">Generate walls</span>. Run it again after you change the cave; it replaces the old ones.</li></ol>
+<div class="callout tip"><b>Try it</b><p>Turn on <span class="ui">Walls view</span> in the top bar afterwards and follow the line round. A gap is easier to fix now than on game night.</p></div></main>
+<script src="assets/shots.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/docs.js"></script>
+</body>
+</html>
