@@ -11,7 +11,7 @@
 <main class="doc">
 <div class="crumb">Using Ink Hammer</div>
 <h1>Exporting for play</h1>
-<p class="lede"><span class="ui">File &gt; Export</span> (<kbd>Ctrl</kbd>+<kbd>E</kbd>) writes everything a table needs in one run: pictures for print or screen, and a file a virtual tabletop can read with the walls, doors and lights.</p>
+<p class="lede"><span class="ui">File &gt; Export</span> (<kbd>Ctrl</kbd>+<kbd>E</kbd>) writes everything a table needs in one run: pictures for print or screen, and, as an extra, a file for virtual tabletops with the walls, doors and lights.</p>
 
 <div class="side-by-side">
   <div>
@@ -33,8 +33,9 @@
 <h2 id="check">Before you export: Check map</h2>
 <p><span class="ui">Tools &gt; Check map</span> lists mistakes that are easy to miss: missing art, props off the map edge or hidden under a building's floor, two copies of a prop on top of each other, props drawn far bigger or smaller than usual, glows that blow out to white, lamps right beside a tall prop (they throw a hard wedge of shadow), lamps off the map and empty layers. Its lighting pass flags lamps with shadows off, lamps above a roof or inside a prop, and furniture that casts no shadow; it also lists art with no size in its pack. Click a line to select the thing and go there. It changes nothing; fix what matters and click <span class="ui">Check again</span>.</p>
 
-<h2>Into a virtual tabletop</h2>
-<p>The <code>.dd2vtt</code> file is the Universal VTT format. It loads in:</p>
+<h2 id="vtt">Into a virtual tabletop</h2>
+<div class="callout"><b>The VTT file is an extra</b><p>It is not an officially supported feature. Try it in your tabletop before a game.</p></div>
+<p>The <code>.dd2vtt</code> file is the Universal VTT format. Tools that read this format include:</p>
 <ul>
   <li><b>Foundry VTT</b> with the Universal Battlemap Importer module.</li>
   <li><b>Owlbear Rodeo</b>, <b>Arkenforge</b>, <b>Fantasy Grounds</b> and most tools that take Dungeondraft exports.</li>
@@ -42,7 +43,14 @@
 <p>Before exporting, turn on <span class="ui">Walls view</span> (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall).</p>
 <ul>
   <li><span class="ui">Windows in the VTT file</span>: as closed doors (block sight until opened) or as gaps. In Foundry, the <a href="#fences">setup macro</a> makes them real windows either way (next update).</li>
-  <li><span class="ui">Image inside the VTT file</span>: PNG works everywhere; WebP is much smaller if your tabletop takes it.</li>
+  <li><span class="ui">Lights in the VTT file</span> <span class="since soon">New in the next update</span>: the map's light is already painted into the picture, so tabletop lights would light it twice.
+    <ul>
+      <li><span class="ui">Vision only</span> (the default): the lights only mark where players can see, and add no colour. This includes lamps made from props and glowing props that light the map.</li>
+      <li><span class="ui">No lights</span>: only the picture, walls and doors go out.</li>
+      <li><b>In Foundry:</b> run the <a href="#fences">setup macro</a> and the lights add no brightness either. To hide unlit places, turn on token vision in the scene and turn off Global Illumination.</li>
+      <li><b>Other tabletops</b> get plain white, weak lights. If the map looks too bright, export with <span class="ui">No lights</span>.</li>
+    </ul></li>
+  <li><span class="ui">Image inside the VTT file</span>: PNG is the safe choice; WebP is much smaller if your tabletop takes it.</li>
   <li>Invisible walls (Walls tool) block sight and movement in the tabletop but never show in the picture. Cave edges: <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void</span>.</li>
 </ul>
 
@@ -52,7 +60,7 @@
   <li><b>Windows</b> players see through from about two squares away.</li>
   <li><b>Doors</b> that are open, locked or secret, and portcullises you can see through.</li>
   <li><b>Fences</b> and other <a href="walls.html#see-over">walls players can see over</a>, <a href="walls.html#see-past">things they see but not past</a>, and walls that block sight only.</li>
-  <li><b>Spot lights</b> with their real angle and direction.</li>
+  <li><b>Lights</b> that only show where players can see. Any map exported with lights gets a macro.</li>
 </ul>
 <ol>
   <li>Import the <span class="path">.dd2vtt</span> in Foundry and open that scene. If the scene has several levels, open the level this map is on first.</li>

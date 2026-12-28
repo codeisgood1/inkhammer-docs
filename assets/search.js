@@ -244,7 +244,7 @@ window.INK_SEARCH = [
 "p": "Exporting for play",
 "h": "Exporting for play",
 "u": "export.html",
-"t": "File > Export (Ctrl+E) writes everything a table needs in one run: pictures for print or screen, and a file a virtual tabletop can read with the walls, doors and lights."
+"t": "File > Export (Ctrl+E) writes everything a table needs in one run: pictures for print or screen, and, as an extra, a file for virtual tabletops with the walls, doors and lights."
 },
 {
 "p": "Exporting for play",
@@ -261,14 +261,14 @@ window.INK_SEARCH = [
 {
 "p": "Exporting for play",
 "h": "Into a virtual tabletop",
-"u": "export.html#into-a-virtual-tabletop",
-"t": "The .dd2vtt file is the Universal VTT format. It loads in: Foundry VTT with the Universal Battlemap Importer module. Owlbear Rodeo, Arkenforge, Fantasy Grounds and most tools that take Dungeondraft exports. Before exporting, turn on Walls view (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall). Windows in the VTT file: as closed doors (block sight until opened) or as gaps. In Foundry, the setup macro makes them real windows either way (next update). Image insid"
+"u": "export.html#vtt",
+"t": "The VTT file is an extraIt is not an officially supported feature. Try it in your tabletop before a game. The .dd2vtt file is the Universal VTT format. Tools that read this format include: Foundry VTT with the Universal Battlemap Importer module. Owlbear Rodeo, Arkenforge, Fantasy Grounds and most tools that take Dungeondraft exports. Before exporting, turn on Walls view (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall). Windows in the VTT file: as closed door"
 },
 {
 "p": "Exporting for play",
 "h": "Finish the map in Foundry New in the next update",
 "u": "export.html#fences",
-"t": "A .dd2vtt file can't hold everything Foundry can do. When a map needs more, the export writes a small Foundry macro beside it, ending in _foundry_setup.js. It sets up: Windows players see through from about two squares away. Doors that are open, locked or secret, and portcullises you can see through. Fences and other walls players can see over, things they see but not past, and walls that block sight only. Spot lights with their real angle and direction. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level this map is on first. Make a new macro and"
+"t": "A .dd2vtt file can't hold everything Foundry can do. When a map needs more, the export writes a small Foundry macro beside it, ending in _foundry_setup.js. It sets up: Windows players see through from about two squares away. Doors that are open, locked or secret, and portcullises you can see through. Fences and other walls players can see over, things they see but not past, and walls that block sight only. Lights that only show where players can see. Any map exported with lights gets a macro. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level thi"
 },
 {
 "p": "Exporting for play",
@@ -334,7 +334,7 @@ window.INK_SEARCH = [
 "p": "Your first map",
 "h": "Save and export",
 "u": "first-map.html#save-and-export",
-"t": "Save with Ctrl+S. Then File > Export (Ctrl+E), keep the ticked outputs and click Export. You get a gridless and a gridded picture, a Roll20 picture and a Universal VTT file with the walls, doors and lights. Details in Exporting for play. Let Claude draft itWith the Claude connection on, you can ask Claude for \"a two-room roadside tavern at dusk with a stable\", watch it build the map live, then refine it by hand. See Connect Claude."
+"t": "Save with Ctrl+S. Then File > Export (Ctrl+E), keep the ticked outputs and click Export. You get a gridless and a gridded picture, a Roll20 picture and, as an extra, a Universal VTT file with the walls, doors and lights. Details in Exporting for play. Let Claude draft itWith the Claude connection on, you can ask Claude for \"a two-room roadside tavern at dusk with a stable\", watch it build the map live, then refine it by hand. See Connect Claude."
 },
 {
 "p": "Install and first launch",
@@ -394,7 +394,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Ink Hammer user guide",
 "u": "index.html",
-"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or any virtual tabletop. This guide covers 0.9.26 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.26. Your version is in Help > About Ink Hammer."
+"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or for play on a screen. This guide covers 0.9.26 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.26. Your version is in Help > About Ink Hammer."
 },
 {
 "p": "Welcome",
@@ -844,7 +844,7 @@ window.INK_SEARCH = [
 "p": "Specialized tools",
 "h": "Generate VTT walls from void",
 "u": "specialized.html#vtt-walls",
-"t": "Sight walls along the edge of the dark, so a cave blocks sight in Foundry, Owlbear and others. Where: Tools > Specialized > Generate VTT walls from void... You need a void layer. A generated cave has one already (Cave rock).Open the tool. The pink line on the map is what you will get.Raise Offset (px) a little to let players see the face of the rock.Click Generate walls. Run it again after you change the cave; it replaces the old ones. Try itTurn on Walls view in the top bar afterwards and follow the line round. A gap is easier to fix now than on game night."
+"t": "Sight walls along the edge of the dark, so a cave can block sight in a virtual tabletop. The VTT file is an extra. Where: Tools > Specialized > Generate VTT walls from void... You need a void layer. A generated cave has one already (Cave rock).Open the tool. The pink line on the map is what you will get.Raise Offset (px) a little to let players see the face of the rock.Click Generate walls. Run it again after you change the cave; it replaces the old ones. Try itTurn on Walls view in the top bar afterwards and follow the line round. A gap is easier to fix now than on game night."
 },
 {
 "p": "The tools",
@@ -1234,7 +1234,7 @@ window.INK_SEARCH = [
 "p": "What's new",
 "h": "The next update Not out yet",
 "u": "whats-new.html#next",
-"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Foundry setup macro: real windows, open, locked and secret doors, see-through gates and spot lights. Finish the map in Foundry See it, not past it: loops round boulders, bushes and tents that hide what is behind them. How to draw one Cliffs from the bottom: draw the foot of a cliff instead of its rim. Top edge or bottom edge Snow, frost and moss on walls. Effects on wall"
+"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Foundry setup macro: real windows, open, locked and secret doors, see-through gates and lights that only show where players can see. An extra, not an officially supported feature. Finish the map in Foundry Lights in the VTT file: vision only or none, so a tabletop doesn't light the painted map twice. Lamps made from props go out too. Into a virtual tabletop See it, not p"
 },
 {
 "p": "What's new",
