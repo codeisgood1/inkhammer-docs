@@ -268,7 +268,7 @@ window.INK_SEARCH = [
 "p": "Exporting for play",
 "h": "Fences in a virtual tabletop New in the next update",
 "u": "export.html#fences",
-"t": "The Universal VTT format has no wall that blocks movement but not sight. So when a map has walls players can see over, the export writes a small Foundry macro beside the .dd2vtt, ending in _foundry_fences.js. Import the .dd2vtt in Foundry and open that scene. Make a new macro and set its type to Script. Open the .js file in Notepad, copy all of it into the macro and run it once. Gates come in as doors. Running it again replaces the walls it added, so it is safe to repeat after a new export. In other tabletops these walls are left out: draw them there by hand."
+"t": "The Universal VTT format has no wall that blocks movement but not sight. So when a map has walls players can see over, the export writes a small Foundry macro beside the .dd2vtt, ending in _foundry_fences.js. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level this map is on first. Make a new macro and set its type to Script. Open the .js file in Notepad, copy all of it into the macro and run it once. Gates come in as doors. Running it again on the same level replaces the walls it added there, so it is safe to repeat after a new export. In other t"
 },
 {
 "p": "Exporting for play",

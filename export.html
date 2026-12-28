@@ -49,11 +49,12 @@
 <h3 id="fences">Fences in a virtual tabletop <span class="since soon">New in the next update</span></h3>
 <p>The Universal VTT format has no wall that blocks movement but not sight. So when a map has <a href="walls.html#see-over">walls players can see over</a>, the export writes a small Foundry macro beside the <span class="path">.dd2vtt</span>, ending in <span class="path">_foundry_fences.js</span>.</p>
 <ol>
-  <li>Import the <span class="path">.dd2vtt</span> in Foundry and open that scene.</li>
+  <li>Import the <span class="path">.dd2vtt</span> in Foundry and open that scene. If the scene has several levels, open the level this map is on first.</li>
   <li>Make a new macro and set its type to Script.</li>
   <li>Open the <span class="path">.js</span> file in Notepad, copy all of it into the macro and run it once.</li>
 </ol>
-<p>Gates come in as doors. Running it again replaces the walls it added, so it is safe to repeat after a new export. In other tabletops these walls are left out: draw them there by hand.</p>
+<p>Gates come in as doors. Running it again on the same level replaces the walls it added there, so it is safe to repeat after a new export. In other tabletops these walls are left out: draw them there by hand.</p>
+<div class="callout"><b>Not tried in Foundry itself yet</b><p>We checked the macro against Foundry's documentation, not in a running copy. Try it on a copy of your scene first. If something is off, tell us with <span class="ui">Help &gt; Report a bug...</span></p></div>
 
 <h2>Other settings</h2>
 <ul>
