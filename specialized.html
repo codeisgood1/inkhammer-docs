@@ -19,7 +19,7 @@
 <tr><th>I want...</th><th>Use</th></tr>
 <tr><td>A cave or mine</td><td><a href="#cave">Cave system</a></td></tr>
 <tr><td>Something burning</td><td><a href="#fire">Fire</a>, <a href="#fire-builder">Fire builder</a></td></tr>
-<tr><td>Bad weather</td><td><a href="#rain">Rain</a>, <a href="#fog">Fog</a></td></tr>
+<tr><td>Bad weather</td><td><a href="#weather">Weather</a>, <a href="#fog">Fog</a></td></tr>
 <tr><td>Sunbeams</td><td><a href="#light-rays">Light rays</a></td></tr>
 <tr><td>A beach or the open sea</td><td><a href="#ocean">Ocean &amp; coast</a>, <a href="#waves">Wave direction</a></td></tr>
 <tr><td>A waterfall</td><td><a href="#waterfall">Waterfall</a></td></tr>
@@ -51,13 +51,36 @@
 <p><span class="ui">Reset to factory</span> brings back a built-in look you saved over.</p><div class="callout tip"><b>Try it</b><p>Open <span class="ui">Blaze</span>, set <span class="ui">Flame colour</span> to green and save it as <span class="path">Witchfire</span>.</p></div>
 </div>
 <figure><img class="zoom" src="img/win-fire-builder.jpg" alt="The Fire builder"></figure>
-</div><h2 id="rain">Rain</h2>
-<p>Falling rain, wet ground and puddles over the whole map or part of it.</p>
-<figure class="shot"><img src="img/spec-rain.jpg" alt="Rain and puddles outside the inn"></figure>
-<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Rain...</span></p>
-<ol><li>Click a preset, from Drizzle to Thunderstorm. The picture beside it shows the look.</li><li>Set <span class="ui">Heaviness</span>, <span class="ui">Puddles</span> and <span class="ui">Wind</span>.</li><li>Under <span class="ui">Where</span> choose the whole map or only where you paint.</li><li>Click <span class="ui">Apply</span>. Everything else is in the rain layer's Properties.</li></ol>
-<p>Rooms stay dry. Lightning flashes in the editor only; exported pictures are still. Open the window again to change the rain you have.</p>
-<div class="callout tip"><b>Try it</b><p>Make a second scene called <span class="path">Storm</span> and add rain there only. One click takes the players from a calm evening to a downpour.</p></div><h2 id="fog">Fog</h2>
+</div><h2 id="weather">Weather <span class="since soon">New in the next update</span></h2>
+<p id="rain">Rain, snow, ash, embers, leaves, blowing sand or drifting dust, over the whole map or part of it. Up to 0.9.26 this tool is called <span class="ui">Rain...</span> and makes rain only.</p>
+<figure class="shot"><img src="img/spec-weather.jpg" alt="Snow falling outside the inn, lit by the lamp at the door"></figure>
+<div class="side-by-side">
+<div>
+<p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Weather...</span></p>
+<ol><li>Choose what falls from the list at the top left.</li><li>Click a look. Snow has Light snow, Snowfall and Blizzard; rain runs from Drizzle to Thunderstorm.</li><li>Set <span class="ui">Amount</span>, <span class="ui">Direction</span> and <span class="ui">Speed</span>. <span class="ui">Settled</span> is how much snow, ash or sand lies on the ground. For rain, set <span class="ui">Puddles</span>.</li><li>Under <span class="ui">Where</span> choose the whole map or only where you paint.</li><li>Click <span class="ui">Apply</span>.</li></ol>
+<p>Open the window again to change the weather you have.</p>
+</div>
+<figure><img class="zoom" src="img/win-weather.jpg" alt="The Weather window set to Snowfall"></figure>
+</div>
+<div class="gallery">
+  <figure><img class="zoom" loading="lazy" src="img/weather-rain.jpg" alt="Rain"><figcaption><b>Rain</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-snow.jpg" alt="Snow"><figcaption><b>Snow</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-ash.jpg" alt="Ash"><figcaption><b>Ash</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-embers.jpg" alt="Embers"><figcaption><b>Embers</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-leaves.jpg" alt="Leaves and petals"><figcaption><b>Leaves and petals</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-sand.jpg" alt="Sand and dust storm"><figcaption><b>Sand and dust storm</b></figcaption></figure>
+  <figure><img class="zoom" loading="lazy" src="img/weather-motes.jpg" alt="Dust motes and spores"><figcaption><b>Dust motes and spores</b></figcaption></figure>
+</div>
+<p>The rest is in the weather layer's Properties:</p>
+<ul>
+<li><span class="ui">What falls</span> changes the kind and keeps the area you painted.</li>
+<li><span class="ui">Sway</span> and <span class="ui">Eddies</span> make it wander, <span class="ui">Close to the eye</span> adds big blurred flakes in front, and two colours mix through it.</li>
+<li><span class="ui">Own light</span> makes it glow by itself. <span class="ui">Lit by lamps</span> is how much a torch lights what falls past it.</li>
+<li><span class="ui">Paint where it falls</span> keeps it to part of the map: left-drag adds, right-drag clears.</li>
+<li><span class="ui">Save look...</span> keeps your own.</li>
+</ul>
+<p>Rooms stay clear. Everything holds still in exported pictures, and lightning flashes in the editor only. Rain layers on your old maps look as they did.</p>
+<div class="callout tip"><b>Try it</b><p>Make a second scene called <span class="path">Ashfall</span> and add <span class="ui">Volcanic ash fall</span> there only. The village was fine this morning. One click, and the mountain has woken up.</p></div><h2 id="fog">Fog</h2>
 <p>Fog, smoke, magic mist and poison gas that flow round walls and rocks and pool in hollows.</p>
 <figure class="shot"><img src="img/spec-fog.jpg" alt="Fog rolling in from the west edge and pouring from an emitter"></figure>
 <p><b>Where:</b> <span class="ui">Tools &gt; Specialized &gt; Fog</span></p>

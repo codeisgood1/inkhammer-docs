@@ -63,6 +63,23 @@
   <li>Glowing art (lanterns, crystals, runes) can glow and cast real light of its own colour; see the object's Properties.</li>
 </ul>
 
+<h3 id="light-height">How high does its light sit? <span class="since soon">New in the next update</span></h3>
+<div class="side-by-side">
+<div>
+<p>A light's height decides how long its shadows are. An object that gives light now tells you where that light really sits, in amber, under <span class="ui">Lamp</span> or <span class="ui">Glow</span> in Properties.</p>
+<ul>
+  <li>With <span class="ui">Make lamp</span>, change the object's <span class="ui">Height</span> or <span class="ui">Lift</span> to move the light.</li>
+  <li>A glow that casts light follows the art's height in the library. <span class="ui">Height</span> and <span class="ui">Lift</span> do not move it, so for a hanging lantern use <span class="ui">Make lamp</span>.</li>
+  <li>Under a roof a light stays 1 ft below it, and the note says so.</li>
+</ul>
+</div>
+<figure><img class="zoom" src="img/panel-lamp.jpg" alt="The Lamp section in Properties with the note about the light's height"></figure>
+</div>
+<div class="callout tip"><b>Try it</b><p>Give a signpost <span class="ui">Make lamp</span> and read the note. Raise <span class="ui">Lift</span> by 6 ft and watch the shadows round it shorten.</p></div>
+
+<h3 id="many-lamps">Maps with many lamps <span class="since soon">New in the next update</span></h3>
+<p>On maps with about 40 lamps or more, some used to lose their shadows and shine through walls. At normal <span class="ui">Render quality</span> every lamp keeps them now. A busy night map can look darker where light was coming through a wall: add a lamp there if you miss it.</p>
+
 <h2 id="light-3d">3D lighting</h2>
 <p>Lamps and the sun are lit and shadowed by a hidden 3D copy of the map: walls are solid with real door and window holes, props stand at their real height and lift, cliffs and terrain have their real slopes. Shadows soften as they widen, buildings with roofs only let the sun in through their doors and windows, and exports carry the same look.</p>
 <ul>
@@ -118,7 +135,7 @@
   <li><b>Pick the cover.</b> <span class="ui">Lights &gt; Props in the scene &gt; Cover</span>: Snow, Frost, Dust, Wet or Moss. <span class="ui">Cover amount</span> is its strength.</li>
   <li><b>Give it a place.</b> <span class="ui">Properties &gt; Environment &gt; Effects</span> on a layer or a layer folder sets how much it gets (a slider). A folder passes it to everything inside: ground paint, paths, cliffs, props and folders within it, until a layer sets its own.</li>
   <li><b>Buildings:</b> <span class="ui">Build &gt; Floor effects</span>. Left unset, rooms open to the sky get full cover and roofed rooms none, which is right for most maps.</li>
-  <li><b>One prop or line:</b> its own <span class="ui">Effects</span> slider in Properties, for a barrel under the eaves (0) or a ruined wall half buried in snow. Paths, wall-set lines, lines of assets and cliffs have it too; bridge lines do not.</li>
+  <li><b>One prop or line:</b> its own <span class="ui">Effects</span> slider in Properties, for a barrel under the eaves (0) or a ruined wall half buried in snow. Paths, walls, lines of assets and cliffs have it too; bridge lines do not. A building's walls have <span class="ui">Wall effects</span> in the Build tool. Effects on <a href="walls.html#wall-effects">walls</a> come with the next update.</li>
 </ol>
 <p>Snow drifts against walls and props, sits on cliff lips and ledges and on the top faces of props. Moss climbs cliff faces from the foot. Trodden paths look right at about half strength.</p>
 

@@ -38,14 +38,14 @@
   <div class="side-by-side">
     <div>
       <p>Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind.</p>
-      <ol><li>Click a layer button under <span class="ui">Add a paint layer</span>: ground, water, void, mist, roof or rain.</li><li>Pick a texture from the pictures.</li><li>Left-drag to paint, right-drag to rub out. <kbd>[</kbd> and <kbd>]</kbd> change the brush size.</li><li><span class="ui">Fill all</span> covers the map in one go; <span class="ui">Clear all</span> empties the layer.</li></ol>
+      <ol><li>Click a layer button under <span class="ui">Add a paint layer</span>: ground, water, void, mist, roof or weather (rain up to 0.9.26).</li><li>Pick a texture from the pictures.</li><li>Left-drag to paint, right-drag to rub out. <kbd>[</kbd> and <kbd>]</kbd> change the brush size.</li><li><span class="ui">Fill all</span> covers the map in one go; <span class="ui">Clear all</span> empties the layer.</li></ol>
       <ul>
         <li>Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first).</li>
         <li><kbd>Ctrl</kbd>+drag on the map changes the brush size and softness.</li>
         <li>Hold <kbd>Shift</kbd> while painting for a straight line: it runs along whichever way the stroke first moves. Let go of <kbd>Shift</kbd> to paint freely again.</li>
         <li>Shape modes paint rectangles or click-the-corners shapes, handy for water and roofs.</li>
         <li>Each ground layer has its own look: turn, scale, tint, brightness, contrast.</li>
-        <li>The row of buttons at the top of the panel adds a new paint layer at any time: ground, water, void, mist, roof or rain. The kind you are painting now is lit up.</li>
+        <li>The row of buttons at the top of the panel adds a new paint layer at any time: ground, water, void, mist, roof or weather. The kind you are painting now is lit up.</li>
       </ul>
     </div>
     <figure><img class="zoom" src="img/panel-paint.jpg" alt="Paint tool panel"></figure>
@@ -248,7 +248,7 @@
         <li>A wall can be 0 ft tall (Properties &gt; Height): a textured line on the map. It casts no shadow, lets light through and is left out of VTT walls.</li>
         <li>Walls edit like Pen lines: points, widths, curves.</li>
         <li>Doors and windows snap to a wall, cut their own opening and slide along it. Open, close, flip, lock or make them one-way.</li>
-        <li>Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement).</li>
+        <li>Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement). The next update adds <a href="walls.html#see-over">walls players can see over</a>.</li>
         <li><span class="ui">Walls view</span> (top bar) shows what a virtual tabletop will get.</li>
       </ul>
     </div>
@@ -292,7 +292,7 @@
 </div>
 
 <h2 id="specialized-tools">Specialized tools</h2>
-<p>Caves, fire, rain, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in <span class="ui">Tools &gt; Specialized</span>. Each has a picture, steps and an example on its own page: <a href="specialized.html">Specialized tools</a>.</p>
+<p>Caves, fire, weather, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in <span class="ui">Tools &gt; Specialized</span>. Each has a picture, steps and an example on its own page: <a href="specialized.html">Specialized tools</a>.</p>
 <p>For importing art, slicing sheets and making prefabs, see <a href="assets.html">Your art library</a>.</p>
 </main>
 <script src="assets/shots.js"></script>

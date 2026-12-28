@@ -184,7 +184,13 @@ window.INK_SEARCH = [
 "p": "Cliffs, dunes and hills",
 "h": "Drawing a cliff",
 "u": "cliffs.html#draw",
-"t": "Draw a line with the Pen (P), then tick Cliff in Properties, or pick Pen > Cliff before you draw. The line is the top edge. Face depth is how far the side reaches down from it. Close the shape for a plateau. With Inside is: Low ground a closed shape is a pit instead. The sun lights a cliff by its real shape: the sunny side is bright, ledges catch the light and a shadow falls where the rock meets the ground. Edit the line like any Pen line: drag points, pull curves, change the width of each point. In line edit the orange foot points set where the face meets the ground."
+"t": "Draw a line with the Pen (P), then tick Cliff in Properties, or pick Pen > Cliff before you draw. The line is the top edge, unless you say otherwise. Face depth is how far the side reaches down from it. Close the shape for a plateau. With Inside is: Low ground a closed shape is a pit instead. The sun lights a cliff by its real shape: the sunny side is bright, ledges catch the light and a shadow falls where the rock meets the ground. Edit the line like any Pen line: drag points, pull curves, change the width of each point. In line edit the orange foot points set where the face meets the ground."
+},
+{
+"p": "Cliffs, dunes and hills",
+"h": "Top edge or bottom edge New in the next update",
+"u": "cliffs.html#line-edge",
+"t": "Line is says which edge of the rock you are drawing. It is in the Pen's options for a new cliff and in Properties for one you have. The same line twice, in red. Left: Top edge, the rock hangs down from it. Right: Bottom edge, the rock stands on it and builds back. Use Top edge when the high ground matters: the rim of a plateau, a ledge people stand on. Use Bottom edge when something runs along the foot: a road, a river, a building. The rock never covers what you drew it beside. On a closed shape the choice also says whether the rock builds inward or outward. A foot line you dragged by hand is "
 },
 {
 "p": "Cliffs, dunes and hills",
@@ -257,6 +263,12 @@ window.INK_SEARCH = [
 "h": "Into a virtual tabletop",
 "u": "export.html#into-a-virtual-tabletop",
 "t": "The .dd2vtt file is the Universal VTT format. It loads in: Foundry VTT with the Universal Battlemap Importer module. Owlbear Rodeo, Arkenforge, Fantasy Grounds and most tools that take Dungeondraft exports. Before exporting, turn on Walls view (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall). Windows in the VTT file: as closed doors (block sight until opened) or as gaps. Image inside the VTT file: PNG works everywhere; WebP is much smaller if your tabletop ta"
+},
+{
+"p": "Exporting for play",
+"h": "Fences in a virtual tabletop New in the next update",
+"u": "export.html#fences",
+"t": "The Universal VTT format has no wall that blocks movement but not sight. So when a map has walls players can see over, the export writes a small Foundry macro beside the .dd2vtt, ending in _foundry_fences.js. Import the .dd2vtt in Foundry and open that scene. Make a new macro and set its type to Script. Open the .js file in Notepad, copy all of it into the macro and run it once. Gates come in as doors. Running it again replaces the walls it added, so it is safe to repeat after a new export. In other tabletops these walls are left out: draw them there by hand."
 },
 {
 "p": "Exporting for play",
@@ -382,7 +394,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Ink Hammer user guide",
 "u": "index.html",
-"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or any virtual tabletop. This guide is for 0.9.26Have an older version? Things it does not have yet are marked New in 0.9.26. Your version is in Help > About Ink Hammer."
+"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or any virtual tabletop. This guide covers 0.9.26 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.26. Your version is in Help > About Ink Hammer."
 },
 {
 "p": "Welcome",
@@ -394,7 +406,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Look things up",
 "u": "index.html#look-things-up",
-"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. Specialized toolsCaves, fire, rain, fog, the sea, rocks, scatter brush, trees and builders. The menusEvery menu and window, with a picture and what it is for. Your art libraryFind art, import your own, slice sheets, make prefabs. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery wa"
+"t": "The toolsPaint, Pen, Height, Place, Build, Roofs, Lights, Walls, Labels and Grid. Specialized toolsCaves, fire, weather, fog, the sea, rocks, scatter brush, trees and builders. The menusEvery menu and window, with a picture and what it is for. Your art libraryFind art, import your own, slice sheets, make prefabs. LayersLayer kinds, order, and why order decides what a lamp lights. Cliffs, dunes and hillsEvery cliff look, breakup on the ledges, rolling dunes, sinking props into the ground. Walls and buildingsEvery wall style, walls off the ground, flipping, roof blends. Water and waterfallsEvery"
 },
 {
 "p": "Welcome",
@@ -551,6 +563,18 @@ window.INK_SEARCH = [
 "h": "Lamps",
 "u": "lighting.html#lamps",
 "t": "Pick a preset under New light (torch, candle, campfire, brazier, magic, spotlight, floodlight, window, fireplace, moonlight) and click the map. Each preset has a sensible height: a candle 3 ft, a torch 7 ft. Drag a lamp to move it; drag its handles for reach, falloff, aim and width. Lamps cast shadows from walls and from every prop's outline. A lamp above a crate is not blocked by it. A lamp with Shadows off is a clean area light: only walls and buildings stop it. Tick Through walls as well and nothing stops it, for an overall fill light. Stays on its level: the light reaches only the ground i"
+},
+{
+"p": "Light and shadow",
+"h": "How high does its light sit? New in the next update",
+"u": "lighting.html#light-height",
+"t": "A light's height decides how long its shadows are. An object that gives light now tells you where that light really sits, in amber, under Lamp or Glow in Properties. With Make lamp, change the object's Height or Lift to move the light. A glow that casts light follows the art's height in the library. Height and Lift do not move it, so for a hanging lantern use Make lamp. Under a roof a light stays 1 ft below it, and the note says so. Try itGive a signpost Make lamp and read the note. Raise Lift by 6 ft and watch the shadows round it shorten."
+},
+{
+"p": "Light and shadow",
+"h": "Maps with many lamps New in the next update",
+"u": "lighting.html#many-lamps",
+"t": "On maps with about 40 lamps or more, some used to lose their shadows and shine through walls. At normal Render quality every lamp keeps them now. A busy night map can look darker where light was coming through a wall: add a lamp there if you miss it."
 },
 {
 "p": "Light and shadow",
@@ -730,7 +754,7 @@ window.INK_SEARCH = [
 "p": "Specialized tools",
 "h": "Specialized tools",
 "u": "specialized.html",
-"t": "Caves, fire, weather, the sea, rocks and builders. What each one is for, how to use it, and something to try. These live in Tools > Specialized so they do not crowd the tool rail. Most are built-in plugins: File > Modules... switches each one off or on. Switching one off only hides the tool. Maps that use it still look the same. I want...Use A cave or mineCave system Something burningFire, Fire builder Bad weatherRain, Fog SunbeamsLight rays A beach or the open seaOcean & coast, Wave direction A waterfallWaterfall Rocky groundRocks & outcrops Lots of small things, quicklyScatter brush A tree n"
+"t": "Caves, fire, weather, the sea, rocks and builders. What each one is for, how to use it, and something to try. These live in Tools > Specialized so they do not crowd the tool rail. Most are built-in plugins: File > Modules... switches each one off or on. Switching one off only hides the tool. Maps that use it still look the same. I want...Use A cave or mineCave system Something burningFire, Fire builder Bad weatherWeather, Fog SunbeamsLight rays A beach or the open seaOcean & coast, Wave direction A waterfallWaterfall Rocky groundRocks & outcrops Lots of small things, quicklyScatter brush A tre"
 },
 {
 "p": "Specialized tools",
@@ -752,9 +776,9 @@ window.INK_SEARCH = [
 },
 {
 "p": "Specialized tools",
-"h": "Rain",
-"u": "specialized.html#rain",
-"t": "Falling rain, wet ground and puddles over the whole map or part of it. Where: Tools > Specialized > Rain... Click a preset, from Drizzle to Thunderstorm. The picture beside it shows the look.Set Heaviness, Puddles and Wind.Under Where choose the whole map or only where you paint.Click Apply. Everything else is in the rain layer's Properties. Rooms stay dry. Lightning flashes in the editor only; exported pictures are still. Open the window again to change the rain you have. Try itMake a second scene called Storm and add rain there only. One click takes the players from a calm evening to a downp"
+"h": "Weather New in the next update",
+"u": "specialized.html#weather",
+"t": "Rain, snow, ash, embers, leaves, blowing sand or drifting dust, over the whole map or part of it. Up to 0.9.26 this tool is called Rain... and makes rain only. Where: Tools > Specialized > Weather... Choose what falls from the list at the top left.Click a look. Snow has Light snow, Snowfall and Blizzard; rain runs from Drizzle to Thunderstorm.Set Amount, Direction and Speed. Settled is how much snow, ash or sand lies on the ground. For rain, set Puddles.Under Where choose the whole map or only where you paint.Click Apply. Open the window again to change the weather you have. Rain Snow Ash Embe"
 },
 {
 "p": "Specialized tools",
@@ -838,7 +862,7 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Paint",
 "u": "tools.html#paint",
-"t": "Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind. Click a layer button under Add a paint layer: ground, water, void, mist, roof or rain.Pick a texture from the pictures.Left-drag to paint, right-drag to rub out. [ and ] change the brush size.Fill all covers the map in one go; Clear all empties the layer. Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first). Ctrl+drag on the map changes the brush size an"
+"t": "Paints ground textures, water, roofs and the void (the darkness around a cave) onto the current layer. Pick a ground, water or void layer in Layers first; the panel changes with the layer kind. Click a layer button under Add a paint layer: ground, water, void, mist, roof or weather (rain up to 0.9.26).Pick a texture from the pictures.Left-drag to paint, right-drag to rub out. [ and ] change the brush size.Fill all covers the map in one go; Clear all empties the layer. Brush size, strength, softness and a rough edge that follows the texture (stones and tufts show first). Ctrl+drag on the map ch"
 },
 {
 "p": "The tools",
@@ -964,7 +988,7 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Specialized tools",
 "u": "tools.html#specialized-tools",
-"t": "Caves, fire, rain, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in Tools > Specialized. Each has a picture, steps and an example on its own page: Specialized tools. For importing art, slicing sheets and making prefabs, see Your art library."
+"t": "Caves, fire, weather, fog, light rays, the sea, waterfalls, rocks, the Scatter brush, the Tree Composer and the builders live in Tools > Specialized. Each has a picture, steps and an example on its own page: Specialized tools. For importing art, slicing sheets and making prefabs, see Your art library."
 },
 {
 "p": "Troubleshooting",
@@ -1013,6 +1037,18 @@ window.INK_SEARCH = [
 "h": "Drawing walls",
 "u": "walls.html#walls",
 "t": "Walls tool (W): click to add points, double-click or Enter to finish. Walls edit like Pen lines: points, widths, curves. Pick a style in the tool panel or in Properties. Height (ft) sets how tall it is for shadows and lighting; a 0 ft wall is a textured line that casts no shadow. Doors and windows snap to a wall, cut their own opening and slide along it. Wall kinds: normal, invisible (for the virtual tabletop only) and terrain (blocks sight, not movement). Walls view in the top bar shows what a virtual tabletop gets."
+},
+{
+"p": "Walls and buildings",
+"h": "Walls players can see over New in the next update",
+"u": "walls.html#see-over",
+"t": "A fence, a railing or a low wall stops people walking through, but not looking across. A wall you can see: click it, and in Properties set In a VTT to Blocks movement only (fence, railing). A line that is not in the picture, such as the edge of a balcony in your art: use Pen > VTT walls and tick Players can see over it. These walls need one extra step in Foundry, and other tabletops leave them out: see Fences in a virtual tabletop. Try itPut a fieldstone wall round the inn's yard and set it to block movement only. The players see the bandits coming, and still have to use the gate."
+},
+{
+"p": "Walls and buildings",
+"h": "Snow, frost and moss on walls New in the next update",
+"u": "walls.html#wall-effects",
+"t": "Walls now take the scene's environment effects, like the ground and the props do. A wall has its own Effects slider in Properties, and a building has Wall effects in the Build tool. Until you set one, the wall follows its layer. Effects 0 The wall stays bare. Effects 1 Snow lies on it."
 },
 {
 "p": "Walls and buildings",
@@ -1181,6 +1217,12 @@ window.INK_SEARCH = [
 "h": "What's new",
 "u": "whats-new.html",
 "t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.26 tag marks what a version added."
+},
+{
+"p": "What's new",
+"h": "The next update Not out yet",
+"u": "whats-new.html#next",
+"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Cliffs from the bottom: draw the foot of a cliff instead of its rim. Top edge or bottom edge Snow, frost and moss on walls. Effects on walls Lights: objects that give light say how high it sits, and every lamp keeps its shadows on maps with many lamps. Light height Fixed: a crash when placing art from a pack with badly written tags; props and lamps over a raised bridge l"
 },
 {
 "p": "What's new",
