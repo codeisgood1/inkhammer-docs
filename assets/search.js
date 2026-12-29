@@ -358,7 +358,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Where your files are saved",
 "u": "getting-started.html#save-folder",
-"t": "Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds Maps, Exports and Anvil Pack (art you import, and prefabs and path sets you make). Normally that is Documents\\Ink Hammer, or Documents\\Ink Hammer Files when you unzipped the program itself into Documents. New in 0.9.26 To use another folder, such as one on a backup drive, open Settings > Files > Choose folder..., or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and still open."
+"t": "Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds Maps, Exports and Anvil Pack (art you import, and prefabs and path sets you make). Normally that is Documents\\Ink Hammer, or Documents\\Ink Hammer Files when you unzipped the program itself into Documents. New in the next update To use another folder, such as one on a backup drive, open Settings > Files > Choose folder..., or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and st"
 },
 {
 "p": "Install and first launch",
@@ -382,7 +382,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Make a new map",
 "u": "getting-started.html#make-a-new-map",
-"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Save in starts in Documents\\Ink Hammer\\Maps, then in the last folder you made a map in. Exports go to Documents\\Ink Hammer\\Exports unless you pick another folder. Both stay put when you update. New in 0.9.26 Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can change all o"
+"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Save in starts in Documents\\Ink Hammer\\Maps, then in the last folder you made a map in. Exports go to Documents\\Ink Hammer\\Exports unless you pick another folder. Both stay put when you update. New in the next update Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can cha"
 },
 {
 "p": "Install and first launch",
@@ -394,7 +394,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Ink Hammer user guide",
 "u": "index.html",
-"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or for play on a screen. This guide covers 0.9.26 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.26. Your version is in Help > About Ink Hammer."
+"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or for play on a screen. This guide covers 0.9.25 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.25. Your version is in Help > About Ink Hammer."
 },
 {
 "p": "Welcome",
@@ -602,13 +602,13 @@ window.INK_SEARCH = [
 },
 {
 "p": "Light and shadow",
-"h": "Props in the scene New in 0.9.26",
+"h": "Props in the scene New in the next update",
 "u": "lighting.html#props-in-scene",
 "t": "Lights > Props in the scene settles props into the ground so they stop looking pasted on. Each has its own slider; 0 turns it off. Ground colour: props take on a little of the ground colour round them. Edge wrap: the colour behind a prop bleeds over its outline. Ground at the foot: the ground at a prop's foot is disturbed (or drifted, with a cover). Soften props: props are softened to the ground's sharpness. Grain: a fine grain over the whole map."
 },
 {
 "p": "Light and shadow",
-"h": "Environment effects: snow, frost, dust, wet, moss New in 0.9.26",
+"h": "Environment effects: snow, frost, dust, wet, moss New in the next update",
 "u": "lighting.html#environment-effects",
 "t": "Pick the scene's weather once, then say where it lands. With nothing set, the map stays clean. Pick the cover. Lights > Props in the scene > Cover: Snow, Frost, Dust, Wet or Moss. Cover amount is its strength. Give it a place. Properties > Environment > Effects on a layer or a layer folder sets how much it gets (a slider). A folder passes it to everything inside: ground paint, paths, cliffs, props and folders within it, until a layer sets its own. Buildings: Build > Floor effects. Left unset, rooms open to the sky get full cover and roofed rooms none, which is right for most maps. One prop or "
 },
@@ -724,7 +724,7 @@ window.INK_SEARCH = [
 "p": "The menus",
 "h": "Files",
 "u": "menus.html#settings-files",
-"t": "Where your maps, exports and imported art are kept. Choose folder... moves it, for example to a drive that is backed up. New in 0.9.26"
+"t": "Where your maps, exports and imported art are kept. Choose folder... moves it, for example to a drive that is backed up. New in the next update"
 },
 {
 "p": "The menus",
@@ -1078,7 +1078,7 @@ window.INK_SEARCH = [
 "p": "Walls and buildings",
 "h": "Flip New in 0.9.25",
 "u": "walls.html#flip",
-"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Flip side New in 0.9.26: Properties > Line > Art side puts the art of a wall or line on its other side and leaves its shape where it is. Use it when a battlement's parapet is on the inside and should face out. Doors keep thei"
+"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Flip side New in the next update: Properties > Line > Art side puts the art of a wall or line on its other side and leaves its shape where it is. Use it when a battlement's parapet is on the inside and should face out. Doors "
 },
 {
 "p": "Walls and buildings",
@@ -1225,99 +1225,111 @@ window.INK_SEARCH = [
 "t": "Rough first, pretty later. Lay out the whole map before finishing one corner of it. It is quicker to move an empty room than a furnished one. Think about play. Leave tokens room to move: two squares wide for a corridor people fight in, one clear square around a table. Undo is your friend. Ctrl+Z goes back a long way. Try the thing. Pick the layer, then place. New props go on the layer you have picked. If something lands under a rug, check which layer was picked. Stop at good enough. Your players will look at it for one evening, and mostly at their own tokens. Press Esc when lost. It backs out "
 },
 {
-"p": "What's new",
-"h": "What's new",
+"p": "Release notes",
+"h": "Release notes",
 "u": "whats-new.html",
-"t": "What changed in each version. Your version is in Help > About Ink Hammer; Help > Check for updates says whether a newer one is out. Through the guide, a New in 0.9.26 tag marks what a version added."
+"t": "Every version of Ink Hammer that has been put out, newest first, and what each one added. Your version is in Help > About Ink Hammer. The next update is being finishedIts notes go up here when it is out. Through the guide, New in the next update marks what it adds."
 },
 {
-"p": "What's new",
-"h": "The next update Not out yet",
-"u": "whats-new.html#next",
-"t": "Weather: the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. Weather Walls players can see over: fences and railings that block movement, not sight. How to use them Foundry setup macro: real windows, open, locked and secret doors, see-through gates and lights that only show where players can see. An extra, not an officially supported feature. Finish the map in Foundry Lights in the VTT file: vision only or none, so a tabletop doesn't light the painted map twice. Lamps made from props go out too. Into a virtual tabletop See it, not p"
-},
-{
-"p": "What's new",
-"h": "0.9.26 New in 0.9.26",
-"u": "whats-new.html#v0-9-26",
-"t": "Everything since 0.9.25. Your own save folder. Maps, exports and imported art are saved outside the program folder, and Settings > Files lets you choose where. Ink Hammer warns you before an update if files of yours are still in the program folder, and copies them out for you. Where your files are saved Scenes: tabs that don't fit the top bar get their own row, and a list button shows every scene and every connected map. The top bar Environment effects: snow, frost, dust, wet or moss on the layers, buildings, lines and props you choose. Lighting Props in the scene: props pick up the ground's c"
-},
-{
-"p": "What's new",
-"h": "0.9.25 New in 0.9.25",
+"p": "Release notes",
+"h": "0.9.25: buildings, living water and caves",
 "u": "whats-new.html#v0-9-25",
-"t": "Everything since 0.9.23. It also holds all of the 0.9.24 test build, which was not released on its own."
+"t": "December 1, 2026. Everything since 0.9.23. Whole buildings, furnished, in one click. Building templates: a Cottage, Inn, Tower, Barn, Longhouse or Chapel with real rooms, doors and stairs. Furnish a room in one click. Water: rivers carry their foam down the current, lamps glint on the water, and the sea has a painted look. Cave system and Light rays: paint the passages, press Generate, and let shafts of sunlight fall in. Fire and fog: fires are drawn live and lean with the breeze. Fog breaks into wisps and spills out of doors. Path builder: design your own paths from boards, bricks and cobbles"
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Caves and light rays",
 "u": "whats-new.html#caves-and-light-rays",
 "t": "Cave systems: paint a cave's floor, pick a wall style (Rough cave, Worked stone, Earth wall), depth and height, and Generate. The walls stand on the painted edge and climb into the rock, which fades into darkness. Rock left in a chamber becomes a pillar. Cave systems Move the wall points and, while the cave is linked, the floor and the darkness follow. Picking the Cave walls layer gives one set of controls for all its walls. Repaint the floor and Regenerate walls add tunnels and rooms later; Unlink makes walls, floor and rock separate pieces. Reshape the walls The sun and daylight no longer li"
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Lighting",
 "u": "whats-new.html#lighting",
 "t": "Evenly lit (Lights panel, above Overall brightness): blends the whole map toward one flat, even light to see its layout while you build. It is saved with the map and exports that way. Evenly lit Overall brightness above 100% works like a room light switched on: more even light over the whole map, caves included. It no longer turns dark walls into blocky pixels. Flat and spot lamps keep their shape in 3D lighting: width, cone and the soft fade work again. Overall contrast, Overall saturation and Colour tone grade the whole map. 3D roofs: every roof shape casts sun shadows and takes them, props "
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Top bar and placing props",
 "u": "whats-new.html#top-bar-and-placing-props",
 "t": "The map's name sits over the < 3 / 6 > map arrows, so both stay in view. Maps in the same folder form a set: step through them with the arrows or Ctrl+Page Down / Page Up. The top bar Grid, Snap and Wall snap are small chips that light up when on. Wall snap: props placed or dragged near a wall inside a building turn their back to the wall and sit flush. Hold Alt to place freely. Snap to walls New props start tinted cecece, a little darker than the art, so they sit in the scene. Place options > New props tint changes it; white is the art as painted. Props already on your maps keep their tint. N"
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Buildings",
 "u": "whats-new.html#buildings",
 "t": "Templates (Build tool): a Cottage, Inn, Tower, Barn, Longhouse or Chapel made of real rooms, doors, windows, floors and stairs, ready to change. Upper floor makes the level above with the same outline. Roof just the selected rooms, and pick a roof shape (hip, gable, shed, flat). Join two buildings into one: outer walls side by side become one shared wall. One Ctrl+Z splits them again. Faster room editing: Split, Bay / alcove, pick several rooms and drag, turn, mirror or flip them, and copy, cut and paste rooms between buildings. Room kits: pick a room, choose Bedroom, Kitchen, Tavern hall, Sto"
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Paths",
 "u": "whats-new.html#paths",
 "t": "New Path builder (Tools > Specialized, or the button under Paint > Path): lay out a path from pieces (boards, bricks, cobbles, posts, rope), see it repeat, and save it as a path style that bends and rounds corners. Right-click a path > Edit path design opens it again. New build parts in the library: boards, nails, brackets, rope lashings, bricks, cobbles and flagstones."
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Cliffs, dunes and hills",
 "u": "whats-new.html#cliffs-dunes-and-hills",
 "t": "Cliffs are lit by their real shape: ledges catch the light, risers turn with the sun (also by lamplight), and a shadow lies where the rock meets the ground on the shaded side. Sandstone strata and Earth bank light layer by layer. Cliffs, dunes and hills New Breakup: the ground on top breaks onto the first ledges in patches, and the ground at the foot can creep up the lowest ones. Breakup New Round top for dunes and banks: the side rolls over from the top like a dome. Round top Cliff looks retuned: Earth slope is brown earth, Grassy hill is a low hill, the rock looks have breakup on, and a new "
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Props",
 "u": "whats-new.html#props",
 "t": "New Submerge: sink a prop into the ground from any side, with a ragged soft edge and a touch of dirt. Submerge A prop lying across the foot of a cliff no longer has a dark band cut across it. New Under water: show a prop through the water as if it sat that deep, like a wreck under the sea. Things under the water Props across the library share one size standard. Older maps keep the look they had. Check map warns when a prop is far bigger or smaller than things of its kind."
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Water",
 "u": "whats-new.html#water",
 "t": "The sea: waves keep their direction past ships and rocks, crests and troughs show in a still, a ship's wake fades into dashes. The sea looks are retuned to one painted style. Rivers show which way they flow. Clear stream, Lake, Murky river and Swamp have the painted look; banks have light shallows and brush-stroke ripples. Waterfalls break into falling strands, show a bright roll over the lip and take the colour of the water they pour into. Spills over cliffs land in smooth broken white water, and rocks show through the water running over them. The painted sea: Foam lace, Foam at rocks, Depth "
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Fire and fog",
 "u": "whats-new.html#fire-and-fog",
 "t": "New fires are drawn live: a hot core, licking flames, sparks and embers flying downwind. Breeze lays the fire over sideways. Fires already on your maps keep the painted flames; Properties > Shape and motion > Flames switches between Drawn and Painted. Fog looks like real fog: wisps with ragged edges, lighter tops and darker folds, and a slow drift while Animation is on. Fog from an emitter fills its room and spills out of open doors. A lamp in fog gives a soft halo."
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Selecting and Properties",
 "u": "whats-new.html#selecting-and-properties",
 "t": "A box drag picks everything it touches by its real shape. With different kinds of things selected, Properties shows only the settings they all have. Every kind of thing shows its settings in the same order, and settings that do nothing for it are hidden. A turned building's selection box turns with it. R and [ ] turn and scale a building like the mouse does. Waterfalls, fire and cliffs are clicked near their centre line, so small falls stay easy to pick. Properties gets most of the right column; the 3D view starts folded."
 },
 {
-"p": "What's new",
+"p": "Release notes",
 "h": "Speed and fixes",
 "u": "whats-new.html#speed-and-fixes",
-"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z. Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks. The Claude connector knows caves, light rays, the new building tools and drawn fire."
+"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z. Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks. The Claude connector knows caves, light rays, the new building tools and drawn fire. Full notes on itch.io"
 },
 {
-"p": "What's new",
-"h": "0.9.23 (Beta 2)",
+"p": "Release notes",
+"h": "0.9.23: brighter maps and new art",
 "u": "whats-new.html#v0-9-23",
-"t": "Released November 16, 2026. Earlier versions are listed on the store pages."
+"t": "November 16, 2026. Walls and props take the light the way the floor does. Overall brightness lifts a dark map in one move. Lamp exposure turns every lamp up or down together. Lighting: walls take the same light as the floor beside them, lamp light stops at walls, and every table and chair casts a solid shadow. Art: 451 props redrawn and 64 new ones, 32 new or replaced textures, new wall sets and paths. Design 3D shape: rotate a shape, and move several parts at once. Smaller downloads: the art moved out of the app into two packs. Placing and deleting things is about three times quicker on busy "
+},
+{
+"p": "Release notes",
+"h": "0.9.22: fog and your own trees",
+"u": "whats-new.html#v0-9-22",
+"t": "November 2026. Trees made with the Tree Composer. Fog: fog, smoke, magic mist and poison gas that flow round buildings and stones and pool in hollows. Tree Composer: make your own oaks, willows, dead trees, bushes, logs and glowing fantasy trees. Lights: lamps that stay on their own level, fill lights that pass through walls, and Daylight down to 0%. Building: floors without walls for docks and decks, buildings lifted over water, and roofs on or off for each room. Fixed: sand rings round boats and rocks in the sea, floors that jumped when a building was turned, and deleted wall pieces that cam"
+},
+{
+"p": "Release notes",
+"h": "0.9.21: 3D lighting",
+"u": "whats-new.html#v0-9-21",
+"t": "October 31, 2026. Left: what the light sees. Right: what you get. 3D lighting: light comes from a hidden 3D copy of the map, so everything casts shadows from its real height. Any object can be a lamp: a fire in a hearth, a lantern on a post. Cliffs, waterfalls and bridges reworked: cliffs with a foot you can shape, waterfalls you bend by hand, rocks that sit in the water, bridges that ramp. Soft slopes for hills and hollows. Design 3D shape: change the shadow shape of any asset. Stacked levels line up and stay sharp, with floor holes for hatches and stairwells. Panels dock to the sides of the "
+},
+{
+"p": "Release notes",
+"h": "0.9.19: masks, ships and faster maps",
+"u": "whats-new.html#v0-9-19",
+"t": "October 25, 2026. This entry covers everything made since 0.9.10, including the small test builds in between. Round rooms, on a beach fort. Masks: hide part of a layer, a group or a single object by painting, without deleting anything. Round rooms, curved walls, raised floors and a wall height for each room. Ships under way: a bow wave, foam along the hull and a wake behind. Scatter brush: paint rubble, grass and reeds in one stroke. Check map finds mistakes that are easy to miss. Book view shows how a map prints in grayscale. Layers: pick, move and group several at once. Right-click a buildin"
+},
+{
+"p": "Release notes",
+"h": "0.9.10: the first public version",
+"u": "whats-new.html#v0-9-10",
+"t": "October 2026. Water, waterfalls and cliffs, from the first version. Painted ground, hills, cliffs, rivers, seas and waterfalls. Buildings with walls, roofs and stairs, and lamps, sun and shadows. About 1,600 pieces of art, and prefabs. Scenes for day and night, side maps, and floors above and below. Export to pictures, with a Universal VTT file as an extra. Build and edit maps by talking to Claude."
 }
 ];

@@ -29,12 +29,12 @@
       ["claude.html", "Connect Claude"]
     ]],
     ["Help", [
-      ["whats-new.html", "What's new"],
+      ["whats-new.html", "Release notes"],
       ["shortcuts.html", "Keyboard shortcuts"],
       ["troubleshooting.html", "Troubleshooting"]
     ]]
   ];
-  var VERSION = "0.9.26";
+  var VERSION = "0.9.25";
 
   document.documentElement.classList.remove("no-js");
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();

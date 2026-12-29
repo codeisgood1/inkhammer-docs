@@ -3,46 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What's new | Ink Hammer guide</title>
+<title>Release notes | Ink Hammer guide</title>
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="assets/docs.css">
 </head>
 <body>
 <main class="doc">
 <div class="crumb">Help</div>
-<h1>What's new</h1>
-<p class="lede">What changed in each version. Your version is in <span class="ui">Help &gt; About Ink Hammer</span>; <span class="ui">Help &gt; Check for updates</span> says whether a newer one is out. Through the guide, a <span class="since">New in 0.9.26</span> tag marks what a version added.</p>
+<h1>Release notes</h1>
 
-<h2 id="next">The next update <span class="since soon">Not out yet</span></h2>
+<p class="lede">Every version of Ink Hammer that has been put out, newest first, and what each one added. Your version is in <span class="ui">Help &gt; About Ink Hammer</span>.</p>
+
+<div class="callout"><b>The next update is being finished</b><p>Its notes go up here when it is out. Through the guide, <span class="since soon">New in the next update</span> marks what it adds.</p></div>
+
+<h2 id="v0-9-25">0.9.25: buildings, living water and caves</h2>
+<p><b>December 1, 2026.</b> Everything since 0.9.23.</p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0925.jpg" alt="An inn with a round hearth, tables and chairs"><figcaption>Whole buildings, furnished, in one click.</figcaption></figure>
+
 <ul>
-  <li><b>Weather:</b> the Rain tool now does snow, ash, embers, leaves and petals, sandstorms and drifting dust too, with 12 new looks. <a href="specialized.html#weather">Weather</a></li>
-  <li><b>Walls players can see over:</b> fences and railings that block movement, not sight. <a href="walls.html#see-over">How to use them</a></li>
-  <li><b>Foundry setup macro:</b> real windows, open, locked and secret doors, see-through gates and lights that only show where players can see. An extra, not an officially supported feature. <a href="export.html#fences">Finish the map in Foundry</a></li>
-  <li><b>Lights in the VTT file:</b> vision only or none, so a tabletop doesn't light the painted map twice. Lamps made from props go out too. <a href="export.html#vtt">Into a virtual tabletop</a></li>
-  <li><b>See it, not past it:</b> loops round boulders, bushes and tents that hide what is behind them. <a href="walls.html#see-past">How to draw one</a></li>
-  <li><b>Cliffs from the bottom:</b> draw the foot of a cliff instead of its rim. <a href="cliffs.html#line-edge">Top edge or bottom edge</a></li>
-  <li><b>Snow, frost and moss on walls.</b> <a href="walls.html#wall-effects">Effects on walls</a></li>
-  <li><b>Lights:</b> objects that give light say how high it sits, and every lamp keeps its shadows on maps with many lamps. <a href="lighting.html#light-height">Light height</a></li>
-  <li><b>Fixed:</b> a crash when placing art from a pack with badly written tags; props and lamps over a raised bridge line stand on its deck; stairs lit from above are no longer too dark; a stray shadow beside a cliff's open side; streaks of rain breaking in big exports; plugin panels cut off at the side.</li>
+  <li><b>Building templates:</b> a Cottage, Inn, Tower, Barn, Longhouse or Chapel with real rooms, doors and stairs. Furnish a room in one click.</li>
+  <li><b>Water:</b> rivers carry their foam down the current, lamps glint on the water, and the sea has a painted look.</li>
+  <li><b>Cave system</b> and <b>Light rays:</b> paint the passages, press Generate, and let shafts of sunlight fall in.</li>
+  <li><b>Fire and fog:</b> fires are drawn live and lean with the breeze. Fog breaks into wisps and spills out of doors.</li>
+  <li><b>Path builder:</b> design your own paths from boards, bricks and cobbles.</li>
+  <li><b>Cliffs</b> catch the sun on their ledges, with rebuilt rock styles.</li>
+  <li>Maps open about a third faster.</li>
 </ul>
 
-<h2 id="v0-9-26">0.9.26 <span class="since">New in 0.9.26</span></h2>
-<p>Everything since 0.9.25.</p>
-<ul>
-  <li><b>Your own save folder.</b> Maps, exports and imported art are saved outside the program folder, and <span class="ui">Settings &gt; Files</span> lets you choose where. Ink Hammer warns you before an update if files of yours are still in the program folder, and copies them out for you. <a href="getting-started.html#save-folder">Where your files are saved</a></li>
-  <li><b>Scenes:</b> tabs that don't fit the top bar get their own row, and a list button shows every scene and every connected map. <a href="interface.html#top-bar">The top bar</a></li>
-  <li><b>Environment effects:</b> snow, frost, dust, wet or moss on the layers, buildings, lines and props you choose. <a href="lighting.html">Lighting</a></li>
-  <li><b>Props in the scene:</b> props pick up the ground's colour, settle at the foot and share a fine grain with the map.</li>
-  <li><b>Stairs:</b> curved flights, real risers and shadows on every step, and cave darkness on stairs in a cave.</li>
-  <li><b>Caves:</b> Generate keeps the wall looks you tuned; caves can be carved into a rock outcrop. <a href="caves.html">Caves</a></li>
-  <li><b>Flip side</b> for walls and lines: the parapet of a battlement on the outside instead of the inside. <a href="walls.html#flip">Flip</a></li>
-  <li><b>Submerge</b> follows a prop's own outline, with a new Fade under.</li>
-  <li><b>Fixed:</b> ground layers with a blend mode, prop shadows on bridges and raised decks, lamps shining through walls on maps with many lamps, and square ends on cliff shadows.</li>
-</ul>
-
-<h2 id="v0-9-25">0.9.25 <span class="since">New in 0.9.25</span></h2>
-<p>Everything since 0.9.23. It also holds all of the 0.9.24 test build, which was not released on its own.</p>
-
+<details><summary>Everything in 0.9.25</summary><div>
 <h3>Caves and light rays</h3>
 <ul>
   <li><b>Cave systems</b>: paint a cave's floor, pick a wall style (Rough cave, Worked stone, Earth wall), depth and height, and Generate. The walls stand on the painted edge and climb into the rock, which fades into darkness. Rock left in a chamber becomes a pillar. <a href="caves.html#cave-system">Cave systems</a></li>
@@ -143,9 +132,89 @@
   <li>Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks.</li>
   <li>The Claude connector knows caves, light rays, the new building tools and drawn fire.</li>
 </ul>
+</div></details>
 
-<h2 id="v0-9-23">0.9.23 (Beta 2)</h2>
-<p>Released November 16, 2026. Earlier versions are listed on the store pages.</p>
+<p><a href="https://anvilnink.itch.io/ink-hammer/devlog/1821521/ink-hammer-0925-building-templates-living-water-caves-and-drawn-fire">Full notes on itch.io</a></p>
+
+<h2 id="v0-9-23">0.9.23: brighter maps and new art</h2>
+<p><b>November 16, 2026.</b></p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0923.jpg" alt="A tavern lit by lamps"><figcaption>Walls and props take the light the way the floor does.</figcaption></figure>
+
+<ul>
+  <li><b>Overall brightness</b> lifts a dark map in one move. <b>Lamp exposure</b> turns every lamp up or down together.</li>
+  <li><b>Lighting:</b> walls take the same light as the floor beside them, lamp light stops at walls, and every table and chair casts a solid shadow.</li>
+  <li><b>Art:</b> 451 props redrawn and 64 new ones, 32 new or replaced textures, new wall sets and paths.</li>
+  <li><b>Design 3D shape:</b> rotate a shape, and move several parts at once.</li>
+  <li><b>Smaller downloads:</b> the art moved out of the app into two packs.</li>
+  <li>Placing and deleting things is about three times quicker on busy maps.</li>
+  <li><b>Fixed:</b> maps with a raised room could freeze Ink Hammer, and exports hung while the window was minimized.</li>
+</ul>
+
+<p><a href="https://anvilnink.itch.io/ink-hammer/devlog/1783345/ink-hammer-0923-early-access-update">Full notes on itch.io</a></p>
+
+<h2 id="v0-9-22">0.9.22: fog and your own trees</h2>
+<p><b>November 2026.</b></p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0922.jpg" alt="Trees in green, white and red made with the Tree Composer"><figcaption>Trees made with the Tree Composer.</figcaption></figure>
+
+<ul>
+  <li><b>Fog:</b> fog, smoke, magic mist and poison gas that flow round buildings and stones and pool in hollows.</li>
+  <li><b>Tree Composer:</b> make your own oaks, willows, dead trees, bushes, logs and glowing fantasy trees.</li>
+  <li><b>Lights:</b> lamps that stay on their own level, fill lights that pass through walls, and Daylight down to 0%.</li>
+  <li><b>Building:</b> floors without walls for docks and decks, buildings lifted over water, and roofs on or off for each room.</li>
+  <li><b>Fixed:</b> sand rings round boats and rocks in the sea, floors that jumped when a building was turned, and deleted wall pieces that came back.</li>
+</ul>
+
+<p><a href="https://anvilnink.itch.io/ink-hammer/devlog/1757073/ink-hammer-0922-fog-your-own-trees-and-a-lot-of-polish">Full notes on itch.io</a></p>
+
+<h2 id="v0-9-21">0.9.21: 3D lighting</h2>
+<p><b>October 31, 2026.</b></p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0921.jpg" alt="A tavern beside the hidden 3D copy its light is worked out from"><figcaption>Left: what the light sees. Right: what you get.</figcaption></figure>
+
+<ul>
+  <li><b>3D lighting:</b> light comes from a hidden 3D copy of the map, so everything casts shadows from its real height.</li>
+  <li><b>Any object can be a lamp:</b> a fire in a hearth, a lantern on a post.</li>
+  <li><b>Cliffs, waterfalls and bridges</b> reworked: cliffs with a foot you can shape, waterfalls you bend by hand, rocks that sit in the water, bridges that ramp.</li>
+  <li><b>Soft slopes</b> for hills and hollows.</li>
+  <li><b>Design 3D shape:</b> change the shadow shape of any asset.</li>
+  <li><b>Stacked levels</b> line up and stay sharp, with floor holes for hatches and stairwells.</li>
+  <li><b>Panels</b> dock to the sides of the window.</li>
+</ul>
+
+<p><a href="https://anvilnink.itch.io/ink-hammer/devlog/1741222/ink-hammer-0921-is-our-biggest-update-yet">Full notes on itch.io</a></p>
+
+<h2 id="v0-9-19">0.9.19: masks, ships and faster maps</h2>
+<p><b>October 25, 2026.</b> This entry covers everything made since 0.9.10, including the small test builds in between.</p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0919.jpg" alt="A round tower and a wall walk above a beach"><figcaption>Round rooms, on a beach fort.</figcaption></figure>
+
+<ul>
+  <li><b>Masks:</b> hide part of a layer, a group or a single object by painting, without deleting anything.</li>
+  <li><b>Round rooms</b>, curved walls, raised floors and a wall height for each room.</li>
+  <li><b>Ships under way:</b> a bow wave, foam along the hull and a wake behind.</li>
+  <li><b>Scatter brush:</b> paint rubble, grass and reeds in one stroke.</li>
+  <li><b>Check map</b> finds mistakes that are easy to miss. <b>Book view</b> shows how a map prints in grayscale.</li>
+  <li><b>Layers:</b> pick, move and group several at once. Right-click a building for its own menu.</li>
+  <li>Maps open about 40% faster and use less memory.</li>
+</ul>
+
+<p><a href="https://anvilnink.itch.io/ink-hammer/devlog/1729806/ink-hammer-0919-beta-release-notes-">Full notes on itch.io</a></p>
+
+<h2 id="v0-9-10">0.9.10: the first public version</h2>
+<p><b>October 2026.</b></p>
+
+<figure class="shot"><img loading="lazy" src="img/rel-0910.jpg" alt="Three waterfalls running over a jungle cliff"><figcaption>Water, waterfalls and cliffs, from the first version.</figcaption></figure>
+
+<ul>
+  <li>Painted ground, hills, cliffs, rivers, seas and waterfalls.</li>
+  <li>Buildings with walls, roofs and stairs, and lamps, sun and shadows.</li>
+  <li>About 1,600 pieces of art, and prefabs.</li>
+  <li>Scenes for day and night, side maps, and floors above and below.</li>
+  <li>Export to pictures, with a Universal VTT file as an extra.</li>
+  <li>Build and edit maps by talking to Claude.</li>
+</ul>
 </main>
 <script src="assets/search.js"></script>
 <script src="assets/docs.js"></script>
