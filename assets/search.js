@@ -188,7 +188,7 @@ window.INK_SEARCH = [
 },
 {
 "p": "Cliffs, dunes and hills",
-"h": "Top edge or bottom edge New in the next update",
+"h": "Top edge or bottom edge New in 0.9.27",
 "u": "cliffs.html#line-edge",
 "t": "Line is says which edge of the rock you are drawing. It is in the Pen's options for a new cliff and in Properties for one you have. The same line twice, in red. Left: Top edge, the rock hangs down from it. Right: Bottom edge, the rock stands on it and builds back. Use Top edge when the high ground matters: the rim of a plateau, a ledge people stand on. Use Bottom edge when something runs along the foot: a road, a river, a building. The rock never covers what you drew it beside. On a closed shape the choice also says whether the rock builds inward or outward. A foot line you dragged by hand is "
 },
@@ -266,7 +266,7 @@ window.INK_SEARCH = [
 },
 {
 "p": "Exporting for play",
-"h": "Finish the map in Foundry New in the next update",
+"h": "Finish the map in Foundry New in 0.9.27",
 "u": "export.html#fences",
 "t": "A .dd2vtt file can't hold everything Foundry can do. When a map needs more, the export writes a small Foundry macro beside it, ending in _foundry_setup.js. It sets up: Windows players see through from about two squares away. Doors that are open, locked or secret, and portcullises you can see through. Fences and other walls players can see over, things they see but not past, and walls that block sight only. Lights that only show where players can see. Any map exported with lights gets a macro. Import the .dd2vtt in Foundry and open that scene. If the scene has several levels, open the level thi"
 },
@@ -352,19 +352,19 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Updating",
 "u": "getting-started.html#updating",
-"t": "Help > Check for updates... says whether a newer version is out and opens the download page (the Steam version has no such entry: Steam updates it). New in 0.9.25 Unzip the new app zip over your Ink Hammer folder and choose Replace. The art packs, your own imports and your maps stay as they are. Download a pack again only when the release notes say it changed. Don't delete the old folder firstVersions before 0.9.26 saved new maps and exports inside the program folder (Ink Hammer\\maps and Ink Hammer\\exports). Unzipping over it keeps them; deleting the folder deletes them too. Start 0.9.26 once "
+"t": "From 0.9.27 on, a button in the top bar tells you when a new version is out. Click it, or Help > Check for updates..., to see how big the download is, then Update now. Ink Hammer downloads only what changed, closes, puts the new files in and opens again. Save your map first. Nothing downloads until you say so. The Steam version is updated by Steam. New in 0.9.27 Coming from 0.9.25 or newer, download only the new app zip. Unzip it over your Ink Hammer folder and choose Replace. The packs, your own imports and your maps stay as they are. Coming from 0.9.23 or older, download both art packs again"
 },
 {
 "p": "Install and first launch",
 "h": "Where your files are saved",
 "u": "getting-started.html#save-folder",
-"t": "Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds Maps, Exports and Anvil Pack (art you import, and prefabs and path sets you make). Normally that is Documents\\Ink Hammer, or Documents\\Ink Hammer Files when you unzipped the program itself into Documents. New in the next update To use another folder, such as one on a backup drive, open Settings > Files > Choose folder..., or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and st"
+"t": "Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds Maps, Exports and Anvil Pack (art you import, and prefabs and path sets you make). Normally that is Documents\\Ink Hammer, or Documents\\Ink Hammer Files when you unzipped the program itself into Documents. New in 0.9.27 To use another folder, such as one on a backup drive, open Settings > Files > Choose folder..., or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and still open."
 },
 {
 "p": "Install and first launch",
 "h": "What is in the folder",
 "u": "getting-started.html#what-is-in-the-folder",
-"t": "Folder or fileWhat it holds Ink Hammer.exeThe program. ModulesThe art packs (anvilnink.pack-core, anvilnink.pack-items) and the built-in tool plugins. Turn any of them off in File > Modules... Anvil PackYour own imports, saved prefabs and wall or path sets. Images you copy in here show up the next time you start Ink Hammer (or after Rescan). maps, exportsOnly in an install from before 0.9.26: where new maps and exports used to go. Keep them; they still open. mcpThe connector that lets Claude work in Ink Hammer (see Connect Claude). docsThis guide. Open docs\\index.html any time, or use Help > U"
+"t": "Folder or fileWhat it holds Ink Hammer.exeThe program. ModulesThe art packs (anvilnink.pack-core, anvilnink.pack-items) and the built-in tool plugins. Turn any of them off in File > Modules... Anvil PackYour own imports, saved prefabs and wall or path sets. Images you copy in here show up the next time you start Ink Hammer (or after Rescan). maps, exportsOnly in an install from before 0.9.27: where new maps and exports used to go. Keep them; they still open. mcpThe connector that lets Claude work in Ink Hammer (see Connect Claude). docsThis guide. Open docs\\index.html any time, or use Help > U"
 },
 {
 "p": "Install and first launch",
@@ -382,7 +382,7 @@ window.INK_SEARCH = [
 "p": "Install and first launch",
 "h": "Make a new map",
 "u": "getting-started.html#make-a-new-map",
-"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Save in starts in Documents\\Ink Hammer\\Maps, then in the last folder you made a map in. Exports go to Documents\\Ink Hammer\\Exports unless you pick another folder. Both stay put when you update. New in the next update Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can cha"
+"t": "The new map form on the start screen. Name and Save in: the map is saved straight away, so it has a file from the start. Save in starts in Documents\\Ink Hammer\\Maps, then in the last folder you made a map in. Exports go to Documents\\Ink Hammer\\Exports unless you pick another folder. Both stay put when you update. New in 0.9.27 Presets set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses. Feet per square is usually 5. It sets how long shadows are and how heights read. Grid lines sets whether the grid shows, how strong it is and its colour. You can change all o"
 },
 {
 "p": "Install and first launch",
@@ -394,7 +394,7 @@ window.INK_SEARCH = [
 "p": "Welcome",
 "h": "Ink Hammer user guide",
 "u": "index.html",
-"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or for play on a screen. This guide covers 0.9.25 and what is coming nextThings that are not out yet are marked New in the next update. In an older version? Look for New in 0.9.25. Your version is in Help > About Ink Hammer."
+"t": "Build battle maps for tabletop games: paint the ground, draw buildings, dress them with art, light them, and export for print or for play on a screen. This guide covers 0.9.27In an older version? Look for New in 0.9.27. Your version is in Help > About Ink Hammer."
 },
 {
 "p": "Welcome",
@@ -566,13 +566,13 @@ window.INK_SEARCH = [
 },
 {
 "p": "Light and shadow",
-"h": "How high does its light sit? New in the next update",
+"h": "How high does its light sit? New in 0.9.27",
 "u": "lighting.html#light-height",
 "t": "A light's height decides how long its shadows are. An object that gives light now tells you where that light really sits, in amber, under Lamp or Glow in Properties. With Make lamp, change the object's Height or Lift to move the light. A glow that casts light follows the art's height in the library. Height and Lift do not move it, so for a hanging lantern use Make lamp. Under a roof a light stays 1 ft below it, and the note says so. Try itGive a signpost Make lamp and read the note. Raise Lift by 6 ft and watch the shadows round it shorten."
 },
 {
 "p": "Light and shadow",
-"h": "Maps with many lamps New in the next update",
+"h": "Maps with many lamps New in 0.9.27",
 "u": "lighting.html#many-lamps",
 "t": "On maps with about 40 lamps or more, some used to lose their shadows and shine through walls. At normal Render quality every lamp keeps them now. A busy night map can look darker where light was coming through a wall: add a lamp there if you miss it."
 },
@@ -602,13 +602,13 @@ window.INK_SEARCH = [
 },
 {
 "p": "Light and shadow",
-"h": "Props in the scene New in the next update",
+"h": "Props in the scene New in 0.9.27",
 "u": "lighting.html#props-in-scene",
 "t": "Lights > Props in the scene settles props into the ground so they stop looking pasted on. Each has its own slider; 0 turns it off. Ground colour: props take on a little of the ground colour round them. Edge wrap: the colour behind a prop bleeds over its outline. Ground at the foot: the ground at a prop's foot is disturbed (or drifted, with a cover). Soften props: props are softened to the ground's sharpness. Grain: a fine grain over the whole map."
 },
 {
 "p": "Light and shadow",
-"h": "Environment effects: snow, frost, dust, wet, moss New in the next update",
+"h": "Environment effects: snow, frost, dust, wet, moss New in 0.9.27",
 "u": "lighting.html#environment-effects",
 "t": "Pick the scene's weather once, then say where it lands. With nothing set, the map stays clean. Pick the cover. Lights > Props in the scene > Cover: Snow, Frost, Dust, Wet or Moss. Cover amount is its strength. Give it a place. Properties > Environment > Effects on a layer or a layer folder sets how much it gets (a slider). A folder passes it to everything inside: ground paint, paths, cliffs, props and folders within it, until a layer sets its own. Buildings: Build > Floor effects. Left unset, rooms open to the sky get full cover and roofed rooms none, which is right for most maps. One prop or "
 },
@@ -724,7 +724,7 @@ window.INK_SEARCH = [
 "p": "The menus",
 "h": "Files",
 "u": "menus.html#settings-files",
-"t": "Where your maps, exports and imported art are kept. Choose folder... moves it, for example to a drive that is backed up. New in the next update"
+"t": "Where your maps, exports and imported art are kept. Choose folder... moves it, for example to a drive that is backed up. New in 0.9.27"
 },
 {
 "p": "The menus",
@@ -776,7 +776,7 @@ window.INK_SEARCH = [
 },
 {
 "p": "Specialized tools",
-"h": "Weather New in the next update",
+"h": "Weather New in 0.9.27",
 "u": "specialized.html#weather",
 "t": "Rain, snow, ash, embers, leaves, blowing sand or drifting dust, over the whole map or part of it. Up to 0.9.26 this tool is called Rain... and makes rain only. Where: Tools > Specialized > Weather... Choose what falls from the list at the top left.Click a look. Snow has Light snow, Snowfall and Blizzard; rain runs from Drizzle to Thunderstorm.Set Amount, Direction and Speed. Settled is how much snow, ash or sand lies on the ground. For rain, set Puddles.Under Where choose the whole map or only where you paint.Click Apply. Open the window again to change the weather you have. Rain Snow Ash Embe"
 },
@@ -934,7 +934,7 @@ window.INK_SEARCH = [
 "p": "The tools",
 "h": "Doors, windows and walls",
 "u": "tools.html#build",
-"t": "Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap. What a door is in Foundry New in the next update: click the door and set In a VTT to Door, Locked door, Secret door or See-through gate. Left on From its art, a portcullis is a see-through gate and a secret door is secret. It reaches Foundry through the setup macro. Right-click a wall > Delete this wall segment (corner to corner) opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press Delete. Floors an"
+"t": "Doors have a hinge side, swing and open angle; windows have glass; archways leave a gap. What a door is in Foundry New in 0.9.27: click the door and set In a VTT to Door, Locked door, Secret door or See-through gate. Left on From its art, a portcullis is a see-through gate and a secret door is secret. It reaches Foundry through the setup macro. Right-click a wall > Delete this wall segment (corner to corner) opens that wall. It stays open when you drag the other walls or corners, and light and shadow pass through the whole gap. To put it back, click the gap and press Delete. Floors and walls w"
 },
 {
 "p": "The tools",
@@ -1040,25 +1040,25 @@ window.INK_SEARCH = [
 },
 {
 "p": "Walls and buildings",
-"h": "Walls players can see over New in the next update",
+"h": "Walls players can see over New in 0.9.27",
 "u": "walls.html#see-over",
 "t": "A fence, a railing or a low wall stops people walking through, but not looking across. A wall you can see: click it, and in Properties set In a VTT to Blocks movement only (fence, railing). A line that is not in the picture, such as the edge of a balcony in your art: use Pen > VTT walls and set Blocks to Movement only (see over it). These walls need one extra step in Foundry, and other tabletops leave them out: see Finish the map in Foundry. Try itPut a fieldstone wall round the inn's yard and set it to block movement only. The players see the bandits coming, and still have to use the gate."
 },
 {
 "p": "Walls and buildings",
-"h": "See it, not past it New in the next update",
+"h": "See it, not past it New in 0.9.27",
 "u": "walls.html#see-past",
 "t": "For a boulder, a bush or a tent. Players see the thing itself, but not what is hiding behind it. Pick Pen > VTT walls and set Blocks to See it, not past it. Draw a closed loop round the thing. A single line hides nothing. Turn on Walls view to check: these loops are green, and walls that block movement only are orange. Export, and run the setup macro in Foundry. Other tabletops leave these loops out. A wall you have already drawn can do it too: Properties > In a VTT. Walls view. Green: players see the boulder, not what is behind it. Orange: they can look over the wall, not walk through it. Try"
 },
 {
 "p": "Walls and buildings",
-"h": "Locked, secret and barred doors New in the next update",
+"h": "Locked, secret and barred doors New in 0.9.27",
 "u": "walls.html#door-kinds",
 "t": "A door drawn in a wall has Type and Locked in Properties, and both now reach Foundry through the setup macro. One-way does not. For a door in a building, use In a VTT in the Build tool."
 },
 {
 "p": "Walls and buildings",
-"h": "Snow, frost and moss on walls New in the next update",
+"h": "Snow, frost and moss on walls New in 0.9.27",
 "u": "walls.html#wall-effects",
 "t": "Walls now take the scene's environment effects, like the ground and the props do. A wall has its own Effects slider in Properties, and a building has Wall effects in the Build tool. Until you set one, the wall follows its layer. Effects 0 The wall stays bare. Effects 1 Snow lies on it."
 },
@@ -1078,7 +1078,7 @@ window.INK_SEARCH = [
 "p": "Walls and buildings",
 "h": "Flip New in 0.9.25",
 "u": "walls.html#flip",
-"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Flip side New in the next update: Properties > Line > Art side puts the art of a wall or line on its other side and leaves its shape where it is. Use it when a battlement's parapet is on the inside and should face out. Doors "
+"t": "Properties > Look > Flip has Left-right and Top-bottom buttons for walls, lines, buildings and roofs. With several things selected they flip as one piece across the middle of the selection: a house with its roof, walls and props mirrors together, and doors keep swinging the mirrored way. F flips a single building or roof. Before Flip left-right: building and roof together Flip side New in 0.9.27: Properties > Line > Art side puts the art of a wall or line on its other side and leaves its shape where it is. Use it when a battlement's parapet is on the inside and should face out. Doors keep thei"
 },
 {
 "p": "Walls and buildings",
@@ -1156,7 +1156,7 @@ window.INK_SEARCH = [
 "p": "Ways to get started",
 "h": "1. Look around a finished map",
 "u": "ways-to-start.html#look",
-"t": "The quickest way to understand Ink Hammer is to poke at a map that is already done. On the start screen click Open map... and go to maps\\Sample maps in the Ink Hammer folder. Open 01 - Bandit Caves of Thornwater. Turn the mouse wheel to zoom, drag with the middle button to move, press F1 to see it all. In the Layers panel on the right, click the eye on a few layers. That is the whole idea of the program: a map is a stack of layers. Click the Day and Night tabs beside the map's name. One map, two scenes. Click anything on the map and look at Properties. Drag it, press R to turn it, press Ctrl+Z"
+"t": "The quickest way to understand Ink Hammer is to poke at a map that is already done. On the start screen click Open map... and go to maps\\Sample maps in the Ink Hammer folder. Open 01 - Bandit Caves of Thornwater. Smugglers Jungle Cove, beside it, is a bigger one to look at next. Turn the mouse wheel to zoom, drag with the middle button to move, press F1 to see it all. In the Layers panel on the right, click the eye on a few layers. That is the whole idea of the program: a map is a stack of layers. Click the Day and Night tabs beside the map's name. One map, two scenes. Click anything on the ma"
 },
 {
 "p": "Ways to get started",
@@ -1228,7 +1228,13 @@ window.INK_SEARCH = [
 "p": "Release notes",
 "h": "Release notes",
 "u": "whats-new.html",
-"t": "Every version of Ink Hammer that has been put out, newest first, and what each one added. Your version is in Help > About Ink Hammer. The next update is being finishedIts notes go up here when it is out. Through the guide, New in the next update marks what it adds."
+"t": "Every version of Ink Hammer that has been put out, newest first, and what each one added. Your version is in Help > About Ink Hammer."
+},
+{
+"p": "Release notes",
+"h": "0.9.27: weather, better lights and small updates",
+"u": "whats-new.html#v0-9-27",
+"t": "December 29, 2026. A big one: everything since 0.9.25. Smugglers Jungle Cove, the new sample map. Updates get small from here On 0.9.25 or newer? You need only the new app zip. New to Ink Hammer, or on 0.9.23 or older? Download all three files: the app, Anvil Pack Core and Anvil Pack Items. From here on, a button in the top bar tells you when a new version is out. Ink Hammer then downloads only what changed and updates itself, once you say yes. The two art packs stay separate downloads on the store page and should rarely change. When one does, we will tell you. How to update Rain was the only "
 },
 {
 "p": "Release notes",

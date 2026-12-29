@@ -34,7 +34,7 @@
       ["troubleshooting.html", "Troubleshooting"]
     ]]
   ];
-  var VERSION = "0.9.25";
+  var VERSION = "0.9.27";
 
   document.documentElement.classList.remove("no-js");
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();

@@ -42,8 +42,8 @@
 </ul>
 <p>Before exporting, turn on <span class="ui">Walls view</span> (top bar) to check what the tabletop will get: walls, doors, windows and openings in colour. The export also writes a short report of problems it found (gaps in walls, doors off a wall).</p>
 <ul>
-  <li><span class="ui">Windows in the VTT file</span>: as closed doors (block sight until opened) or as gaps. In Foundry, the <a href="#fences">setup macro</a> makes them real windows either way (next update).</li>
-  <li><span class="ui">Lights in the VTT file</span> <span class="since soon">New in the next update</span>: the map's light is already painted into the picture, so tabletop lights would light it twice.
+  <li><span class="ui">Windows in the VTT file</span>: as closed doors (block sight until opened) or as gaps. In Foundry, the <a href="#fences">setup macro</a> makes them real windows either way.</li>
+  <li><span class="ui">Lights in the VTT file</span> <span class="since">New in 0.9.27</span>: the map's light is already painted into the picture, so tabletop lights would light it twice.
     <ul>
       <li><span class="ui">Vision only</span> (the default): the lights only mark where players can see, and add no colour. This includes lamps made from props and glowing props that light the map.</li>
       <li><span class="ui">No lights</span>: only the picture, walls and doors go out.</li>
@@ -54,7 +54,7 @@
   <li>Invisible walls (Walls tool) block sight and movement in the tabletop but never show in the picture. Cave edges: <span class="ui">Tools &gt; Specialized &gt; Generate VTT walls from void</span>.</li>
 </ul>
 
-<h3 id="fences">Finish the map in Foundry <span class="since soon">New in the next update</span></h3>
+<h3 id="fences">Finish the map in Foundry <span class="since">New in 0.9.27</span></h3>
 <p>A <span class="path">.dd2vtt</span> file can't hold everything Foundry can do. When a map needs more, the export writes a small Foundry macro beside it, ending in <span class="path">_foundry_setup.js</span>. It sets up:</p>
 <ul>
   <li><b>Windows</b> players see through from about two squares away.</li>

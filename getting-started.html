@@ -26,13 +26,14 @@
 </ol>
 <p>If a pack is missing, Ink Hammer says so when it starts, and maps show pink squares where that art goes. Another way to add a pack (or any module you buy): drop its <span class="path">.zip</span> into <span class="path">Documents\Ink Hammer\Modules</span> and restart. It installs once and the zip moves to <span class="path">_installed</span>.</p>
 
-<h3>Updating</h3>
-<p><span class="ui">Help &gt; Check for updates...</span> says whether a newer version is out and opens the download page (the Steam version has no such entry: Steam updates it). <span class="since">New in 0.9.25</span></p>
-<p>Unzip the new app zip over your <span class="path">Ink Hammer</span> folder and choose Replace. The art packs, your own imports and your maps stay as they are. Download a pack again only when the release notes say it changed.</p>
-<div class="callout warn"><b>Don't delete the old folder first</b><p>Versions before 0.9.26 saved new maps and exports inside the program folder (<span class="path">Ink Hammer\maps</span> and <span class="path">Ink Hammer\exports</span>). Unzipping over it keeps them; deleting the folder deletes them too. Start 0.9.26 once and press <span class="ui">Copy my files</span> before you clear out an old install, or copy those two folders yourself.</p></div>
+<h3 id="updating">Updating</h3>
+<p><b>From 0.9.27 on</b>, a button in the top bar tells you when a new version is out. Click it, or <span class="ui">Help &gt; Check for updates...</span>, to see how big the download is, then <span class="ui">Update now</span>. Ink Hammer downloads only what changed, closes, puts the new files in and opens again. Save your map first. Nothing downloads until you say so. The Steam version is updated by Steam. <span class="since">New in 0.9.27</span></p>
+<p><b>Coming from 0.9.25 or newer</b>, download only the new app zip. Unzip it over your <span class="path">Ink Hammer</span> folder and choose Replace. The packs, your own imports and your maps stay as they are. Coming from 0.9.23 or older, download both art packs again too.</p>
+<p><b>Art packs</b> are separate downloads on the store page and rarely change. When one does, the <a href="whats-new.html">release notes</a> say so, and Ink Hammer tells you if yours is older. Sometimes it can update the pack for you; if not, download the pack again and unzip it over the old one.</p>
+<div class="callout warn"><b>Don't delete the old folder first</b><p>Versions before 0.9.27 saved new maps and exports inside the program folder (<span class="path">Ink Hammer\maps</span> and <span class="path">Ink Hammer\exports</span>). Unzipping over it keeps them; deleting the folder deletes them too. Start 0.9.27 once and press <span class="ui">Copy my files</span> before you clear out an old install, or copy those two folders yourself.</p></div>
 
 <h2 id="save-folder">Where your files are saved</h2>
-<p>Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds <span class="path">Maps</span>, <span class="path">Exports</span> and <span class="path">Anvil Pack</span> (art you import, and prefabs and path sets you make). Normally that is <span class="path">Documents\Ink Hammer</span>, or <span class="path">Documents\Ink Hammer Files</span> when you unzipped the program itself into Documents. <span class="since soon">New in the next update</span></p>
+<p>Ink Hammer keeps your own work in one save folder, outside the program folder, so updates never touch it. It holds <span class="path">Maps</span>, <span class="path">Exports</span> and <span class="path">Anvil Pack</span> (art you import, and prefabs and path sets you make). Normally that is <span class="path">Documents\Ink Hammer</span>, or <span class="path">Documents\Ink Hammer Files</span> when you unzipped the program itself into Documents. <span class="since">New in 0.9.27</span></p>
 <p>To use another folder, such as one on a backup drive, open <span class="ui">Settings &gt; Files &gt; Choose folder...</span>, or click the yellow notice at the bottom right of the start screen. The notice stays until you choose a folder. Files already in the old folder stay there and still open.</p>
 <p>If Ink Hammer finds maps, exports or art of yours in its program folder, it warns you when it starts and again before an update. <span class="ui">Copy my files</span> copies them to your save folder and checks each copy. It never overwrites a file there, and the originals stay.</p>
 
@@ -42,7 +43,7 @@
   <tr><td><span class="path">Ink Hammer.exe</span></td><td>The program.</td></tr>
   <tr><td><span class="path">Modules</span></td><td>The art packs (<span class="path">anvilnink.pack-core</span>, <span class="path">anvilnink.pack-items</span>) and the built-in tool plugins. Turn any of them off in <span class="ui">File &gt; Modules...</span></td></tr>
   <tr><td><span class="path">Anvil Pack</span></td><td>Your own imports, saved prefabs and wall or path sets. Images you copy in here show up the next time you start Ink Hammer (or after <span class="ui">Rescan</span>).</td></tr>
-  <tr><td><span class="path">maps</span>, <span class="path">exports</span></td><td>Only in an install from before 0.9.26: where new maps and exports used to go. Keep them; they still open.</td></tr>
+  <tr><td><span class="path">maps</span>, <span class="path">exports</span></td><td>Only in an install from before 0.9.27: where new maps and exports used to go. Keep them; they still open.</td></tr>
   <tr><td><span class="path">mcp</span></td><td>The connector that lets Claude work in Ink Hammer (see <a href="claude.html">Connect Claude</a>).</td></tr>
   <tr><td><span class="path">docs</span></td><td>This guide. Open <span class="path">docs\index.html</span> any time, or use <span class="ui">Help &gt; User guide</span> in the app.</td></tr>
 </table>
@@ -69,7 +70,7 @@
 <h2>Make a new map</h2>
 <figure class="shot"><img src="img/start-new.jpg" alt="The new map form"><figcaption>The new map form on the start screen.</figcaption></figure>
 <ul>
-  <li><b>Name</b> and <b>Save in</b>: the map is saved straight away, so it has a file from the start. <span class="ui">Save in</span> starts in <span class="path">Documents\Ink Hammer\Maps</span>, then in the last folder you made a map in. Exports go to <span class="path">Documents\Ink Hammer\Exports</span> unless you pick another folder. Both stay put when you update. <span class="since soon">New in the next update</span></li>
+  <li><b>Name</b> and <b>Save in</b>: the map is saved straight away, so it has a file from the start. <span class="ui">Save in</span> starts in <span class="path">Documents\Ink Hammer\Maps</span>, then in the last folder you made a map in. Exports go to <span class="path">Documents\Ink Hammer\Exports</span> unless you pick another folder. Both stay put when you update. <span class="since">New in 0.9.27</span></li>
   <li><b>Presets</b> set common sizes. One square is 256 pixels in the map, the same scale Dungeondraft uses.</li>
   <li><b>Feet per square</b> is usually 5. It sets how long shadows are and how heights read.</li>
   <li><b>Grid lines</b> sets whether the grid shows, how strong it is and its colour. You can change all of it later in <span class="ui">File &gt; Settings</span>.</li>

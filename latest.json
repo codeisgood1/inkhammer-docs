@@ -1,5 +1,15 @@
 {
-  "stable": {"version": "0.9.23-beta", "name": "Beta 2", "date": "2026-11-16"},
-  "unstable": {"version": "0.9.23-beta", "name": "Beta 2", "date": "2026-11-16"},
-  "url": "https://anvilnink.com/ink-hammer/"
+  "stable": {
+    "version": "0.9.27-beta",
+    "name": "Early Access update",
+    "date": "2026-12-29"
+  },
+  "unstable": {
+    "version": "0.9.27-beta",
+    "name": "Early Access update",
+    "date": "2026-12-29"
+  },
+  "url": "https://anvilnink.com/ink-hammer/",
+  "count": "https://ink-hammer-count.anvilnink.workers.dev/",
+  "patches": []
 }
