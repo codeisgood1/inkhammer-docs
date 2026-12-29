@@ -155,7 +155,7 @@ tr:hover td { background: rgba(255,255,255,.015); }
 
 /* ---------- pictures ---------- */
 figure { margin: 0 0 22px; }
-figure.shot img, img.zoom {
+figure.shot img, img.zoom { height: auto;
   border-radius: var(--radius); border: 1px solid var(--line); cursor: zoom-in; background: #000;
 }
 figcaption { color: var(--faint); font-size: 13.5px; margin-top: 8px; }
