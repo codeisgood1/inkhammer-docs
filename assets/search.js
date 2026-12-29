@@ -1306,7 +1306,7 @@ window.INK_SEARCH = [
 "p": "Release notes",
 "h": "Speed and fixes",
 "u": "whats-new.html#speed-and-fixes",
-"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z. Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks. The Claude connector knows caves, light rays, the new building tools and drawn fire. Full notes on itch.io"
+"t": "Maps open about a third faster. Water no longer flashes white as a map opens, and the map no longer blinks a few seconds after opening. Several undo fixes: a coast, a sea look change and the Fog command are each one Ctrl+Z. Large exports no longer show faint straight lines where lamp light meets the next piece of the picture, and fires no longer break into blocks. The Claude connector knows caves, light rays, the new building tools and drawn fire."
 },
 {
 "p": "Release notes",
